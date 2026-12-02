@@ -10973,5 +10973,534 @@
     }
    ]
   }
+ },
+ {
+  "slug": "mitochondrial-mutation-drift-selection-aging",
+  "group": "latest",
+  "title": "Mitochondrial mutation, drift and selection during human development and aging",
+  "authors": [
+   "Michael Spencer Chapman",
+   "Moritz J. Przybilla",
+   "Andrew R. J. Lawson",
+   "Emily Mitchell",
+   "Kevin Dawson",
+   "Nicholas Williams",
+   "Luke M. R. Harvey",
+   "Emily F. Calderbank-May",
+   "Anna Maria Ranzoni",
+   "O. Isaac Garcia-Salinas",
+   "Ana Cvejic",
+   "Krishnaa Mahbubani",
+   "Kourosh Saeb-Parsy",
+   "Anthony R. Green",
+   "Jyoti Nangalia",
+   "Elisa Laurenti",
+   "Iñigo Martincorena",
+   "Peter J. Campbell"
+  ],
+  "authorsShort": "Michael Spencer Chapman et al.",
+  "firstAuthor": "Michael Spencer Chapman",
+  "journal": "Nature Genetics",
+  "pubDate": "2026-12-02",
+  "doi": "10.1038/s41588-026-02858-7",
+  "url": "https://doi.org/10.1038/s41588-026-02858-7",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1038/s41588-026-02858-7",
+   "source": "Crossref licence metadata fetched 2026-12-02: CC BY 4.0"
+  },
+  "whyItMatters": "By sequencing thousands of single-stem-cell genomes, this study shows mitochondrial DNA picks up mutations at a steady rate with age and that natural selection inside our cells first favours, then weeds out, mutant copies, offering a clearer picture of how mitochondrial decline could build up over a lifetime.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Mitochondria are the small power plants inside our cells, and they carry their own tiny genome, separate from the DNA in the nucleus. A slow decline in how well mitochondria work is listed among the hallmarks of ageing. The puzzle is how that decline builds up. Damage from reactive molecules (free radicals) is short-lived, and mitochondria and their DNA are constantly copied and replaced, so it is not obvious how harm could pile up over decades. This study tracks mutations in mitochondrial DNA across human life to see how they arise, spread and are kept in check.",
+   "did": "The researchers used whole-genome sequencing on 4,049 colonies, each grown from a single blood stem or progenitor cell, taken from 12 people. Because each colony starts from one cell, it shows the mitochondrial mutations that cell carried. They added 3,831 genomes from colon, endometrium (womb lining), bronchial (airway) lining and lymphocytes, a type of white blood cell. From these data they estimated how fast point mutations (single-letter DNA changes) build up, how often mitochondrial genomes are copied, and whether natural selection acts on mutations that change mitochondrial proteins.",
+   "found": "According to the abstract, mitochondrial point mutations built up in a straight line with age, at roughly 0.008 new mutations per mitochondrial genome per year, and the rate was similar across most of the tissues studied. The spread of mutation frequencies suggested that mitochondrial genomes in adult blood stem cells are copied about every 4 to 18 weeks, and faster during development and when clones of cells are expanding. Mutations that change protein-coding genes showed selection that depended on heteroplasmy, meaning the share of a cell's mitochondrial DNA copies that carry the mutation. Below about 20% heteroplasmy, such mutations seemed to be favoured; above that level they were selected against. This was most marked in genes for respiratory complexes I and III, the energy-making machinery, and in clonally expanding cell populations. The team also found that random drift, limited detection sensitivity and the same mutation arising independently in different cells make mitochondrial mutations unreliable markers for tracing cell family trees. The authors conclude that mitochondrial genomes behave as independent, changing evolutionary systems inside our cells that may contribute to ageing.",
+   "limits": "This synopsis is based on the abstract only. The article is open access, but the full text was not read for this summary. The blood stem-cell data come from only 12 people, so the results may not capture the full range of human variation. The study measures mutation patterns and infers selection from them; it does not directly show that these mutations cause mitochondrial decline or any age-related disease. The link to ageing is presented by the authors as a possibility ('may contribute'), not as a proven cause. Results from blood and the few other tissues studied may not apply to every organ, such as brain or muscle.",
+   "terms": [
+    {
+     "term": "Mitochondrial DNA",
+     "definition": "The small, separate genome inside mitochondria, present in many copies per cell."
+    },
+    {
+     "term": "Heteroplasmy",
+     "definition": "The fraction of a cell's mitochondrial DNA copies that carry a particular mutation."
+    },
+    {
+     "term": "Genetic drift",
+     "definition": "Random changes in how common a mutation is, not caused by any advantage or disadvantage."
+    },
+    {
+     "term": "Clonal expansion",
+     "definition": "When one cell and its descendants multiply to make up a larger share of a tissue."
+    },
+    {
+     "term": "Respiratory complexes I and III",
+     "definition": "Protein machines in mitochondria that help turn food energy into usable cell energy."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cord-blood-transplant-recipient-age-epigenetic-ageing",
+  "group": "latest",
+  "title": "Association of recipient's age with epigenetic ageing trajectories of donor-derived haematopoietic stem cells after cord blood transplantation",
+  "authors": [
+   "Shinichi Tsunoda",
+   "Eri Kikkawa",
+   "Miina Nasukawa",
+   "Ryujiro Hara",
+   "Kaito Harada",
+   "Hidetsugu Kawai",
+   "Daisuke Ogiya",
+   "Masako Toyosaki",
+   "Shinichiro Machida",
+   "Tadashi Imanishi",
+   "Takashi Yahata",
+   "Yoshiaki Ogawa",
+   "Hiroshi Kawada",
+   "Makoto Onizuka"
+  ],
+  "authorsShort": "Shinichi Tsunoda et al.",
+  "firstAuthor": "Shinichi Tsunoda",
+  "journal": "British Journal of Haematology",
+  "pubDate": "2026-11-30",
+  "doi": "10.1111/bjh.70995",
+  "url": "https://doi.org/10.1111/bjh.70995",
+  "pmid": "43113600",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY-NC 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/bjh.70995",
+   "source": "Crossref licence metadata fetched 2026-12-02: CC BY-NC 4.0"
+  },
+  "whyItMatters": "Newborn cord-blood stem cells transplanted into older patients showed faster DNA-methylation ageing than the same kind of cells in younger patients, pointing to the body's surroundings, not just the cells themselves, as a driver of blood ageing.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "A big question in ageing research is whether cells age because of something inside them or because of the environment they live in. Blood stem-cell transplants offer a natural test, since donor cells end up living inside another person's body. But earlier studies of epigenetic ageing after transplants gave mixed answers, partly because the donor's own age gets mixed up with the effect of the recipient. Cord blood solves this: the stem cells come from a newborn's umbilical cord, so every donor's cells start at essentially the same epigenetic age, birth. That lets researchers ask how much the recipient's body shapes how fast the donor cells age.",
+   "did": "The team looked back at 39 people who had received a cord blood transplant and whose blood was at least 95% donor-derived. They measured DNA methylation age, an estimate of biological age based on chemical tags on DNA, in donor-derived blood cells at two time points after transplant. They compared this with the time elapsed since the transplant (the cells' 'chronological age'), grouped recipients by age, and used statistical models that also considered conditioning intensity (the strength of pre-transplant treatment), the dose of stem cells given and graft-versus-host disease.",
+   "found": "According to the abstract, the methylation age of the donor cells ran ahead of their time since transplant, meaning the cells showed accelerated epigenetic ageing. How fast this happened depended on the recipient's age. The slope linking methylation age to time rose from 0.71 in recipients under 30, to 1.51 in those aged 30 to 59, to 1.76 in those 60 and over. The yearly change in age acceleration also rose with recipient age. In the combined statistical model, recipient age stood out as an independent factor, while conditioning intensity, cell dose and graft-versus-host disease were not significantly linked. The authors conclude that the recipient's age is a major factor in how fast donor blood cells age epigenetically, which supports a role for the surrounding tissue environment in shaping blood ageing.",
+   "limits": "This synopsis is based on the abstract only; the article is listed as open access, but the full text was not read. The study is small (39 patients) and retrospective, meaning it looked back at existing records rather than following a planned trial. It measured only two time points per person. Patients receiving transplants are seriously ill and have had intensive treatment, so findings may not apply to healthy people. The abstract does not state which epigenetic clock was used. An association with recipient age does not identify which specific features of the older body speed up ageing.",
+   "terms": [
+    {
+     "term": "Cord blood transplantation",
+     "definition": "Transplant of blood-forming stem cells collected from a newborn's umbilical cord."
+    },
+    {
+     "term": "DNA methylation age",
+     "definition": "An estimate of biological age from chemical tags on DNA."
+    },
+    {
+     "term": "AgeAccel",
+     "definition": "How far methylation age runs ahead of or behind actual age."
+    },
+    {
+     "term": "Donor chimerism",
+     "definition": "The share of a recipient's blood cells that come from the donor."
+    },
+    {
+     "term": "Microenvironment",
+     "definition": "The surrounding tissue, signals and cells that a stem cell lives among."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "korean-epigenetic-clock-health-screening",
+  "group": "latest",
+  "title": "Development and validation of a high-accuracy epigenetic clock in a Korean health-screening cohort",
+  "authors": [
+   "Sang Un Park",
+   "Jeong Min Lee",
+   "Eun Kyung Choe",
+   "Soong Deok Lee",
+   "Hwan Young Lee"
+  ],
+  "authorsShort": "Sang Un Park et al.",
+  "firstAuthor": "Sang Un Park",
+  "journal": "Clinical Epigenetics",
+  "pubDate": "2026-12-02",
+  "doi": "10.1186/s13148-026-02273-z",
+  "url": "https://doi.org/10.1186/s13148-026-02273-z",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1186/s13148-026-02273-z",
+   "source": "Crossref licence metadata fetched 2026-12-02: CC BY-NC-ND 4.0"
+  },
+  "whyItMatters": "A new 190-site DNA-methylation clock built and checked in more than 3,000 Korean adults estimates age within about three years, addressing the fact that most clocks were built mainly from Western populations.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks read DNA methylation, chemical tags on DNA, to estimate a person's age. The gap between this estimate and real age, called epigenetic age acceleration, is widely used as a sign of faster or slower biological ageing. Most existing clocks were built mainly using data from Western populations, and they may be less accurate in other groups. This study set out to build and test a clock specifically in East Asian, here Korean, adults.",
+   "did": "The researchers used blood methylation data from 3,358 Korean people in two studies, the GENIE cohort and the Korean Genome and Epidemiology Study (KoGES). They trained the clock on 1,008 men aged 20 to 81 who came for health screening in GENIE. They first screened the whole methylation map for sites linked with age, then built a model with LASSO regression, a method that keeps only the most useful sites, and capped the number of sites to reduce overfitting. The result used 190 CpG sites. They tested it in 2,350 KoGES participants, compared it with established age clocks, checked it in other tissues and explored links between age acceleration and 22 routine blood and urine measures.",
+   "found": "In the independent KoGES group, the clock's estimates closely tracked real age, with a correlation of 0.93 and an average error of 2.78 years. Compared with established clocks, it had low errors in East Asian datasets and performed competitively in mostly Caucasian datasets. It worked well in saliva and moderately in lung and buccal (cheek) cells, but less accurately in other tissues tested. In exploratory analyses, higher fasting blood sugar was linked to greater age acceleration after correcting for multiple tests. HbA1c, the liver enzymes ALT and AST, urine pH, MCHC (a red-cell measure) and urine protein showed weaker links that did not survive that correction.",
+   "limits": "This synopsis is based on the abstract only; the article is open access, but the full text was not read. The clock was trained only on men, which may limit how well it works in women, although the validation group's sex mix is not given in the abstract. It was designed to predict chronological age, so it is not a direct measure of health or mortality risk. The links with blood sugar and other traits come from a single snapshot in time and cannot show cause and effect. Accuracy was lower in several non-blood tissues.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates age from DNA methylation at selected sites."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A spot in DNA where a C sits next to a G, where methylation tags usually occur."
+    },
+    {
+     "term": "LASSO regression",
+     "definition": "A statistical method that picks a small set of the most predictive variables."
+    },
+    {
+     "term": "Mean absolute error",
+     "definition": "The average size of the gap between predicted and true age."
+    },
+    {
+     "term": "FDR correction",
+     "definition": "An adjustment that reduces false positives when many tests are run."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "epigenetic-age-tests-needed-signal-vs-noise",
+  "group": "latest",
+  "title": "Calculating the number of epigenetic age tests needed to differentiate interventional signal from noise in cohorts and individuals",
+  "authors": [
+   "Maxim N Shokhirev",
+   "Adiv Johnson"
+  ],
+  "authorsShort": "Maxim N Shokhirev et al.",
+  "firstAuthor": "Maxim N Shokhirev",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-11-30",
+  "doi": "10.64898/2026.11.27.769739",
+  "url": "https://doi.org/10.64898/2026.11.27.769739",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.11.27.769739",
+   "source": "bioRxiv preprints are free to read (licence: CC BY-NC-ND 4.0)"
+  },
+  "whyItMatters": "This preprint estimates how many epigenetic age tests it takes to tell a real anti-ageing effect from measurement noise, and finds the answer ranges from about a dozen to several hundred, or more, depending on the clock and tissue.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks are increasingly used to judge whether a diet, drug or lifestyle change slows biological ageing. But every lab test has technical noise: run the same sample twice and you may get slightly different results. If the expected effect is small, such as a few months of 'younger' epigenetic age, noise can easily hide it or create a false signal. Anyone designing a trial, or an individual tracking their own results, needs to know how many measurements are required to trust a change. This preprint tries to put numbers on that.",
+   "did": "The authors used replicate datasets, in which the same samples were measured more than once, so they could estimate technical noise. They focused on principal component (PC) epigenetic clocks, versions of popular clocks rebuilt to be less noisy. They then modelled how many samples would be needed to separate a real effect from noise in three study designs: a single group measured before and after an intervention, a two-group trial comparing treatment with control, and testing within one individual. They considered effect sizes from 0.1 years to 5 years.",
+   "found": "According to the abstract, clocks differed a great deal in how many tests they needed. For a 1-year effect in a two-group design, the total number of tests ranged from 12, using pcGrimAge measured in buccal (cheek) samples, to 688, using pcHannum measured in blood. Small effects of 0.1 or 0.25 years often required hundreds to thousands of samples. The authors say their results set minimum sample-size benchmarks for designing intervention trials that use epigenetic clocks.",
+   "limits": "This is a bioRxiv preprint and has not been peer reviewed, so its results may change. This synopsis is based on the abstract only; the full text was not read. The abstract does not describe which replicate datasets were used or how large they were, and the estimates depend on how well those datasets reflect real-world testing. The work is a modelling study: it estimates how much data is needed but does not test any intervention. It covers PC clocks only, so the numbers may differ for other clocks. The abstract does not report details for the individual-level design. Competing interests are not described in the abstract.",
+   "terms": [
+    {
+     "term": "Technical noise",
+     "definition": "Variation in results caused by the measurement process rather than real biology."
+    },
+    {
+     "term": "PC epigenetic clocks",
+     "definition": "Clock versions rebuilt from principal components to reduce noise."
+    },
+    {
+     "term": "Effect size",
+     "definition": "How big a change an intervention causes, here in years of epigenetic age."
+    },
+    {
+     "term": "Two-arm design",
+     "definition": "A trial comparing a treated group with an untreated control group."
+    },
+    {
+     "term": "Buccal sample",
+     "definition": "Cells collected by swabbing the inside of the cheek."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gsk3b-mtdna-replication-senescence",
+  "group": "latest",
+  "title": "Increased GSK3β activity inhibits mtDNA replication and impairs mitochondrial function in senescence",
+  "authors": [
+   "Koen Wentinck",
+   "Chengkang Li",
+   "Nazek Noureddine",
+   "Ana Kitanovic",
+   "Sandhya Manohar",
+   "Federico Uliana",
+   "Benjamin D Maier",
+   "Wenshuo Zhao",
+   "Evangelia Petsalaki",
+   "Raphael Johannes Morscher",
+   "Gabriel E Neurohr",
+   "Tatjana Kleele"
+  ],
+  "authorsShort": "Koen Wentinck et al.",
+  "firstAuthor": "Koen Wentinck",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-11-30",
+  "doi": "10.64898/2026.11.27.769418",
+  "url": "https://doi.org/10.64898/2026.11.27.769418",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.11.27.769418",
+   "source": "bioRxiv preprints are free to read (licence: bioRxiv licence (free to read))"
+  },
+  "whyItMatters": "This preprint links the enzyme GSK3β to a drop in mitochondrial DNA in senescent cells, and reports that blocking it restored mitochondrial DNA and dampened the inflammatory signals that ageing cells release.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Senescent cells have permanently stopped dividing but do not die. They release a mix of inflammatory signals, called the senescence-associated secretory phenotype (SASP), that can harm nearby tissue and is thought to contribute to age-related disease. Problems with mitochondria, the cell's power plants, are central to senescence, but what first triggers mitochondrial decline in these cells is not well understood. Mitochondria have their own DNA (mtDNA), which must be copied to keep them working. This preprint asks what controls mtDNA copying in senescent cells.",
+   "did": "The researchers studied senescent cells and tracked mtDNA levels and copying over time. They looked for upstream regulators and focused on glycogen synthase kinase 3β (GSK3β), an enzyme involved in many signalling pathways. They then blocked GSK3β either with drugs or by genetically reducing it (knockdown), and measured mtDNA copying, the cell building block aspartate, mitochondrial membrane potential (a sign of healthy mitochondria) and markers of senescence. The abstract does not specify which cell types or senescence triggers were used.",
+   "found": "According to the abstract, mtDNA levels fell progressively in senescent cells because mtDNA copying slowed, and this was an early feature of senescence. GSK3β activity was raised, and it appeared to deplete mtDNA in two parallel ways. First, it turned down the production of proteins that maintain mtDNA, including TFAM. Second, it rewired cell metabolism so that less aspartate was available to make the nucleotides, the DNA building blocks, needed for copying. Blocking GSK3β with drugs or knockdown restored aspartate, mtDNA copying and mitochondrial membrane potential. Lowering GSK3β also reduced SASP gene activity and SA-β-gal activity, a standard senescence stain. The authors conclude that GSK3β links metabolic rewiring to mtDNA loss and inflammatory signalling in senescence.",
+   "limits": "This is a bioRxiv preprint and has not been peer reviewed, so its results may change. This synopsis is based on the abstract only; the full text was not read. The work appears to be in cultured cells, and the abstract does not report animal or human data, so it is unknown whether the same happens in ageing tissues. GSK3β takes part in many cell processes, so blocking it may have wide side effects. Reduced SASP and SA-β-gal markers do not necessarily mean cells stopped being senescent or that tissue health improved.",
+   "terms": [
+    {
+     "term": "Cellular senescence",
+     "definition": "A state where cells stop dividing permanently but stay alive and active."
+    },
+    {
+     "term": "SASP",
+     "definition": "The mix of inflammatory and other signals released by senescent cells."
+    },
+    {
+     "term": "mtDNA",
+     "definition": "The DNA inside mitochondria, separate from the DNA in the nucleus."
+    },
+    {
+     "term": "TFAM",
+     "definition": "A protein that packages and helps maintain mitochondrial DNA."
+    },
+    {
+     "term": "GSK3β",
+     "definition": "An enzyme that adds phosphate tags to other proteins in many signalling pathways."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "clonal-landscape-hematopoiesis-throughout-life",
+  "group": "latest",
+  "title": "The clonal landscape of human hematopoiesis throughout life",
+  "authors": [
+   "Laila Barakat Norford",
+   "Vijay G. Sankaran"
+  ],
+  "authorsShort": "Laila Barakat Norford et al.",
+  "firstAuthor": "Laila Barakat Norford",
+  "journal": "Developmental Cell",
+  "pubDate": "2026-11-28",
+  "doi": "10.1016/j.devcel.2026.11.002",
+  "url": "https://doi.org/10.1016/j.devcel.2026.11.002",
+  "pmid": "43109621",
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-02: closed; Crossref licence: Elsevier TDM user licence"
+  },
+  "whyItMatters": "A review of how blood stem cells that pick up advantageous DNA mutations with age take over the blood system (clonal hematopoiesis), what shapes which clones win, and how this could be used to predict and prevent blood cancer.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Every day our blood stem cells pick up occasional DNA mutations. Most do nothing, but a few give a stem cell a growth advantage, so its descendants slowly make up a bigger share of the blood. This is called clonal hematopoiesis. It becomes more common with age and is linked to a higher risk of blood cancers and other conditions. Understanding why some clones expand, and how the ageing body influences that race, matters both for basic ageing biology and for predicting who might go on to develop disease.",
+   "did": "This is a review article: the authors summarise and discuss existing research rather than reporting a new experiment. According to the abstract, they cover the factors that shape the clonal makeup of blood stem cells across the lifespan. They focus on how single-letter DNA changes and larger chromosome changes give stem cells a fitness advantage, how ageing bone marrow alters those advantages, and how age-related changes in stem-cell population dynamics shape which clones succeed. They also weigh the strengths and limits of current large population studies and long-term tracking data.",
+   "found": "As a review, the paper does not present new findings. Its main themes, according to the abstract, are that clonal hematopoiesis is driven by fitness-raising somatic mutations in blood stem cells, and that other changes in the stem-cell compartment also steer which clones grow. The authors argue that the advantages these mutations give are not fixed but depend on the ageing bone marrow environment. They discuss how new technologies and larger datasets could improve personalised predictions of disease risk based on a person's blood clones. They also highlight treatment strategies that might block the progression from clonal hematopoiesis to blood cancer.",
+   "limits": "This synopsis is based on the abstract only; the article is paywalled and the full text was not read. As a review, it reflects the authors' selection and interpretation of earlier studies and is not a systematic review with a fixed search method, as far as the abstract shows. The abstract does not name specific genes, risk figures or therapies, so this summary does not give them. The authors themselves note limits in the population-scale and long-term data available. Readers should treat the proposed prediction tools and treatments as directions for research rather than established practice.",
+   "terms": [
+    {
+     "term": "Hematopoiesis",
+     "definition": "The process by which stem cells in bone marrow make all blood cells."
+    },
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "When descendants of one mutated blood stem cell form a large share of blood cells."
+    },
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired during life, not inherited from parents."
+    },
+    {
+     "term": "Fitness advantage",
+     "definition": "A trait that lets a cell grow or survive better than its neighbours."
+    },
+    {
+     "term": "Chromosomal alteration",
+     "definition": "A large change such as a gained, lost or rearranged chunk of a chromosome."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cystic-fibrosis-eti-epigenetic-age-deceleration",
+  "group": "latest",
+  "title": "Elexacaftor/tezacaftor/ivacaftor treatment is associated with epigenetic age deceleration in cystic fibrosis",
+  "authors": [
+   "Josh P. Dyce",
+   "Ana I. Hernandez Cordero",
+   "Michael S. Kobor",
+   "Julie MacIsaac",
+   "Amrit Singh",
+   "Janice M. Leung",
+   "Bradley S. Quon"
+  ],
+  "authorsShort": "Josh P. Dyce et al.",
+  "firstAuthor": "Josh P. Dyce",
+  "journal": "Respiratory Medicine",
+  "pubDate": "2026-11-30",
+  "doi": "10.1016/j.rmed.2026.109327",
+  "url": "https://doi.org/10.1016/j.rmed.2026.109327",
+  "pmid": "43110407",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.rmed.2026.109327",
+   "source": "Crossref licence metadata fetched 2026-12-02: CC BY 4.0"
+  },
+  "whyItMatters": "In a small pilot of eight people with cystic fibrosis, a year of the CFTR-modulator therapy ETI was followed by a drop in GrimAge2 epigenetic age acceleration, hinting that treating the root cause of a chronic disease can move a DNA-methylation clock.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Cystic fibrosis (CF) is an inherited disease caused by faults in a protein called CFTR. It leads to long-term inflammation and damage across several organs, which may speed up biological ageing. A newer triple therapy, elexacaftor/tezacaftor/ivacaftor (ETI), partly restores CFTR function and greatly improves health in many people with CF. Researchers wanted to know whether ETI also changes epigenetic ageing, measured by a DNA-methylation clock, and whether any change tracks with inflammation.",
+   "did": "This was a small pilot study that followed 8 people with CF who had never taken a CFTR modulator. The team profiled DNA methylation in their blood before starting ETI and again after one year of treatment. They calculated DNAmGrimAge2 age acceleration, a clock-based measure linked to mortality risk, adjusted for actual age and for the mix of blood cell types. They used linear mixed-effects models, a method suited to repeated measurements in the same people, to look at links with inflammatory markers and clinical measures such as lung function and sweat chloride.",
+   "found": "According to the abstract, GrimAge2 tracked actual age closely at both time points. Age acceleration fell after treatment, from a median of 1.92 years before ETI to minus 1.70 years after one year, a statistically significant change. This came alongside better lung function (FEV1 percent predicted), lower sweat chloride and improvements in several inflammatory markers. Age acceleration was linked to the inflammatory signal IL-13 at the start only. Changes in age acceleration were not linked to changes in any biomarker or clinical measure. The authors suggest epigenetic ageing in CF may be dynamic and respond to better CFTR function, and call for larger long-term studies.",
+   "limits": "This synopsis is based on the abstract only; the article is listed as open access, but the full text was not read. With just 8 participants and no control group, the study cannot rule out chance, regression to the mean or other changes over the year. The authors note the sample was too small to exclude modest links between clock changes and inflammation or clinical measures. Only one clock was reported in the abstract. A drop in GrimAge2 does not prove that people with CF will live longer or age more slowly in any lasting sense.",
+   "terms": [
+    {
+     "term": "CFTR",
+     "definition": "A channel protein that moves salt and water; faulty in cystic fibrosis."
+    },
+    {
+     "term": "ETI",
+     "definition": "Elexacaftor/tezacaftor/ivacaftor, a triple therapy that improves CFTR function."
+    },
+    {
+     "term": "DNAmGrimAge2",
+     "definition": "A DNA-methylation clock designed to reflect mortality risk."
+    },
+    {
+     "term": "Age acceleration",
+     "definition": "How much older or younger a clock estimate is than actual age."
+    },
+    {
+     "term": "FEV1pp",
+     "definition": "Lung function: air blown out in one second, as percent of expected."
+    }
+   ]
+  }
  }
 ]
