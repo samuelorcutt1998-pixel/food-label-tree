@@ -11502,5 +11502,620 @@
     }
    ]
   }
+ },
+ {
+  "slug": "metaclock-unifies-epigenetic-aging-clocks",
+  "group": "latest",
+  "title": "MetaClock unifies epigenetic aging clocks for improved prediction of chronological and biological age",
+  "authors": [
+   "Yinuo Cheng",
+   "Eric Sun"
+  ],
+  "authorsShort": "Yinuo Cheng et al.",
+  "firstAuthor": "Yinuo Cheng",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-02",
+  "doi": "10.64898/2026.12.01.770688",
+  "url": "https://doi.org/10.64898/2026.12.01.770688",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.01.770688",
+   "source": "bioRxiv preprints are free to read (Crossref licence metadata fetched 2026-12-03: CC BY-NC-ND 4.0)"
+  },
+  "whyItMatters": "Different epigenetic clocks often give conflicting ages for the same person; this preprint proposes MetaClock, a meta-learning model that combines many existing clocks and reports better age and mortality prediction, especially in tissues, platforms and species with little data.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Ageing is hard to measure because it involves many processes at once. Epigenetic clocks have become one of the most popular tools for the job. They are machine-learning models that read chemical tags on DNA (DNA methylation) and turn them into an estimate of age, either the calendar age or a 'biological' age linked to health. Over the past ten years dozens of these clocks have been built, and they often disagree, sometimes giving very different or even opposite answers for the same sample. That makes it hard to know which number to trust, and hard to compare studies. This preprint asks whether many clocks can be combined into a single, more dependable measure.",
+   "did": "The authors built MetaClock, which they describe as an ensemble meta-learning framework. In simple terms, it does not try to replace existing clocks. Instead, it takes the outputs of a large collection of state-of-the-art epigenetic clocks and learns how best to combine them. They trained it to predict both calendar age and a 'physiological age' meant to reflect how the body is actually working. They then tested how well it carried over to new situations where data are scarce: newer DNA methylation array platforms, tissue types that have been studied less, and less-studied species. They also checked how well it predicted death risk and whether it picked up faster ageing in age-related diseases, and they applied it at large scale to look for interventions and exposures that might affect human ageing.",
+   "found": "According to the abstract, MetaClock predicted both calendar age and physiological age better than the individual clocks, with more consistent and easier-to-interpret results. The authors report that it carried over to new settings substantially better, especially on new array platforms, under-profiled tissues and understudied species. They also report that it predicted mortality better and better reflected accelerated ageing in age-related disease. Running it across large datasets pointed to interventions and exposures with possible effects on human ageing, which the authors describe as putative. The abstract does not give the size of the improvements, the specific clocks combined, or which interventions were flagged.",
+   "limits": "This is a bioRxiv preprint and has not been peer reviewed, so its results may change. This synopsis is based on the abstract only; the full text was not read. Because MetaClock is built from existing clocks, it may inherit their shared blind spots, including the risk that training and test data overlap (a problem raised by another preprint posted the same week). The effects of interventions and exposures it identified are described as putative, which means they are leads to test, not proven benefits. A better age predictor is also not the same as a measure that responds reliably to changes in health.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A model that estimates age from DNA methylation patterns at selected sites in the genome."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "A small chemical tag added to DNA that helps switch genes on or off without changing the DNA sequence."
+    },
+    {
+     "term": "Ensemble / meta-learning",
+     "definition": "A machine-learning approach that combines the predictions of several models into one, usually more stable, prediction."
+    },
+    {
+     "term": "Physiological age",
+     "definition": "An estimate of age based on how the body is functioning, rather than years lived."
+    },
+    {
+     "term": "Generalization",
+     "definition": "How well a model trained on one set of data works on new data it has not seen before."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "hidden-methylation-array-reuse-inflates-clock-accuracy",
+  "group": "latest",
+  "title": "Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy",
+  "authors": [
+   "Imad Charradi",
+   "Rongfang Wang"
+  ],
+  "authorsShort": "Imad Charradi et al.",
+  "firstAuthor": "Imad Charradi",
+  "journal": "Research Square (preprint)",
+  "pubDate": "2026-12-01",
+  "doi": "10.21203/rs.3.rs-11898022/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11898022/v1",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11898022/v1",
+   "source": "Research Square preprints are free to read (Crossref licence metadata fetched 2026-12-03: CC BY 4.0)"
+  },
+  "whyItMatters": "The same physical DNA methylation array often shows up under different IDs in public databases, and this preprint shows that letting a clock 'see' a copy of its test sample during training can make its error look several times smaller than it really is.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks are trained and compared using DNA methylation data pooled from public repositories such as GEO. Those repositories treat every sample accession number as a new measurement. But one physical array (one lab test on one sample) can be uploaded more than once under different accessions, for example when a dataset is reanalysed. If that happens, a clock can be tested on a measurement it was already trained on, which makes it look more accurate than it is. Nobody had measured how often this happens or how much it distorts reported accuracy. This matters for anyone comparing clocks or reading claims about how precise they are.",
+   "did": "The authors used array barcodes, the physical identifiers printed on each methylation chip, to link records across GEO series. They audited ComputAgeBench, a public benchmark for ageing clocks, to see how many test records were linked to its released training data. They then scored arrays with and without their own copy present in training, using ridge regression and cross-validated elastic-net models (common clock-building methods), and repeated this after reprocessing the raw data. They also reconstructed the training pool of the MAPLE clock, removed likely copies, and compared the effect with random removals of the same size. Finally, they tested how well different matching methods could find reused arrays and re-ranked clocks under 'relationship-aware' evaluation that keeps related samples apart.",
+   "found": "According to the abstract, about 5 to 6 percent of the audited benchmark records were linked to the benchmark's training split, and some barcode-matched pairs had recorded ages more than a year apart. Having a copy in training cut ridge-regression error roughly sixfold (for example from about 3.5 years to about 0.5 years), and the effect survived reprocessing. The advantage shrank for cross-validated elastic nets as training sets grew larger, but stayed large for ridge at a fixed penalty. In the MAPLE reconstruction, removing about 1,000 candidate copies raised error on exposed benchmark rows more than any of 100 random removals of the same size, and most of that rise came from each row's own copy. Exact matching and fixed similarity cut-offs found few or none of the known reused arrays, while nearest-neighbour ranking placed every known partner first. Similarity alone could not tell reuse apart from repeat measurements of the same person. When evaluation accounted for these relationships, the top clock on the benchmark stayed first and no clock moved more than two places, but some apparently independent disease evidence turned out to come from one family of sources.",
+   "limits": "This is a preprint on Research Square and has not been peer reviewed, so its findings may change. This synopsis is based on the abstract only, although the full text is openly available. The audit covers specific public resources (GEO, ComputAgeBench and a reconstruction of MAPLE's training pool), so the rates found may differ elsewhere. The authors note that sample similarity cannot always separate a reused array from a genuine second measurement of the same person, so some judgements need manual provenance review. Overall clock rankings changed little, so the main warning is about inflated accuracy figures rather than about which clock is best.",
+   "terms": [
+    {
+     "term": "Data leakage",
+     "definition": "When information from the test data slips into training, making a model look better than it really is."
+    },
+    {
+     "term": "Accession number",
+     "definition": "The ID a public database gives each uploaded sample or dataset."
+    },
+    {
+     "term": "Array barcode",
+     "definition": "The unique identifier on a physical DNA methylation chip, which can reveal when the same measurement was uploaded twice."
+    },
+    {
+     "term": "Ridge regression / elastic net",
+     "definition": "Common statistical methods used to build epigenetic clocks from many methylation sites."
+    },
+    {
+     "term": "Benchmark",
+     "definition": "A shared dataset and scoring system used to compare different models fairly."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tert-expression-protects-osteoarthritis-cartilage",
+  "group": "latest",
+  "title": "Conditional TERT Expression Protects OA-Driven Cartilage Degeneration Through Dual Anti-Senescence and Chondroprotective Effects",
+  "authors": [
+   "Christina Fissoun",
+   "Marina Villaverde",
+   "Jie Zhao",
+   "Laura Braud",
+   "Dana Hodroj",
+   "Georges Maroun",
+   "Lina‐Marie Briu",
+   "Victoire de Viry",
+   "Brice Japiot",
+   "Amandine Bastide",
+   "Marie Basset",
+   "Damien Veret",
+   "Cléa Bresson",
+   "Christian Jorgensen",
+   "Marion Sicot",
+   "Maxime Giamberini",
+   "Baptiste Robin",
+   "Vincent Lapinte",
+   "Alexandre David",
+   "Marie Morille",
+   "Jihane Basbous",
+   "Yves‐Marie Pers",
+   "Vincent Géli",
+   "Jean‐Marc Brondello"
+  ],
+  "authorsShort": "Christina Fissoun et al.",
+  "firstAuthor": "Christina Fissoun",
+  "journal": "Aging Cell",
+  "pubDate": "2026-12-02",
+  "doi": "10.1111/acel.70865",
+  "url": "https://doi.org/10.1111/acel.70865",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/acel.70865",
+   "source": "Crossref licence metadata fetched 2026-12-03: CC BY 4.0"
+  },
+  "whyItMatters": "Switching on telomerase (TERT) in stressed joint cells protected mouse cartilage from osteoarthritis, cutting senescence and oxidative DNA damage, and delivering TERT mRNA to human chondrocytes produced similar protective changes, pointing to telomerase as a possible treatment for age-related joint wear.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Osteoarthritis is the most common degenerative joint disease and becomes far more common with age. Cartilage breaks down, the joint lining becomes inflamed and the bone underneath remodels. Cellular senescence, where damaged cells stop dividing and release inflammatory signals, is thought to drive part of this. Telomerase reverse transcriptase (TERT) is the enzyme best known for rebuilding telomeres, the protective caps on chromosome ends that wear down as cells age. This study asks whether turning TERT on in cells under stress can protect cartilage.",
+   "did": "The researchers used a mouse model in which osteoarthritis is triggered by injecting an enzyme (collagenase) into the joint. They engineered the mice so that Tert is switched on only under the control of the p21 promoter, a genetic switch that becomes active in stressed and senescent cells. They then measured joint senescence, oxidative DNA damage in cartilage, markers of healthy cartilage cells (chondrocytes), and glycolysis genes, which run a sugar-burning energy pathway. To test relevance to people, they delivered human TERT mRNA using lipid nanoparticles without PEG into a human chondrocyte cell line and into primary chondrocytes taken from patients with osteoarthritis, and measured cartilage and senescence markers.",
+   "found": "According to the abstract, turning on Tert protected the mouse cartilage from osteoarthritis-related breakdown. It prevented the onset of senescence in the joint, reduced oxidative DNA damage in cartilage, kept chondrocyte marker genes switched on and lessened key features of the disease. Tert also kept glycolysis genes such as Glut1, Hk2 and Pfkfb3 active and increased lactate production, shown by more lysine lactylation, a protein tag that uses lactate. In the human chondrocyte cell line, TERT mRNA raised SOX9, a master regulator of cartilage cells. In patients' chondrocytes, short-term TERT mRNA brought back SOX9, lowered COL1A1 (a scar-type collagen), lowered p21 protein after oxidative stress and reduced inflammatory senescence (SASP) genes, while raising two cartilage components, ACAN and COL2B. The authors conclude that TERT slows osteoarthritis by acting on senescence, energy metabolism and cartilage cell identity together.",
+   "limits": "This synopsis is based on the abstract only; the article is open access but the full text was not read. The main protective evidence comes from one mouse model, in which osteoarthritis is chemically induced, and this may not match slow, age-related joint wear in people. The human work was done in cells in a dish, not in patients. The abstract does not say whether telomere length itself changed, so the benefits may come from TERT roles beyond telomeres. Long-term switching on of telomerase raises cancer-safety questions, which the abstract does not address; the authors' human approach uses short-term mRNA delivery.",
+   "terms": [
+    {
+     "term": "TERT (telomerase)",
+     "definition": "The enzyme subunit that extends telomeres; it also has other roles in the cell."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A state where damaged cells stop dividing but stay alive and release inflammatory signals."
+    },
+    {
+     "term": "SASP",
+     "definition": "Senescence-associated secretory phenotype: the mix of inflammatory molecules senescent cells release."
+    },
+    {
+     "term": "p21 promoter",
+     "definition": "A genetic switch that turns on in stressed or damaged cells; here it is used to switch on Tert only where needed."
+    },
+    {
+     "term": "Chondrocyte",
+     "definition": "The cell type that builds and maintains cartilage."
+    },
+    {
+     "term": "Oxidative DNA damage",
+     "definition": "Chemical damage to DNA caused by reactive oxygen molecules."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "formaldehyde-senescence-nucleotide-excision-repair-h2ax",
+  "group": "latest",
+  "title": "Formaldehyde-induced cellular senescence and impairment of the later stages of nucleotide excision repair: a potential role of histone H2AX",
+  "authors": [
+   "Satoko Ando",
+   "Takashi Suzuki",
+   "Yukako Komaki",
+   "Yuko Ibuki"
+  ],
+  "authorsShort": "Satoko Ando et al.",
+  "firstAuthor": "Satoko Ando",
+  "journal": "Scientific Reports",
+  "pubDate": "2026-12-01",
+  "doi": "10.1038/s41598-026-83109-x",
+  "url": "https://doi.org/10.1038/s41598-026-83109-x",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1038/s41598-026-83109-x",
+   "source": "Crossref licence metadata fetched 2026-12-03: CC BY-NC-ND 4.0"
+  },
+  "whyItMatters": "Repeated low-dose formaldehyde pushed human skin cells into senescence and slowed a late step in repairing UV damage to DNA, and the histone H2AX appeared to protect against both, linking a common pollutant that rises with age to weaker DNA repair.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Formaldehyde is a common environmental pollutant, but the body also makes it, and levels inside the body rise with age. It has been linked to ageing and several diseases. The skin is exposed both to chemicals like formaldehyde and to ultraviolet (UV) light, which damages DNA. Cells fix most UV damage through nucleotide excision repair (NER), a system that cuts out the damaged stretch of DNA and fills in the gap. This study asks whether repeated formaldehyde exposure pushes skin cells into senescence and whether senescent cells repair UV damage less well, with a focus on the histone H2AX, a DNA-packaging protein that helps signal DNA damage.",
+   "did": "The researchers treated human skin fibroblasts (the ASF-4-1 cell line) with formaldehyde at up to 0.2 mM, slightly above normal blood levels, five times over five days, then grew them for two more days. They measured standard senescence markers: beta-galactosidase activity, an oxidation-sensitive dye, and gamma-H2AX, a marked form of H2AX that appears at DNA damage. They also measured gene activity for inflammatory signals (SASP) such as IL-1 and IL-6. They then exposed the cells to UV and tracked the gap-filling step of NER. Finally, they reduced H2AX levels (knockdown) to see how that changed senescence and repair.",
+   "found": "According to the abstract, repeated formaldehyde raised all the senescence markers tested and switched on SASP genes including IL-1 and IL-6. In these formaldehyde-induced senescent cells, the gap-filling step of NER after UV exposure was suppressed, and UV caused more gamma-H2AX than usual. Knocking down H2AX sped up formaldehyde-induced senescence and further weakened the later stages of NER. The authors conclude that formaldehyde induces senescence in skin fibroblasts, that H2AX may protect against senescence through its role in DNA repair, and that formaldehyde-induced senescence may make cells more vulnerable to chemicals whose damage needs NER, which could contribute to cancer.",
+   "limits": "This synopsis is based on the abstract only; the article is open access but the full text was not read. The work used one human fibroblast cell line grown in a dish, with a short, controlled exposure, so it does not show what happens in living skin or over years of real-world exposure. The link to cancer is a proposal by the authors, not something tested here. The abstract does not give effect sizes, so how large the repair slowdown is cannot be judged from it.",
+   "terms": [
+    {
+     "term": "Nucleotide excision repair (NER)",
+     "definition": "A DNA repair system that removes bulky damage, such as UV damage, and fills the gap with new DNA."
+    },
+    {
+     "term": "Gamma-H2AX",
+     "definition": "A chemically tagged form of the histone H2AX that marks sites of DNA damage, especially breaks."
+    },
+    {
+     "term": "Fibroblast",
+     "definition": "A common connective-tissue cell; in skin it makes collagen and other support proteins."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A state where damaged cells stop dividing and release inflammatory signals."
+    },
+    {
+     "term": "Knockdown",
+     "definition": "An experiment that lowers the amount of a specific protein to see what it does."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "jak-inhibitors-epigenetic-age-rheumatoid-arthritis",
+  "group": "latest",
+  "title": "Epigenetic age acceleration and T-cell immunosenescence biomarkers are reduced by Jak inhibitors therapy in rheumatoid arthritis patients",
+  "authors": [
+   "Alicia Usategui",
+   "Gabriel Criado",
+   "Alfonso Peñarroya",
+   "Raquel Zas",
+   "Jennifer Collado",
+   "José L. Pablos"
+  ],
+  "authorsShort": "Alicia Usategui et al.",
+  "firstAuthor": "Alicia Usategui",
+  "journal": "Immunity & Ageing",
+  "pubDate": "2026-12-02",
+  "doi": "10.1186/s12979-026-00616-1",
+  "url": "https://doi.org/10.1186/s12979-026-00616-1",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1186/s12979-026-00616-1",
+   "source": "Crossref licence metadata fetched 2026-12-03: CC BY-NC-ND 4.0"
+  },
+  "whyItMatters": "Three months of JAK-inhibitor therapy in rheumatoid arthritis lowered markers of T-cell ageing and produced a consistent drop across eight DNA-methylation clocks, suggesting immune-ageing measures can be moved by treating inflammation.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Rheumatoid arthritis (RA) is an autoimmune disease in which the immune system attacks the joints, and the immune system of people with RA tends to look older than it should. This immune ageing is thought to feed the disease. JAK inhibitors are tablets that dampen inflammatory signalling inside immune cells. The researchers asked whether these drugs can reverse markers of T-cell ageing and epigenetic age acceleration, a DNA-methylation measure of how fast someone is ageing biologically.",
+   "did": "They followed 48 people with RA who were starting a JAK inhibitor, assessing them before treatment and after three months, and compared them with 31 healthy people matched for age and sex. They used spectral flow cytometry, a way of counting many cell types at once, to measure T-cell subsets linked to senescence or exhaustion, such as CD4 T cells lacking CD28 or carrying CD57 or PD-1. In 23 patients and 22 controls they profiled DNA methylation in blood immune cells (PBMCs) with EPIC v2 arrays. They estimated age acceleration with eight DNA-methylation clocks, including Horvath, Hannum, Levine (PhenoAge), and GrimAge versions 1 and 2, plus DunedinPACE, a pace-of-ageing measure. They also combined all nine into a single overall signal.",
+   "found": "According to the abstract, RA patients had more CD4 T cells with ageing features (lacking CD28, carrying CD57, or both) and more CD4 and CD8 T cells carrying PD-1. After three months of JAK-inhibitor therapy, the share of T cells with these senescence or exhaustion markers fell, especially in patients who responded well by EULAR criteria. All eight methylation clocks moved in the same direction, showing lower age acceleration, although the change in the Hannum clock was not statistically significant. DunedinPACE did not change significantly. The combined nine-measure signal fell significantly. Decreases were seen in both good responders and non-responders, with more consistent clock-level changes in good responders. The authors conclude that immune-ageing markers may be modifiable with treatment in RA.",
+   "limits": "This synopsis is based on the abstract only; the article is open access but the full text was not read. The methylation analysis included only 23 patients, and there was no untreated RA comparison group, so changes cannot be firmly credited to the drug rather than other factors over time. Three months is short, and it is not known whether the changes last. Clocks measured in blood can shift when the mix of immune cell types changes, and lower inflammation may change clock readings without changing deeper ageing. The pace-of-ageing measure, DunedinPACE, did not move.",
+   "terms": [
+    {
+     "term": "JAK inhibitor",
+     "definition": "A drug that blocks Janus kinase enzymes, which relay inflammatory signals inside immune cells."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older (or younger) a person's DNA-methylation age is than their calendar age."
+    },
+    {
+     "term": "Immunosenescence",
+     "definition": "Age-related decline and reshaping of the immune system."
+    },
+    {
+     "term": "CD28 / CD57 / PD-1",
+     "definition": "Surface markers on T cells; losing CD28 or gaining CD57 or PD-1 is linked to ageing or exhausted T cells."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A DNA-methylation measure of how fast a person is ageing right now, rather than a total age."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "parkinsons-leukocyte-telomere-shortening-disease-duration",
+  "group": "latest",
+  "title": "Leukocyte telomere shortening reflects disease duration and accelerated biological aging in Parkinson's disease",
+  "authors": [
+   "Federica Etzi",
+   "Antonio Luigi Manai",
+   "Ornella Sassu",
+   "Daniela Virginia Frau",
+   "Tinuccia Dettori",
+   "Cristina Piras",
+   "Barbara Noli",
+   "Marcello Mario Mascia",
+   "Mario Meloni",
+   "Kais Humaidan",
+   "Monica Puligheddu",
+   "Cristina Cocco",
+   "Paola Caria"
+  ],
+  "authorsShort": "Federica Etzi et al.",
+  "firstAuthor": "Federica Etzi",
+  "journal": "Neurological Sciences",
+  "pubDate": "2026-12-03",
+  "doi": "10.1007/s10072-026-09577-1",
+  "url": "https://doi.org/10.1007/s10072-026-09577-1",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-03: closed; Springer subscription article (abstract read on publisher page)"
+  },
+  "whyItMatters": "In Parkinson's disease, blood-cell telomeres were shorter only in people with longer-standing disease, and tracked disease duration and the inflammatory signal IL-6, suggesting telomere loss is a result of the illness rather than an early warning sign.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Parkinson's disease is a progressive brain disease strongly tied to ageing. Telomeres, the protective caps on chromosome ends, help keep the genome stable and are used as markers of ageing. They shorten naturally over time, but oxidative stress, chronic inflammation and failing mitochondria, all of which are involved in Parkinson's, can speed that up. Earlier studies of telomere length in Parkinson's have given conflicting results. This study measures telomeres in blood cells of people at different stages of the disease and looks at links with inflammation.",
+   "did": "The team measured telomere length in lymphocytes, a type of white blood cell, using Q-FISH, a microscope-based method that uses fluorescent probes to measure telomeres. They also measured blood levels of the inflammatory signals IL-6 and IL-1 beta and the inflammation marker C-reactive protein (CRP). The study included 17 newly diagnosed patients who had not yet taken medication, 35 treated patients with long-standing disease, and 24 healthy people.",
+   "found": "According to the abstract, people with Parkinson's had significantly shorter lymphocyte telomeres than healthy people, and telomere length was linked to how long they had had the disease. This difference held when the newly diagnosed patients were left out, and newly diagnosed patients' telomeres did not differ from those of healthy people. Patients with advanced disease had higher IL-6 and IL-1 beta than healthy people, while CRP did not differ significantly between groups. Telomere length was significantly associated with IL-6 levels. The authors interpret the split between new and long-standing patients as evidence that faster telomere loss is not an inborn tendency but a consequence of living with the disease, and they suggest telomere length reflects cellular ageing, inflammation and disease progression rather than serving as an early diagnostic test.",
+   "limits": "The article is paywalled, so this synopsis is based on the abstract only. The study is small, with fewer than 80 people in total, and it compares different people at one time point rather than following the same people over years, so it cannot show that telomeres shorten as the disease progresses in an individual. Treated patients differ from new patients in medication as well as disease duration, which could affect the results. The abstract does not say how well groups were matched for age, which strongly affects telomere length.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "A repeating DNA sequence with proteins that caps and protects the ends of chromosomes."
+    },
+    {
+     "term": "Q-FISH",
+     "definition": "Quantitative fluorescence in situ hybridization: measuring telomere length with fluorescent probes under a microscope."
+    },
+    {
+     "term": "Lymphocyte",
+     "definition": "A type of white blood cell, including T cells and B cells."
+    },
+    {
+     "term": "IL-6 / IL-1 beta",
+     "definition": "Signalling proteins (cytokines) that drive inflammation."
+    },
+    {
+     "term": "C-reactive protein (CRP)",
+     "definition": "A blood protein made by the liver that rises with inflammation."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ppms-cd4-t-cell-premature-epigenetic-aging",
+  "group": "latest",
+  "title": "Premature aging of CD4+ T cells in primary progressive but not relapsing-remitting multiple sclerosis",
+  "authors": [
+   "Anna-Sophie Gustenberg",
+   "Carolin Walter",
+   "Melanie Eschborn",
+   "Claudia Janoschka",
+   "Anna-Lena Börsch",
+   "Ann-Marie Tobinski",
+   "Monika Stoll",
+   "Dominik Heider",
+   "Gerd Meyer zu Hörste",
+   "Christian Thomas",
+   "Luisa Klotz"
+  ],
+  "authorsShort": "Anna-Sophie Gustenberg et al.",
+  "firstAuthor": "Anna-Sophie Gustenberg",
+  "journal": "Brain Communications",
+  "pubDate": "2026-12-02",
+  "doi": "10.1093/braincomms/fcag454",
+  "url": "https://doi.org/10.1093/braincomms/fcag454",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1093/braincomms/fcag454",
+   "source": "Crossref licence metadata fetched 2026-12-03: CC BY 4.0"
+  },
+  "whyItMatters": "CD4 helper T cells from people with primary progressive multiple sclerosis looked prematurely aged in both gene activity and the Horvath epigenetic clock, while those from relapsing-remitting MS did not, hinting that immune ageing may help explain why the progressive form behaves differently.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Multiple sclerosis (MS) is an inflammatory disease in which the immune system damages the protective coating of nerves in the brain and spinal cord. T cells play a central role. Immune ageing is known to happen in MS, but it was unclear whether it differs between the main forms of the disease, primary progressive MS (PPMS), which worsens steadily, and relapsing-remitting MS (RRMS), which comes in flare-ups, or how it affects the whole T-cell population. This matters because the two forms respond differently to treatment, and treatments tend to work less well in older patients.",
+   "did": "The researchers profiled gene activity and DNA methylation in CD4 (helper) and CD8 (killer) T cells taken from the blood of people with PPMS, people with RRMS and healthy controls. Participants were grouped by age into young (50 or under) and old (over 50). They used RNA sequencing to measure gene activity in untreated cells, and they applied the Horvath epigenetic clock, a DNA-methylation age estimator, to the T cells.",
+   "found": "According to the abstract, RNA sequencing of CD4 T cells, but not CD8 T cells, showed differences in young PPMS patients compared with healthy people of the same age. The genes involved pointed to T-cell ageing (such as FAS and SMAD5), increased protein turnover and breakdown, and metabolic stress. Further analysis confirmed that ageing-related gene patterns were enriched in CD4 T cells from young PPMS patients. The Horvath clock showed significant epigenetic age acceleration in CD4 T cells from PPMS patients but not from RRMS patients. Methylation patterns also pointed to strong innate (fast, non-specific) inflammatory responses in PPMS and adaptive (targeted) immune responses in RRMS. The authors conclude that premature ageing appears selectively in CD4 T cells in PPMS, which might help explain differences between relapsing and progressive MS and age-related differences in treatment response.",
+   "limits": "This synopsis is based on the abstract only; the article is open access but the full text was not read. The abstract does not give the number of participants, so the study size cannot be judged from it. It is a snapshot at one time point, so it cannot show whether T-cell ageing causes progression or results from it. Only one epigenetic clock (Horvath) is named, and clock results in purified cell types can shift with the mix of T-cell subsets. Treatment history may differ between groups; the abstract notes the RNA work used untreated cells.",
+   "terms": [
+    {
+     "term": "PPMS / RRMS",
+     "definition": "Primary progressive MS worsens steadily from the start; relapsing-remitting MS comes in flare-ups followed by recovery."
+    },
+    {
+     "term": "CD4 / CD8 T cells",
+     "definition": "CD4 'helper' T cells coordinate immune responses; CD8 'killer' T cells destroy infected or abnormal cells."
+    },
+    {
+     "term": "Horvath clock",
+     "definition": "An early, widely used epigenetic clock that estimates age from DNA methylation in many tissues."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "When DNA-methylation age is higher than calendar age."
+    },
+    {
+     "term": "RNA sequencing",
+     "definition": "A method that measures the activity of all genes in a sample."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "social-adversity-epigenetic-ageing-framingham-risk",
+  "group": "latest",
+  "title": "Social adversity, epigenetic ageing and the Framingham Risk Score: an investigation in the US My Body My Story and Multi-Ethnic Study of Atherosclerosis populations",
+  "authors": [
+   "Jarvis T Chen",
+   "Nykesha R Johnson",
+   "Sarah Watkins",
+   "Christian Testa",
+   "Matthew Suderman",
+   "Andrew J Simpkin",
+   "Kate Tilling",
+   "Brent Coull",
+   "Immaculata De Vivo",
+   "George Davey Smith",
+   "Ana V Diez Roux",
+   "Caroline Relton",
+   "Nancy Krieger"
+  ],
+  "authorsShort": "Jarvis T Chen et al.",
+  "firstAuthor": "Jarvis T Chen",
+  "journal": "Journal of Epidemiology & Community Health",
+  "pubDate": "2026-12-01",
+  "doi": "10.1136/jech-2025-225781",
+  "url": "https://doi.org/10.1136/jech-2025-225781",
+  "pmid": "43119723",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-03: closed; Europe PMC isOpenAccess N"
+  },
+  "whyItMatters": "In two US cohorts, faster epigenetic ageing (especially GrimAge) was linked to higher predicted heart-disease risk even after accounting for social adversity, environmental exposures and smoking, suggesting the clock signal is not just a stand-in for those exposures.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "People whose epigenetic clocks run fast tend to have a higher risk of cardiovascular disease. But hardship, such as discrimination, poverty and harmful environmental exposures, along with smoking, can affect both the clocks and heart health. That raises the question of whether the clock-heart link is simply a reflection of those exposures. This study tests whether the link holds up after taking them into account.",
+   "did": "The researchers analysed data from two US studies: My Body My Story (Boston, 2008 to 2010) and a subset of the Multi-Ethnic Study of Atherosclerosis (MESA, four US cities, 2010 to 2012). They looked at four 'second-generation' epigenetic clocks, which are built to track health and death risk rather than calendar age: ZhangMortality, PhenoAge, DunedinPoAm and GrimAge. They compared these with the Framingham Cardiovascular Disease Risk Score, a standard estimate of 10-year heart-disease risk. They adjusted for age, blood cell types, adverse social and environmental exposures, and smoking measured both by questionnaire and by DNA methylation. Results were reported separately for women and men and by racial and ethnic group. This was a cross-sectional analysis, meaning each person was measured once.",
+   "found": "According to the abstract, GrimAge showed the most consistent and strongest links with Framingham risk. Among women, after adjusting for age, cell types and all social and environmental factors, each one-standard-deviation increase in GrimAge was linked to a higher Framingham score, ranging from 0.22 among Black non-Hispanic women in MESA to 0.51 among Black non-Hispanic women in My Body My Story. Among men the range was 0.40 (Black non-Hispanic men in MESA) to 0.53 (white non-Hispanic men in My Body My Story). These estimates held up after further adjustment for smoking. The authors conclude that the link between faster epigenetic ageing and heart-disease risk may not simply reflect the impact of adverse social and environmental exposures and smoking.",
+   "limits": "The article is paywalled, so this synopsis is based on the abstract only. Each person was measured at one time, so the study cannot show whether faster epigenetic ageing leads to heart disease. The outcome is a predicted risk score, not actual heart attacks or strokes, and the Framingham score is itself strongly driven by age, blood pressure, cholesterol and smoking. GrimAge partly includes a smoking-related DNA-methylation component, which may complicate the smoking adjustment. The cohorts are from the United States, and the data were collected more than a decade ago.",
+   "terms": [
+    {
+     "term": "GrimAge",
+     "definition": "A second-generation epigenetic clock built to predict lifespan and health risk, using methylation stand-ins for blood proteins and smoking."
+    },
+    {
+     "term": "Framingham Risk Score",
+     "definition": "A standard estimate of a person's chance of heart disease over 10 years, based on age, blood pressure, cholesterol, smoking and diabetes."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A study that measures people at a single point in time."
+    },
+    {
+     "term": "Standardised estimate",
+     "definition": "The change in outcome for a one-standard-deviation change in the exposure, which lets different clocks be compared."
+    },
+    {
+     "term": "Confounding",
+     "definition": "When a third factor affects both the exposure and the outcome, creating a misleading link."
+    }
+   ]
+  }
  }
 ]
