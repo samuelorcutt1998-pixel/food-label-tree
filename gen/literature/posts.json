@@ -12117,5 +12117,308 @@
     }
    ]
   }
+ },
+ {
+  "slug": "epigenetic-age-acceleration-hearing-older-us-adults",
+  "group": "latest",
+  "title": "Epigenetic age acceleration and audiometric hearing sensitivity in older US adults",
+  "authors": [
+   "Xin Jiang",
+   "Qinyi Chen",
+   "Jessica S. West",
+   "Kai Xia",
+   "Fei Zou",
+   "Sherri L. Smith",
+   "Howard W. Francis",
+   "Rong Jiang"
+  ],
+  "authorsShort": "Xin Jiang et al.",
+  "firstAuthor": "Xin Jiang",
+  "journal": "GeroScience",
+  "pubDate": "2026-12-03",
+  "doi": "10.1007/s11357-026-02708-8",
+  "url": "https://doi.org/10.1007/s11357-026-02708-8",
+  "pmid": "43133080",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-04: closed"
+  },
+  "whyItMatters": "In 765 older US adults, faster ageing on the GrimAge and GrimAge2 DNA-methylation clocks went with worse hearing, hinting that hearing decline partly tracks whole-body biological ageing.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Hearing loss is one of the most common problems of later life, and some researchers think it may partly reflect how fast the body as a whole is ageing rather than only wear and tear on the ear. Epigenetic clocks, which estimate biological age from chemical tags (methyl groups) on DNA in blood, offer one way to test that idea. If people whose clocks run ahead of their calendar age also hear worse, it would support the view that hearing decline is tied to general biological ageing. Until now, few studies had looked at this link directly.",
+   "did": "The team used data from older adults in the US National Health and Nutrition Examination Survey (NHANES) cycles of 1999 to 2000 and 2001 to 2002, a total of 765 people who had both DNA-methylation data and hearing tests. They looked at six measures of epigenetic age acceleration, meaning how far a person's clock age sits above or below what is expected for their calendar age: Horvath, Hannum, PhenoAge, GrimAge, GrimAge2 and DunedinPoAm (a 'pace of ageing' measure). Hearing was measured as the pure-tone average in the better ear across four standard frequencies (0.5, 1, 2 and 4 kHz). Moderate hearing loss was defined as a better-ear average above 40 decibels. The statistical models accounted for the survey's sampling design and adjusted for relevant background factors, and the team also explored whether results differed between men and women.",
+   "found": "According to the abstract, average epigenetic age ranged from about 60 years on GrimAge to about 66 years on GrimAge2. Only 3.8% of participants had moderate hearing loss by the study's definition. Two of the six measures, GrimAge acceleration and GrimAge2 acceleration, were linked to poorer hearing: each was associated with a higher (worse) hearing threshold, with estimates of about 1.3 and 1.5 decibels respectively per unit of acceleration, and confidence intervals that did not cross zero. The abstract does not report a clear link for the other four clocks or for moderate hearing loss as a yes-or-no outcome. The authors conclude that faster biological ageing was associated with poorer hearing in older US adults and call for validation in independent groups.",
+   "limits": "The full article is paywalled, so this synopsis is based on the abstract only, and details such as which covariates were adjusted for and the sex-difference results are not described there. The data are cross-sectional, measuring each person once, so the study cannot say whether faster epigenetic ageing causes hearing decline or the reverse. The sample is modest and only a small fraction had moderate hearing loss, which limits power for that outcome. Testing six clocks raises the chance that some links appear by chance. GrimAge includes a smoking-related methylation component, and smoking also harms hearing. The NHANES samples were collected more than 20 years ago, and the authors themselves say independent validation is needed.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older or younger a person's DNA-methylation clock reads compared with their calendar age."
+    },
+    {
+     "term": "GrimAge / GrimAge2",
+     "definition": "Second-generation epigenetic clocks built to predict lifespan and disease risk, using methylation stand-ins for blood proteins and smoking."
+    },
+    {
+     "term": "Pure-tone average (PTA)",
+     "definition": "The average quietest sound a person can hear across a set of test pitches; higher numbers mean worse hearing."
+    },
+    {
+     "term": "NHANES",
+     "definition": "A long-running, nationally representative US survey that combines interviews, exams and lab tests."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A study that measures people at a single point in time."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cigarette-smoking-biological-aging-review",
+  "group": "latest",
+  "title": "Cigarette Smoking and Biological Aging: Molecular Mechanisms, Multi-System Phenotypes, and Biomarker Trajectories",
+  "authors": [
+   "Jin Wang",
+   "Wentao Hu",
+   "Tingting Liang",
+   "Jiaxin Zhang",
+   "Lisha Zhang",
+   "Jianxiang Li"
+  ],
+  "authorsShort": "Jin Wang et al.",
+  "firstAuthor": "Jin Wang",
+  "journal": "Journal of Biochemical and Molecular Toxicology",
+  "pubDate": "2026-12-04",
+  "doi": "10.1002/jbt.71219",
+  "url": "https://doi.org/10.1002/jbt.71219",
+  "pmid": "43134031",
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (publisher)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1002/jbt.71219",
+   "source": "Crossref licence metadata fetched 2026-12-04: CC BY 4.0 (Unpaywall lookup failed)"
+  },
+  "whyItMatters": "A review tying smoking to DNA damage, epigenetic remodelling, telomere shortening and senescence, with a useful warning that epigenetic clocks and telomere length in smokers may track accumulated toxic injury rather than a true ageing rate.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Smoking is still one of the biggest preventable causes of early death and chronic disease, and many of its effects look like accelerated ageing: worse lung function, stiffer arteries, skin changes, cognitive decline and frailty. Several of the processes involved, including DNA damage, changes to DNA-methylation patterns and shorter telomeres, are the same ones that biological-age tests measure. This review pulls that evidence together and asks how far measures like epigenetic clocks can be trusted when applied to smokers.",
+   "did": "This is a narrative review, not a new experiment. The authors summarise evidence linking tobacco exposure to ageing-related changes at several levels. At the molecular and cellular level they cover oxidative stress, mitochondrial dysfunction, impaired autophagy (the cell's recycling system), chronic inflammation, DNA damage, epigenetic remodelling, telomere shortening and senescence signalling. They then connect these to organ-level and clinical features, including decline in lung function, remodelling of the small airways, blood-vessel dysfunction, arterial stiffening, white-matter changes in the brain, cognitive impairment, skin ageing, sensory decline and frailty. They evaluate epigenetic clocks, telomere-length measures, imaging-based 'organ age' scores, physiological tests and frailty indices as tools for estimating biological ageing. They weigh evidence from long-term cohort studies, Mendelian randomisation, animal and cell experiments and studies of people who quit, and they discuss recovery after quitting, newer tobacco and nicotine products, and other exposures that often come with smoking.",
+   "found": "The abstract's central point is a caution: in smokers, biological-age measures may capture the build-up of toxic injury and disease rather than directly reflecting how fast tissues are intrinsically ageing. The authors flag the main weaknesses of the evidence: leftover confounding (smokers differ from non-smokers in many ways), measurement error, pleiotropy in Mendelian randomisation studies (where a gene affects outcomes through more than one route), and differences between populations and tobacco products. Their overall framework treats smoking as a modifiable contributor to age-related functional decline and supports careful, rather than uncritical, use of ageing biomarkers for risk assessment, for tracking interventions such as quitting, and for public-health policy. The abstract does not report new numbers.",
+   "limits": "This synopsis is based on the abstract only; the full text is listed as open access but could not be retrieved automatically. As a narrative review, it reflects the authors' choice and reading of studies rather than a systematic search with pooled estimates, so it is a map of the field rather than new evidence. Much of the underlying human evidence is observational. The review's own conclusion is that biomarker readings in smokers should be interpreted cautiously, which also applies to any claim drawn from it.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A score that estimates biological age from methylation marks at selected sites on DNA."
+    },
+    {
+     "term": "Telomeres",
+     "definition": "Protective caps at the ends of chromosomes that shorten as cells divide and under stress."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A state in which damaged cells stop dividing but stay alive and release inflammatory signals."
+    },
+    {
+     "term": "Mendelian randomisation",
+     "definition": "A method that uses inherited gene variants as natural experiments to test whether an exposure may cause an outcome."
+    },
+    {
+     "term": "Horizontal pleiotropy",
+     "definition": "When a gene variant affects an outcome through a route other than the exposure being studied, which can bias Mendelian randomisation."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "p21-driven-tert-obesity-liver-feminization-aged-mice",
+  "group": "latest",
+  "title": "p21-driven Tert expression induces sex-specific obesity and liver feminization in aged mice",
+  "authors": [
+   "Laura Braud",
+   "Julien Vernerey",
+   "Eleni Siopi",
+   "Maxim Pyatkov",
+   "Zdenka Bartosova",
+   "Per Bruheim",
+   "Miranda Bueno-Arribas",
+   "Michel Leibovici",
+   "Franck Oury",
+   "David J Waxman",
+   "Vincent Geli"
+  ],
+  "authorsShort": "Laura Braud et al.",
+  "firstAuthor": "Laura Braud",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-03",
+  "doi": "10.64898/2026.12.02.770924",
+  "url": "https://doi.org/10.64898/2026.12.02.770924",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.02.770924",
+   "source": "bioRxiv preprints are free to read (Unpaywall 2026-12-04: green, CC BY-NC-ND 4.0)"
+  },
+  "whyItMatters": "Turning telomerase back on is a popular anti-ageing idea, but this mouse preprint finds that switching it on in p21-expressing (stressed or senescent-prone) cells led to obesity and fatty liver in ageing males, a reminder that telomerase effects depend on context.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomerase is the enzyme that rebuilds telomeres, the protective ends of chromosomes that wear down with age. Switching telomerase back on has eased ageing- and obesity-related tissue damage in some animal studies, which makes it an attractive anti-ageing target. But telomerase does more than lengthen telomeres, and its effects on metabolism may depend on where and when it is active. This preprint looks at what happens to body weight and the liver when telomerase is switched on in a specific set of cells over the course of ageing, and whether males and females respond differently.",
+   "did": "The researchers used mice engineered so that TERT, the catalytic part of telomerase, is produced from the p21 gene locus (Cdkn1a). Because p21 switches on in cells under stress and in cells heading toward senescence, TERT is made wherever and whenever p21 is active. Male and female mice were followed during ageing on a standard chow diet. The team tracked body fat, examined the liver for fat build-up, measured food and water intake in metabolic cages (in males), profiled liver fats, ran RNA sequencing on liver tissue to see which genes changed, and used bisulfite sequencing to look at DNA-methylation changes.",
+   "found": "According to the abstract, male mice carrying the p21-driven TERT gained excess fat from around nine months of age, while females did not. Both sexes developed fatty liver, but it was much more pronounced in males. Males ate and drank more, especially early in the dark (active) phase, and their livers built up triglycerides with an altered mix of fatty acids. The liver gene-activity changes were mostly seen in males: many genes normally more active in male livers were turned down and many female-typical genes were turned up, which the authors describe as partial feminisation of the male liver. This coincided with reduced activity of a growth-hormone and STAT5B-linked male gene program and increased activity of genes for fat production, fat handling and the body clock. DNA-methylation changes were found near gene start sites, with increased methylation at the Mup gene cluster.",
+   "limits": "PREPRINT: this work has not yet been peer reviewed, and its findings may change. This synopsis is based on the abstract only. It is a mouse study in one genetically engineered model, so the results may not apply to people or to other ways of activating telomerase. The abstract does not say whether the effects come from telomere lengthening or from other actions of TERT, and it does not report lifespan. Food-intake measurements were described only in males.",
+   "terms": [
+    {
+     "term": "Telomerase (TERT)",
+     "definition": "The enzyme that adds DNA to chromosome ends; TERT is its catalytic, working part."
+    },
+    {
+     "term": "p21 (Cdkn1a)",
+     "definition": "A gene that halts cell division in response to stress and DNA damage and is active in senescent cells."
+    },
+    {
+     "term": "Hepatic steatosis",
+     "definition": "Build-up of fat in the liver, often called fatty liver."
+    },
+    {
+     "term": "Liver feminisation",
+     "definition": "A shift in a male liver's gene activity toward the pattern normally seen in females."
+    },
+    {
+     "term": "Bisulfite sequencing",
+     "definition": "A method that reads which DNA letters carry methyl tags."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "damaged-pyrimidine-nucleosides-uptake-genomic-dna",
+  "group": "latest",
+  "title": "Isotope Tracing Reveals Metabolic Uptake of Damaged Pyrimidine Nucleosides into Genomic DNA",
+  "authors": [
+   "Yixuan Gao",
+   "Jinwoo Shin",
+   "Samyuktha Suresh",
+   "Lisa McPherson",
+   "James M. Ford",
+   "Eric T. Kool"
+  ],
+  "authorsShort": "Yixuan Gao et al.",
+  "firstAuthor": "Yixuan Gao",
+  "journal": "ACS Central Science",
+  "pubDate": "2026-12-02",
+  "doi": "10.1021/acscentsci.6c01452",
+  "url": "https://doi.org/10.1021/acscentsci.6c01452",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (gold)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1021/acscentsci.6c01452",
+   "source": "Unpaywall 2026-12-04: gold, CC BY"
+  },
+  "whyItMatters": "Cells and live mice fed damaged DNA building blocks wrote them straight into their genomes, giving researchers a simple way to create specific DNA lesions and raising the question of whether damaged nucleosides in food carry a genotoxic risk.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "DNA is constantly damaged, and the slow build-up of unrepaired lesions is one of the leading explanations for ageing and cancer. To study how cells repair particular kinds of damage, scientists need ways to create a specific lesion in living cells or animals. Existing methods tend to rely on harsh chemicals or radiation that cause many types of damage at once, or they only work in test-tube or bacterial systems. This study tests a gentler, more targeted approach and, along the way, asks whether cells can pick up damaged DNA building blocks from outside and build them into their own genome.",
+   "did": "The researchers fed human cell lines and live rodents 'damaged' nucleosides, the building blocks used to make DNA. They focused on two common forms of damage: deoxyuridine (dU), which arises when cytosine loses an amino group (deamination), and 5-hydroxydeoxycytidine (5-OHdC), a product of oxidative damage. Cells can recycle nucleosides through so-called salvage pathways, so the idea was that these damaged units might be taken up and copied into DNA. To track where the supplied nucleosides went, the team labelled them with heavy isotopes and measured them in genomic DNA using liquid chromatography and tandem mass spectrometry (LC-MS/MS), a sensitive way to count specific molecules.",
+   "found": "According to the abstract, both damaged nucleosides were built into the genomic DNA of human cell lines and of live mice, and the amount incorporated rose with the dose supplied. The authors report that the feeding method made it possible to compare how much different DNA-repair enzymes contribute to keeping these lesions from accumulating, and that the isotope tracking revealed new information about less-studied routes of nucleoside metabolism. They suggest the approach can help untangle overlapping DNA damage and repair pathways. They also note that, because damaged nucleosides can be salvaged into DNA, exposure to such nucleosides in the human diet may pose a genotoxic risk. The abstract does not give specific incorporation levels or name which repair enzymes mattered most.",
+   "limits": "This synopsis is based on the abstract only; the article is open access, but the full text could not be retrieved automatically. The study is mainly a methods paper and does not test ageing directly. Only two types of pyrimidine damage were examined. The dietary-risk point is raised as a possibility, not measured: the abstract does not report how much damaged nucleoside is present in real foods or whether normal dietary amounts lead to meaningful DNA damage in people. Doses used in cells and mice may differ from real-world exposures.",
+   "terms": [
+    {
+     "term": "Nucleoside",
+     "definition": "A DNA or RNA building block made of a base and a sugar, before phosphate is attached."
+    },
+    {
+     "term": "Nucleotide salvage pathway",
+     "definition": "The cell's recycling route that reuses nucleosides from breakdown or from outside the cell to make DNA."
+    },
+    {
+     "term": "Deoxyuridine (dU)",
+     "definition": "A uracil-containing unit that does not belong in DNA; it can arise when cytosine is damaged by deamination."
+    },
+    {
+     "term": "5-Hydroxydeoxycytidine (5-OHdC)",
+     "definition": "An oxidised form of the DNA building block cytidine, a marker of oxidative damage."
+    },
+    {
+     "term": "Isotope tracing",
+     "definition": "Labelling a molecule with heavier atoms so its fate can be followed by mass spectrometry."
+    },
+    {
+     "term": "Genotoxic",
+     "definition": "Able to damage DNA."
+    }
+   ]
+  }
  }
 ]
