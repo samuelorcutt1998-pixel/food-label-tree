@@ -12420,5 +12420,469 @@
     }
    ]
   }
+ },
+ {
+  "slug": "tert-promoter-mutations-parallel-evolution-blood-stem-cells",
+  "group": "latest",
+  "title": "Parallel evolution of TERT promoter mutations in human hematopoietic stem cells",
+  "authors": [
+   "Schratz KE",
+   "Tassia MG",
+   "Iyer S",
+   "Liu ED",
+   "Yan S",
+   "Biddanda A",
+   "Blackford AL",
+   "McCoy RC",
+   "Armanios M"
+  ],
+  "authorsShort": "Schratz KE et al.",
+  "firstAuthor": "Schratz KE",
+  "journal": "Cell Stem Cell",
+  "pubDate": "2026-12-04",
+  "doi": "10.1016/j.stem.2026.11.011",
+  "url": "https://doi.org/10.1016/j.stem.2026.11.011",
+  "pmid": "43139038",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "likely paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-05: no record yet; no free copy found in Europe PMC"
+  },
+  "whyItMatters": "In people born with short telomeres, blood stem cells repeatedly evolve the same TERT promoter mutation that restores telomere length, a clonal-hematopoiesis form that came with 82% fewer myeloid cancers rather than more.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres, the protective caps on chromosome ends, shorten each time a cell divides. Blood-forming (hematopoietic) stem cells must keep dividing for a whole lifetime, so when telomeres get critically short these stem cells can run out, leading to bone-marrow failure. People who inherit faulty telomerase genes have short telomeres from birth and are especially at risk. At the same time, as everyone ages, some blood stem cells pick up mutations that let them outgrow their neighbours, a process called clonal hematopoiesis, which is usually linked to a higher risk of blood cancer. This study asks what happens when those two forces meet, and finds a striking case where a mutation helps the stem cells survive.",
+   "did": "The researchers studied individuals with inherited telomerase mutations and looked for clonal hematopoiesis in their blood. They focused on gain-of-function mutations in the TERT promoter, the switch region that controls how much of telomerase's main protein component is made; the same mutations are well known in cancer, where they turn telomerase up. Using phylogenetic reconstruction, which rebuilds the family tree of a person's blood cells from their mutations, they traced when and in which stem-progenitor cells these mutations arose. They also compared their findings with population data on clonal hematopoiesis and with conditions that act as stand-ins for short telomeres, such as pulmonary fibrosis, and used modelling to work out what mutation rates and fitness advantages would be needed to explain the patterns.",
+   "found": "According to the abstract, TERT promoter mutations were the most common form of clonal hematopoiesis among people with inherited telomerase mutations. Surprisingly, they were associated with 82% fewer myeloid cancers, the opposite of what clonal hematopoiesis usually signals. The family-tree analysis showed that these mutations arose again and again, independently, in different stem-progenitor cells within one person's lifetime, often at exactly the same DNA letter (the TERTp-124C position). The mutations rescued telomere length and extended the lifespan of the stem-progenitor cells by up to a decade. The same mutations rank among the top 10 clonal hematopoiesis sites in general populations, but they are specific to people with short telomeres or proxies of short telomeres such as pulmonary fibrosis. To explain all this, the authors conclude that the mutations must give an exceptional growth advantage and that this stretch of the TERT promoter mutates up to 1,000 times faster than the genome-wide average.",
+   "limits": "This synopsis is based on the abstract only, because the full article appears to be paywalled. The abstract does not give the number of people studied or how cancer risk was compared, so the 82% figure cannot be put in context here. The work centres on people with inherited telomere disorders, a rare group, and the protective pattern may not carry over to people with normal telomeres. Associations with fewer cancers do not by themselves prove that the mutations prevent cancer, and the same mutations drive telomerase activation in many tumours.",
+   "terms": [
+    {
+     "term": "Hematopoietic stem cell",
+     "definition": "A bone-marrow stem cell that produces all types of blood cells throughout life."
+    },
+    {
+     "term": "TERT promoter",
+     "definition": "The DNA switch region that controls production of TERT, the working part of the telomere-lengthening enzyme telomerase."
+    },
+    {
+     "term": "Clonal hematopoiesis (CH)",
+     "definition": "An expansion of blood cells descended from one stem cell carrying a growth-boosting mutation; common with age."
+    },
+    {
+     "term": "Parallel evolution",
+     "definition": "The same change arising independently more than once, here in different stem cells of one person."
+    },
+    {
+     "term": "Myeloid malignancy",
+     "definition": "A cancer of the myeloid blood-cell line, such as acute myeloid leukaemia or myelodysplastic syndrome."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "mosaic-y-loss-240-new-loci-million-veteran-program",
+  "group": "latest",
+  "title": "Genome-wide analyses identify 240 novel loci for mosaic Y chromosome loss in the Million Veteran Program",
+  "authors": [
+   "Michael Francis",
+   "Bryan R. Gorman",
+   "Tim B. Bigdeli",
+   "Giulio Genovese",
+   "Georgios Voloudakis",
+   "Jaroslav M. Bendl",
+   "Biao Zeng",
+   "Sanan Venkatesh",
+   "Chris Chatzinakos",
+   "Gabriel E. Hoffman",
+   "Erin M. McAuley",
+   "Sun‐Gou Ji",
+   "Kyriacos Markianos",
+   "Daniel R. Dochtermann",
+   "Patrick A. Schreiner",
+   "Elizabeth S. Partan",
+   "Yunling Shi",
+   "Poornima Devineni",
+   "VA Million Veteran Program",
+   "J. Michael Gaziano",
+   "Jennifer Moser",
+   "Sumitra Muralidhar",
+   "Grant D. Huang",
+   "Rachel Ramoni",
+   "Alexander G. Bick",
+   "Pradeep Natarajan",
+   "Themistocles L. Assimes",
+   "Philip S. Tsao",
+   "Derek M. Klarin",
+   "Catherine Tcheandjieu",
+   "Neal S. Peachey",
+   "Sudha K. Iyengar",
+   "Panos Roussos",
+   "Saiju Pyarajan"
+  ],
+  "authorsShort": "Michael Francis et al.",
+  "firstAuthor": "Michael Francis",
+  "journal": "Nature Communications",
+  "pubDate": "2026-12-03",
+  "doi": "10.1038/s41467-026-79691-3",
+  "url": "https://doi.org/10.1038/s41467-026-79691-3",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (gold)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1038/s41467-026-79691-3",
+   "source": "Unpaywall 2026-12-05: gold, CC BY"
+  },
+  "whyItMatters": "The biggest multi-ancestry genetic study yet of age-related Y-chromosome loss in men's blood finds 380 risk loci (240 new) and points to smoking, blood fats and body mass index as possible causes.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1.5
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "As men age, a growing share of their blood cells lose the Y chromosome entirely, a change called mosaic loss of chromosome Y (mLOY). It is the most common large-scale genetic change found in blood and a clear example of somatic, age-acquired genome instability. mLOY has been linked to many health outcomes in men, but it is still not well understood which inherited genes make some men more prone to it, or which lifestyle and metabolic factors actually drive it. Most earlier genetic studies drew heavily on people of European ancestry.",
+   "did": "The researchers detected mLOY in participants of the US Million Veteran Program (MVP), a biobank of 544,112 people, finding it in 106,054 participants of European ancestry, 13,927 of African ancestry and 6,127 of Hispanic/Latino ancestry. They looked at how mLOY related to smoking, obesity and type 2 diabetes. They then ran a genome-wide association meta-analysis combining MVP with UK Biobank, 749,123 people in total (167,899 with mLOY and 581,224 without), to find DNA variants linked to mLOY. They also used methods that account for local ancestry along the genome, integrated gene-activity data to prioritise likely effector genes, and used Mendelian randomization, which uses inherited variants as natural experiments, to test which traits might causally influence mLOY.",
+   "found": "According to the abstract, mLOY was more common in smokers and less common in people with obesity or type 2 diabetes. The combined analysis identified 380 independent genetic risk loci, 230 of them new, and analyses within individual cohorts found 10 more new loci, giving 240 new loci in all. Men in MVP whose mLOY affected a large fraction of cells (more than 10%) showed stronger genetic effects across the risk loci. Ancestry-aware analysis pinpointed signals specific to particular ancestries at the BCL2L1 and SETBP1 genes. Transcriptomic analyses prioritised 51 candidate genes whose genetically predicted activity may causally influence mLOY. Mendelian randomization implicated 13 traits as possible causes of mLOY, including triglycerides, HDL cholesterol and body mass index.",
+   "limits": "This synopsis is based on the abstract only; the article is open access, but its full text was not reviewed here. mLOY is detected from blood genotyping data, so the findings apply to blood cells and men only. The negative links with obesity and diabetes are observational and may reflect other factors. Mendelian randomization relies on assumptions that cannot be fully checked and points to likely, not proven, causes. The abstract does not report the direction of effect for each causal trait. The veteran population differs from the general public in age, sex mix and exposures.",
+   "terms": [
+    {
+     "term": "Mosaic loss of chromosome Y (mLOY)",
+     "definition": "Loss of the Y chromosome in a fraction of a man's blood cells, which becomes more common with age."
+    },
+    {
+     "term": "Genome-wide association study (GWAS)",
+     "definition": "A scan of DNA variants across the genome to find those more common in people with a trait."
+    },
+    {
+     "term": "Locus (plural loci)",
+     "definition": "A position or region in the genome."
+    },
+    {
+     "term": "Mendelian randomization",
+     "definition": "A method that uses inherited gene variants to test whether a trait is likely to cause an outcome."
+    },
+    {
+     "term": "Local ancestry",
+     "definition": "The ancestral origin of each stretch of a person's genome, which can differ along the chromosomes in admixed people."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ptsd-onset-longitudinal-biological-aging-veterans",
+  "group": "latest",
+  "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
+  "authors": [
+   "Kyle J. Bourassa",
+   "Melanie E. Garrett",
+   "Michelle F. Dennis",
+   "Annjanette Stone",
+   "Adrian C. Williams",
+   "Jennifer C. Naylor",
+   "Ashley-Koch AE",
+   "Kimbrel NA",
+   "Beckham JC",
+   "VA Mid Atlantic MIRECC Workgroup"
+  ],
+  "authorsShort": "Bourassa KJ et al.",
+  "firstAuthor": "Bourassa KJ",
+  "journal": "Molecular Psychiatry",
+  "pubDate": "2026-12-03",
+  "doi": "10.1038/s41380-026-03969-7",
+  "url": "https://doi.org/10.1038/s41380-026-03969-7",
+  "pmid": "43132851",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "journal version paywalled; earlier preprint free",
+   "isOpen": true,
+   "url": "https://www.medrxiv.org/content/medrxiv/early/2025/11/27/2025.11.25.25340898.full.pdf",
+   "source": "Unpaywall 2026-12-05: green (medRxiv preprint version, CC BY-NC-ND)"
+  },
+  "whyItMatters": "Over about 12 years in 400 veterans, developing PTSD went with faster epigenetic aging, and easing PTSD symptoms went with slower aging, supporting the idea that treating PTSD could matter for physical health.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "People with posttraumatic stress disorder (PTSD) tend to have worse physical health and higher rates of age-related disease. One explanation is that chronic stress speeds up biological aging. Most studies on this have measured people once, which cannot show whether changes in PTSD go along with changes in aging over time. Newer epigenetic measures, which read biological age or pace of aging from chemical tags on DNA in blood, make it possible to track aging more precisely across years.",
+   "did": "The researchers used data from 400 veterans in the Post-Deployment Mental Health Study who were assessed at two visits roughly 12 years apart. At each visit they measured PTSD status and symptoms and estimated biological aging with three DNA-methylation measures: DunedinPACE, which estimates how fast a person is currently aging, and PC-GrimAge and PC-PhenoAge, which are refined versions of two well-known epigenetic clocks. They then tested whether developing PTSD, recovering from it, or changes in symptom levels were linked to changes in these aging measures between visits.",
+   "found": "According to the abstract, veterans who developed new PTSD between the two visits showed significant increases in biological aging, with similar effect sizes across all three measures (standardised effects between 0.16 and 0.28). Remission from PTSD was not linked to a significant decrease in the rate of aging. However, when the team looked at symptom levels rather than diagnosis, falling PTSD symptoms between visits were linked to slower biological aging over the same period, and rising symptoms to faster aging, again with similar effects across the three measures (standardised effects between 0.06 and 0.09). The authors conclude that PTSD onset and changes in symptoms track longitudinal changes in biological aging, and suggest that preventing PTSD and reducing symptoms could slow aging and lower the risk of poor health.",
+   "limits": "This synopsis is based on the abstract only; the journal version appears paywalled, though an earlier preprint version is freely available. The study is observational, so it cannot prove that PTSD causes faster aging; other factors such as health behaviours, medications or other illnesses could be involved. The sample of 400 veterans is modest and may not represent civilians or women well. Epigenetic measures are estimates from blood and may be influenced by blood cell mix. The symptom-related effects were small, and the abstract does not say how much real-world health difference they represent.",
+   "terms": [
+    {
+     "term": "Posttraumatic stress disorder (PTSD)",
+     "definition": "A mental health condition that can follow trauma, with intrusive memories, avoidance, and heightened alertness."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A DNA-methylation measure of how fast a person is biologically aging, in years of aging per calendar year."
+    },
+    {
+     "term": "PC-GrimAge / PC-PhenoAge",
+     "definition": "Versions of the GrimAge and PhenoAge epigenetic clocks rebuilt from principal components to make them more reliable on repeat testing."
+    },
+    {
+     "term": "Longitudinal study",
+     "definition": "A study that follows the same people over time with repeated measurements."
+    },
+    {
+     "term": "Remission",
+     "definition": "No longer meeting the criteria for a diagnosis."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "long-read-dna-methylation-all-of-us-12983-participants",
+  "group": "latest",
+  "title": "Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants",
+  "authors": [
+   "Sarbani Thakur",
+   "James Li",
+   "Sabrina Chang",
+   "Niyati Jain",
+   "Lin S. Chen",
+   "Brandon L. Pierce"
+  ],
+  "authorsShort": "Sarbani Thakur et al.",
+  "firstAuthor": "Sarbani Thakur",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-03",
+  "doi": "10.64898/2026.12.02.770950",
+  "url": "https://doi.org/10.64898/2026.12.02.770950",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.02.770950",
+   "source": "bioRxiv preprints are free to read (Unpaywall 2026-12-05: green, CC BY)"
+  },
+  "whyItMatters": "Methylation read straight from long-read genome sequencing of about 13,000 All of Us volunteers can run epigenetic clocks at scale, but clock accuracy depends on the sequencing platform and coverage.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks, the leading DNA-based measures of biological age, are almost all built on methylation arrays, chips that read only a selected set of sites in the genome. Long-read whole-genome sequencing, made by companies such as PacBio and Oxford Nanopore (ONT), can read methylation directly at nearly all of the roughly 28 million CpG sites in human DNA, including repetitive and complex regions that arrays miss. Large biobanks are starting to use long-read sequencing for genotyping, which means huge methylation datasets may become available almost as a by-product. Before researchers can use them, including for aging clocks, they need to know how reliable the data are and how different machines compare.",
+   "did": "The team extracted methylation calls from long-read sequencing files for 11,789 PacBio and 2,029 ONT samples in the US All of Us research program. They applied quality control separately for each platform and built matrices of methylation levels and read coverage. They used principal component analysis to find the main sources of variation in the data. For 835 people sequenced on both platforms, they compared methylation estimates directly. They also tested how well existing array-trained epigenetic clocks tracked calendar age on each platform, compared clocks trained on blood with 'pan-tissue' clocks trained on many tissues, and looked at how sequencing depth affected clock performance.",
+   "found": "According to the abstract, about 22.8 million CpG sites passed quality control for PacBio and 23.4 million for ONT. The biggest source of variation was the software model used to call methylation, followed by blood cell composition and ancestry. In people sequenced on both platforms, overall methylation estimates agreed closely (median correlation 0.94), but agreement on person-to-person differences at each site was low (median correlation 0.11), which the authors say was expected. Array-trained epigenetic clocks correlated more strongly with calendar age when run on ONT data than on PacBio data. Blood-trained clocks outperformed pan-tissue clocks on both platforms, and PacBio clock performance improved with higher coverage. The authors provide quality-controlled methylation matrices and processing pipelines as a resource for future studies.",
+   "limits": "PREPRINT: this work has not yet been peer reviewed, and its findings may change. This synopsis is based on the abstract only, although the preprint is free to read. It is mainly a data-resource and methods paper rather than a study of what drives aging. The abstract does not give the clock correlation values, so the size of the platform differences is unclear here. Samples are from blood only. The low agreement on individual-level variation between platforms suggests caution before comparing people measured on different machines.",
+   "terms": [
+    {
+     "term": "Long-read whole-genome sequencing (lrWGS)",
+     "definition": "DNA sequencing that reads very long stretches at once and can detect methylation directly without chemical conversion."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A spot where the DNA letter C is followed by G; the main place methyl tags are added in human DNA."
+    },
+    {
+     "term": "Methylation array",
+     "definition": "A chip that measures methylation at a preselected set of a few hundred thousand to about a million CpG sites."
+    },
+    {
+     "term": "Coverage",
+     "definition": "How many sequencing reads cover a given site; higher coverage gives more reliable measurements."
+    },
+    {
+     "term": "All of Us",
+     "definition": "A large US National Institutes of Health research program collecting health and genomic data from diverse volunteers."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ageing-clocks-limited-value-fibroblast-population-doublings",
+  "group": "latest",
+  "title": "Limited incremental predictive value of ageing clocks for intervention-associated changes in observed cumulative population doublings in human fibroblasts",
+  "authors": [
+   "Xiaofang Wang"
+  ],
+  "authorsShort": "Xiaofang Wang",
+  "firstAuthor": "Xiaofang Wang",
+  "journal": "Research Square (preprint)",
+  "pubDate": "2026-12-03",
+  "doi": "10.21203/rs.3.rs-11962362/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11962362/v1",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://www.researchsquare.com/article/rs-11962362/latest.pdf",
+   "source": "Research Square preprints are free to read (Unpaywall 2026-12-05: green, CC BY)"
+  },
+  "whyItMatters": "A reanalysis of human cell-culture data finds that ageing clocks added little reliable information beyond simple growth measures for predicting how treatments change how long cells keep dividing, a caution for 'rejuvenation' claims based on clocks.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Molecular ageing clocks, most often based on DNA methylation, are increasingly used to judge whether a drug or other intervention 'rejuvenates' cells. But a younger clock reading is only useful if it says something about how the cells actually function. One basic measure of cell function is how many more times a culture of cells can double before it stops growing. This preprint asks whether published clocks predict that capacity better than simply looking at how the cells have been growing.",
+   "did": "The author reanalysed the public Cellular Lifespan Study, a dataset of primary human skin fibroblasts grown for long periods with and without various treatments. Growth records from 84 cultures were used to define the outcome as the observed total number of population doublings by the end of recorded follow-up. Because only 8 cultures had clearly stalled by their last observation, this outcome was not treated as true replicative lifespan. Prediction models were tested by leaving out one donor at a time, with clock selection and tuning repeated inside each training set, and compared models using clocks, simple growth features, or both. Errors were measured as mean absolute error in population doublings.",
+   "found": "According to the abstract, in 42 of 43 treated-versus-control pairs, the treated culture gained fewer population doublings. For predicting remaining doublings across 296 methylation arrays from 8 donor lines, a panel of 24 clocks had an average error of 9.28 doublings versus 9.84 for four growth features, an improvement whose uncertainty range crossed zero; combining growth features with clocks gave 8.39, a modest improvement that did not cross zero. The clock advantage looked larger in a pooled cohort that kept arrays with conflicting source data. For predicting how interventions changed doublings, growth measures alone performed about as well as a simple donor-median reference, and no clock-based model reliably beat growth alone. Only 1 of 24 exploratory single-clock comparisons had an uncertainty range above zero, and a fuller bootstrap gave wider ranges that all included zero. Early clock changes showed only modest associations with later differences in doublings, none surviving correction for multiple testing. The author concludes that clocks reflect where a culture sits in its growth history, but reliable early prediction of intervention effects was not established.",
+   "limits": "PREPRINT: this work has not yet been peer reviewed (Research Square), and its findings may change. This synopsis is based on the abstract only. It is a small retrospective reanalysis of one dataset of skin fibroblasts in culture, in which almost all treatments reduced growth, so it cannot show whether clocks would detect a truly beneficial intervention; the author makes this point. Cell-culture doublings are not the same as ageing in a living person. The author is listed with a private company affiliation.",
+   "terms": [
+    {
+     "term": "Ageing clock",
+     "definition": "A model that estimates biological age from molecular data, most often DNA methylation."
+    },
+    {
+     "term": "Population doubling (PD)",
+     "definition": "One doubling in the number of cells in a culture."
+    },
+    {
+     "term": "Fibroblast",
+     "definition": "A common connective-tissue cell, often used to study cell ageing in the lab."
+    },
+    {
+     "term": "Mean absolute error (MAE)",
+     "definition": "The average size of a model's prediction errors, ignoring direction."
+    },
+    {
+     "term": "Leave-one-donor-out validation",
+     "definition": "Testing a model on each donor's cells after training it only on the other donors."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gestational-diabetes-newborn-telomeres-immune-senescence",
+  "group": "latest",
+  "title": "Gestational Diabetes Mellitus and Developmental Programming: In Utero Effects on Telomere Biology and Immune Senescence in Newborns",
+  "authors": [
+   "Farrukh S",
+   "Baig S"
+  ],
+  "authorsShort": "Farrukh S et al.",
+  "firstAuthor": "Farrukh S",
+  "journal": "Archives of Medical Research",
+  "pubDate": "2026-12-04",
+  "doi": "10.1016/j.arcmed.2026.103554",
+  "url": "https://doi.org/10.1016/j.arcmed.2026.103554",
+  "pmid": "43138792",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "likely paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-05: no record yet; no free copy found in Europe PMC"
+  },
+  "whyItMatters": "Babies of mothers with gestational diabetes had shorter telomeres and more markers of aged immune cells at birth, suggesting the womb environment may set part of a child's biological-aging starting point.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomere length at birth sets a baseline that people carry through life, and shorter telomeres are linked to age-related disease. The idea of developmental programming holds that conditions in the womb can shape long-term health. Gestational diabetes, high blood sugar that first appears in pregnancy, is one of the most common pregnancy complications. This study asks whether it leaves a mark on newborns' telomeres and on markers of immune-cell aging (immunosenescence).",
+   "did": "The researchers recruited 204 mother-newborn pairs from tertiary-care hospitals, comparing pregnancies with gestational diabetes against controls. They measured telomere length with quantitative PCR, used Sanger sequencing to look at common variants (polymorphisms) in telomerase genes, and used flow cytometry to measure two markers of senescent immune cells, CD57 and KLRG1.",
+   "found": "According to the abstract, telomeres were significantly shorter in the gestational-diabetes group, in both mothers and newborns, and mothers' and newborns' telomere lengths were positively correlated (r = 0.533). Among newborns, the CC genotype of a TERT gene variant appeared more often in the gestational-diabetes group. Levels of cells carrying both senescence markers, CD57 and KLRG1, were higher in mother-newborn pairs affected by gestational diabetes. Within the gestational-diabetes group, newborn girls showed longer telomeres and somewhat higher senescence-marker levels than boys, although the reported comparison for the marker had p = 0.34, which is not statistically significant. The authors conclude that maternal metabolic status is associated with early-life cellular and immune changes in newborns.",
+   "limits": "This synopsis is based on the abstract only, because the full article appears to be paywalled. The study is observational with a modest sample, so it cannot show that gestational diabetes causes shorter telomeres; factors such as maternal weight, age or blood-sugar control are not described in the abstract. How many pairs were in each group and which TERT variant was studied are not stated there. The sex difference described as a disparity was not statistically significant for the marker figures given. qPCR telomere measurement is relatively imprecise, and newborn results may not predict later health.",
+   "terms": [
+    {
+     "term": "Gestational diabetes mellitus (GDM)",
+     "definition": "High blood sugar first detected during pregnancy."
+    },
+    {
+     "term": "Telomere length (TL)",
+     "definition": "The length of the protective DNA caps on chromosome ends; it shortens with cell division and age."
+    },
+    {
+     "term": "Immunosenescence",
+     "definition": "The gradual ageing and decline of the immune system."
+    },
+    {
+     "term": "CD57 and KLRG1",
+     "definition": "Surface markers found on immune cells that have divided many times and are considered senescent or late-stage."
+    },
+    {
+     "term": "Developmental programming",
+     "definition": "The idea that conditions before birth shape health and disease risk later in life."
+    }
+   ]
+  }
  }
 ]
