@@ -12884,5 +12884,328 @@
     }
    ]
   }
+ },
+ {
+  "slug": "dna-methylation-aging-landscape-epigenetic-noise-inflammaging",
+  "group": "latest",
+  "title": "In-depth characterization of the DNA methylation aging landscape links epigenetic noise and genotype-specific epigenetic aging to inflammaging",
+  "authors": [
+   "Zhaozhen Du",
+   "Qi Luo",
+   "Xiaolong Guo",
+   "Qianqian Peng",
+   "Zhipeng Li",
+   "Deshuang Huang",
+   "Ritambhara Singh",
+   "Sijia Wang",
+   "Riccardo E. Marioni",
+   "Andrew E. Teschendorff"
+  ],
+  "authorsShort": "Du Z et al.",
+  "firstAuthor": "Du Z",
+  "journal": "npj Aging",
+  "pubDate": "2026-12-04",
+  "doi": "10.1038/s41514-026-00575-3",
+  "url": "https://doi.org/10.1038/s41514-026-00575-3",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "hybrid (open access, CC BY-NC-ND)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41514-026-00575-3",
+   "source": "Unpaywall and nature.com 2026-12-06; published as an accelerated article preview, full text not yet on the web page"
+  },
+  "whyItMatters": "Sorting every age-changing methylation site in blood into ten patterns shows that some 'aging' signals depend on your genotype and that rising methylation noise tracks inflammaging and death risk, which matters for how epigenetic clocks should be read.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks read chemical tags called methyl groups that sit on DNA at hundreds of thousands of sites (CpGs). Many of these sites change as people get older, and the authors note that by recent estimates more than half of the blood methylome shifts with age. But the changes are not all alike: some sites drift steadily up or down, some become more variable between people, and some may change only in people carrying particular genetic variants. Most clocks lump these together into a single number, which makes it hard to know what a high 'biological age' actually reflects. This study tries to map the different kinds of age-related methylation change and link each kind to biology such as inflammation, immune-cell makeup and mortality.",
+   "did": "The team trained a deep-learning model, a convolutional neural network, guided by prior knowledge of what age-related methylation patterns look like, and used it to classify more than 800,000 CpG sites in blood into ten distinct age-related patterns. They then characterised each pattern against chromatin state (how tightly packed and active the surrounding DNA is), the mix of immune-cell types in the sample, markers of inflammaging, existing epigenetic clocks, the person's genotype, and clonal hematopoiesis, the age-related expansion of blood stem-cell clones carrying mutations. The acknowledgements indicate that Generation Scotland methylation data were among the cohorts used; the abstract does not list cohort sizes.",
+   "found": "According to the abstract, age-related methylation in blood falls into ten distinguishable patterns. One pattern is defined by methylation quantitative trait loci, places where a person's inherited DNA sequence controls methylation, so the age-related change is genotype-specific. This pattern pointed to several candidate methylation sites that might sit on the causal path to inflammatory diseases, and these differ from the sites used by existing 'causal' clocks. Another pattern captures age-dependent noise, meaning methylation becoming more erratic with age. This noise pattern was associated with inflammaging and with all-cause mortality. The authors could split the noise into two parts: one driven by how many memory CD8+ T cells are in the blood sample, and another that appears independent of cell type. The authors conclude that exposing this diversity improves mechanistic understanding of age-related methylation.",
+   "limits": "This synopsis is based on the abstract only. The paper is open access, but it was published as an accelerated preview and the full text was not yet available on the journal page when this sweep ran, so sample sizes, effect sizes and the exact mortality results are not given here. The work is observational and computational; associations with inflammaging and mortality do not show that methylation noise causes them. Blood methylation is strongly affected by cell-type mix, which the authors address for one component but which may still confound others. Findings may not carry over to other tissues.",
+   "terms": [
+    {
+     "term": "CpG site",
+     "definition": "A spot in DNA where a C is followed by a G; the usual place where methyl tags are added."
+    },
+    {
+     "term": "Epigenetic noise",
+     "definition": "Increasing randomness or variability of methylation between cells or people with age, rather than a steady shift in one direction."
+    },
+    {
+     "term": "mQTL (methylation quantitative trait locus)",
+     "definition": "A genetic variant that influences how methylated a nearby or distant CpG is."
+    },
+    {
+     "term": "Inflammaging",
+     "definition": "The chronic, low-grade inflammation that tends to rise with age."
+    },
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "Expansion of a blood stem-cell clone carrying an acquired mutation, common in older people."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "opposite-epigenetic-age-trajectories-overgrowth-syndromes",
+  "group": "latest",
+  "title": "Opposite epigenetic age trajectories in overgrowth syndromes",
+  "authors": [
+   "Manuel Rodríguez-Canó",
+   "Mario Cazalla",
+   "Berta Rodes",
+   "Andrés Esteban-Cantos",
+   "Natalia Gallego-Zazo",
+   "Juan Andrés Jiménez-Estrada",
+   "Tomás Valle",
+   "Sergio Ramos",
+   "Lucía Miranda-Alcaraz",
+   "Mónica Mora-Gómez",
+   "Lieguo Yu",
+   "Valeria Vásquez-Amell",
+   "Alfonso González-Jiménez",
+   "Pablo Fernández-Lagos",
+   "Cristina Silván",
+   "Pedro Arias",
+   "María Barreda Sánchez",
+   "M J Sánchez Soler",
+   "José Ramón Arribas",
+   "Encarna Guillén-Navarro",
+   "Mathis Hildonen",
+   "Zeynep Tümer",
+   "David Monk",
+   "Julián Nevado",
+   "Jair Tenorio-Castano",
+   "Pablo Lapunzina"
+  ],
+  "authorsShort": "Rodríguez-Canó M et al.",
+  "firstAuthor": "Rodríguez-Canó M",
+  "journal": "Genetics in Medicine Open",
+  "pubDate": "2026-10-22",
+  "doi": "10.1016/j.gimo.2026.104504",
+  "url": "https://doi.org/10.1016/j.gimo.2026.104504",
+  "pmid": "43141851",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.gimo.2026.104504",
+   "source": "Unpaywall 2026-12-06"
+  },
+  "whyItMatters": "Two childhood overgrowth syndromes push epigenetic clocks in opposite directions (Sotos about 9 years older, one Beckwith-Wiedemann subtype about 4 years younger), a reminder that clock readings can reflect chromatin and imprinting defects rather than aging itself.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks estimate biological age from DNA methylation, and a clock that reads older than a person's real age is often taken as a sign of faster aging. In children, though, a clock that runs fast or slow may instead mean that development is following an unusual path. Overgrowth syndromes are rare genetic conditions in which children grow larger than expected, and many are caused by faults in genes that manage chromatin (how DNA is packaged) or in imprinting, where a gene is switched on or off depending on which parent it came from. That makes them a natural test of what epigenetic clocks are really measuring. The paper first appeared online in October 2026 and was newly indexed in PubMed this week.",
+   "did": "The researchers analysed blood DNA methylation profiles from 140 people with genetically confirmed overgrowth syndromes, including the Beckwith-Wiedemann syndrome spectrum, Sotos, Simpson-Golabi-Behmel, Luscan-Lumish and Rabin-Pappas syndromes, and compared them with 118 healthy controls matched for age and sex. A separate cohort of 490 people with HIV, a condition known to speed up epigenetic clocks, served as a positive control. They measured Horvath epigenetic age acceleration, checked results with the Wu clock built for children's blood, and used a statistical score of methylation variation to gauge how stable each person's methylome was.",
+   "found": "According to the abstract, the syndromes did not share one pattern. People with Sotos syndrome showed clear epigenetic age acceleration, on average about 8.8 years older than expected, together with high methylome instability and widespread loss of methylation. By contrast, Beckwith-Wiedemann spectrum cases with multilocus imprinting disturbance showed epigenetic age deceleration of about 3.6 years, while their overall methylation pattern stayed stable. This slowing was linked to reduced methylation at maternally imprinted sites such as L3MBTL1, MEST and GET1, extending beyond the usual 11p15 region. The opposite directions held when the children's Wu clock was used. Other subgroups looked broadly like controls or only mildly shifted. The authors conclude that the clock changes come from different mechanisms: chromatin-driven instability in Sotos and disturbed developmental timing and imprinting in the Beckwith-Wiedemann subgroup.",
+   "limits": "This synopsis is based on the abstract only; the full paper is open access but was not read for this summary. Several syndrome subgroups are small, which limits confidence in their null results. The data are cross-sectional, so they show differences at one time point, not how clocks change over a lifetime. Clocks built mainly on adults may behave differently in children, which the authors partly address with the Wu clock. Results concern rare syndromes and should not be read as advice about clocks in healthy adults.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older (or younger) a methylation clock says someone is compared with their actual age."
+    },
+    {
+     "term": "Overgrowth syndrome",
+     "definition": "A genetic condition causing larger-than-expected body or organ growth, sometimes with raised tumour risk."
+    },
+    {
+     "term": "Genomic imprinting",
+     "definition": "Switching a gene on or off according to whether it was inherited from the mother or the father, set by methylation."
+    },
+    {
+     "term": "Multilocus imprinting disturbance (MLID)",
+     "definition": "Imprinting errors at several places in the genome rather than one."
+    },
+    {
+     "term": "Hypomethylation",
+     "definition": "Less methylation than normal at a DNA site or region."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "telomere-length-terra-p16-stable-angina-acute-coronary-syndrome",
+  "group": "latest",
+  "title": "Telomere biology in stable angina and acute coronary syndrome: insights into telomere length, lncRNA TERRA, and p16INK4a",
+  "authors": [
+   "Paola Canale",
+   "Jonica Campolo",
+   "Gian Luca Gazzaniga",
+   "Marina Parolini",
+   "Emanuela Piccaluga",
+   "Irene Bossi",
+   "Matteo Maurina",
+   "Jacopo A Oreglia",
+   "Antonella Mercuri",
+   "Stefano Turchi",
+   "Luca Tagliafico",
+   "Rosa Sicari",
+   "Fabrizio d'Adda di Fagagna",
+   "Maria Grazia Andreassi"
+  ],
+  "authorsShort": "Canale P et al.",
+  "firstAuthor": "Canale P",
+  "journal": "GeroScience",
+  "pubDate": "2026-12-05",
+  "doi": "10.1007/s11357-026-02696-9",
+  "url": "https://doi.org/10.1007/s11357-026-02696-9",
+  "pmid": "43142508",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "likely paywalled",
+   "isOpen": false,
+   "url": null,
+   "source": "Unpaywall 2026-12-06: no record returned; no free copy found in Europe PMC"
+  },
+  "whyItMatters": "In 354 people having coronary angiography, shorter blood telomeres and more telomere RNA (TERRA) were each independently linked to both stable angina and heart attack-type presentations, adding a telomere-transcription angle to cardiovascular aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are protective DNA caps on chromosome ends that wear down as cells divide. When they get too short, cells can enter senescence, a permanent stop in division, and short telomeres in blood cells have long been linked to coronary artery disease. Telomeres are also read into an RNA called TERRA, a long non-coding RNA that helps regulate telomere maintenance. Two genes, p16INK4a and p21Cip1, act as brakes on the cell cycle and are common markers of senescence. Little was known about how TERRA behaves in different forms of coronary disease, so this study looks at telomere length, TERRA and the two senescence genes together in patients with stable chest pain and in those with acute coronary syndrome, which includes heart attacks.",
+   "did": "This was a cross-sectional study of 354 patients who underwent coronary angiography, an X-ray test of the heart arteries: 183 had acute coronary syndrome, 119 had stable angina, and 52 had normal angiograms and served as the comparison group. From white blood cells the team measured leukocyte telomere length, the combined amount of TERRA coming from six chromosome ends, and expression of p16INK4a and p21Cip1, all by quantitative PCR. They then used statistical models adjusting for other factors to see which markers were independently linked to each type of disease, and tested whether combining markers could tell patients apart from the comparison group.",
+   "found": "According to the abstract, both patient groups had shorter telomeres and higher TERRA and p16INK4a levels than people with normal arteries, while p21Cip1 was lower in acute coronary syndrome. After adjustment, shorter telomeres and higher TERRA were each independently associated with both stable angina and acute coronary syndrome, with odds ratios reported in the abstract (for example, TERRA had odds ratios of about 3.3 for stable angina and 4.1 for acute coronary syndrome). Higher p16INK4a was independently associated with acute coronary syndrome only. An exploratory model combining telomere length, TERRA and p16INK4a separated each patient group from the normal group with an area under the curve of about 0.74, which is moderate discrimination.",
+   "limits": "This synopsis is based on the abstract only, because the article appears to be paywalled. The design is cross-sectional, so it cannot show whether short telomeres or high TERRA come before heart disease or result from it. The comparison group was small (52 people) and consisted of patients referred for angiography, not the general population. qPCR measures of telomere length and gene expression are relatively imprecise, and the confidence intervals reported are wide. The combined marker model was exploratory and needs testing in an independent group before any clinical use.",
+   "terms": [
+    {
+     "term": "Leukocyte telomere length (LTL)",
+     "definition": "Average telomere length in white blood cells, a common blood marker of cellular aging."
+    },
+    {
+     "term": "TERRA",
+     "definition": "Telomeric repeat-containing RNA, a non-coding RNA copied from telomeres that helps regulate them."
+    },
+    {
+     "term": "p16INK4a and p21Cip1",
+     "definition": "Cell-cycle brake proteins whose rise is a classic marker of cellular senescence."
+    },
+    {
+     "term": "Acute coronary syndrome (ACS)",
+     "definition": "Sudden reduced blood flow to the heart, including heart attack and unstable angina."
+    },
+    {
+     "term": "Odds ratio (OR)",
+     "definition": "How much more (above 1) or less (below 1) likely an outcome is with a given marker level."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "glycine-chloramine-dna-hypomethylation-during-replication",
+  "group": "latest",
+  "title": "Glycine Chloramine Induces Spatially Patterned DNA Hypomethylation During Replication in Colorectal Cancer Cells",
+  "authors": [
+   "Olivia M Damiano",
+   "Shaya J Helem",
+   "Mark B Hampton",
+   "Aaron J Stevens",
+   "Annika R Seddon"
+  ],
+  "authorsShort": "Damiano OM et al.",
+  "firstAuthor": "Damiano OM",
+  "journal": "Environmental and Molecular Mutagenesis",
+  "pubDate": "2026-12-03",
+  "doi": "10.1002/em.70095",
+  "url": "https://doi.org/10.1002/em.70095",
+  "pmid": "43133734",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "hybrid (open access, CC BY-NC-ND)",
+   "isOpen": true,
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/em.70095",
+   "source": "Unpaywall 2026-12-06"
+  },
+  "whyItMatters": "A single dose of an inflammatory oxidant just before DNA copying left cells with patterned loss of methylation near chromosome ends, a possible route by which chronic inflammation could scramble the epigenome.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "DNA methylation patterns have to be copied every time a cell divides. After DNA is replicated, enzymes called DNA methyltransferases re-add methyl tags to the new strand, and they depend on a steady supply of methyl donors from the cell's metabolism. Inflammation releases reactive oxidants from immune cells such as neutrophils, and these can disturb nearby cells. The authors asked whether such an oxidant could interfere with the copying of methylation and leave lasting gaps. This matters for aging research because loss and drift of methylation, and the ticking of epigenetic clocks, are thought to be shaped in part by inflammation and cell division.",
+   "did": "The team worked with HCT116 human colorectal cancer cells grown in the lab. They synchronised the cells so all were at the same point, just before DNA replication, then exposed them to a dose of glycine chloramine that was not high enough to kill them. Glycine chloramine is a fairly long-lived oxidant formed downstream of hypochlorous acid, the bleach-like chemical neutrophils make. After replication, they profiled methylation across the genome with the Illumina MethylationEPIC v2 array and compared treated with untreated cells, including estimates from several methylation-based age clocks.",
+   "found": "According to the abstract, the treatment changed methylation at 554 CpG sites, and almost all of them (540) lost methylation rather than gained it. The changes were concentrated towards the ends of chromosomes, even after accounting for where the array's probes sit, repeating a pattern the group had previously seen in lymphoma cells. The Horvath clock estimate rose by about three years, but six other methylation-based estimators showed no significant change. The authors propose that exposure right before replication creates a temporary shortage of methyl donors, so methylation is not faithfully restored on new DNA, giving selective and spatially patterned loss.",
+   "limits": "This synopsis is based on the abstract only, although the article is open access. The work used a single cancer cell line in a dish with one oxidant dose, so it may not reflect normal tissues or the long-term, low-level inflammation of aging. Cancer cells already have abnormal methylation. The three-year Horvath shift was not confirmed by six other clocks, so it should not be read as evidence of accelerated aging. The methyl-donor deficit is a proposed model; the abstract does not report measuring it directly.",
+   "terms": [
+    {
+     "term": "DNA methylation maintenance",
+     "definition": "Re-adding methyl tags to newly copied DNA so the pattern survives cell division."
+    },
+    {
+     "term": "Methyl donor",
+     "definition": "A molecule, mainly S-adenosylmethionine, that supplies methyl groups for methylation."
+    },
+    {
+     "term": "Glycine chloramine",
+     "definition": "A reactive oxidant formed when hypochlorous acid from immune cells reacts with the amino acid glycine."
+    },
+    {
+     "term": "Hypomethylation",
+     "definition": "Loss of methyl tags at DNA sites compared with normal."
+    },
+    {
+     "term": "Horvath clock",
+     "definition": "An early, widely used multi-tissue epigenetic clock that estimates age from methylation."
+    }
+   ]
+  }
  }
 ]
