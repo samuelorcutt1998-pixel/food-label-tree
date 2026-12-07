@@ -13207,5 +13207,319 @@
     }
    ]
   }
+ },
+ {
+  "slug": "telomere-mobility-progeria-icmt-inhibition",
+  "group": "latest",
+  "title": "Increased Telomere Mobility in Progeria Is Restored by Isoprenylcysteine Carboxyl Methyltransferase Inhibition",
+  "authors": [
+   "Gabriella Gagliano",
+   "Alex Raterink",
+   "Xijie Yang",
+   "Martin O. Bergo",
+   "Anna-Karin Gustavsson"
+  ],
+  "authorsShort": "Gagliano G et al.",
+  "firstAuthor": "Gagliano G",
+  "journal": "Aging Cell",
+  "pubDate": "2026-12-06",
+  "doi": "10.1111/acel.70878",
+  "url": "https://doi.org/10.1111/acel.70878",
+  "pmid": "43144994",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/acel.70878",
+   "source": "Aging Cell is a fully open-access journal; Crossref lists a CC BY 4.0 licence (checked 2026-12-07)"
+  },
+  "whyItMatters": "In skin cells from children with progeria, telomeres wander around the nucleus far more than normal; the approved drug lonafarnib only partly calmed this, while an experimental ICMT inhibitor fully restored normal motion.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Hutchinson-Gilford progeria syndrome (HGPS) is a rare genetic disease in which children show signs of accelerated aging. It is caused by progerin, a faulty form of the protein lamin A, which builds up at the nuclear envelope, the double membrane and protein mesh that surrounds a cell's DNA. Progerin weakens this mesh (the nuclear lamina), and the authors note that this leads to genome instability and the accelerated aging features of the disease. The structural damage to the nucleus is well described. Much less is known about how progerin changes the way chromosomes move inside the living nucleus from moment to moment, or whether current and emerging treatments can fix that. Because genome instability is one of the recognised hallmarks of aging, progeria is a useful model for asking how damage to the nucleus's scaffolding feeds into DNA-level aging.",
+   "did": "The team used single-particle tracking, a microscopy method that follows individual glowing spots over time, to watch telomeres, the protective caps at the ends of chromosomes, inside living fibroblasts (connective-tissue cells) taken from people with HGPS and from healthy controls. From each telomere's path they measured how large an area it scanned, how fast it spread out (its diffusion coefficient) and how far it jumped between frames. They then treated HGPS cells with two drugs: lonafarnib, a farnesyltransferase inhibitor described as clinically relevant, and C75, an inhibitor of the enzyme ICMT, and asked whether either drug moved telomere motion back towards the healthy pattern.",
+   "found": "Telomeres in HGPS cells were significantly more mobile than in healthy cells: they covered larger areas, had higher diffusion coefficients and made larger jumps. Lonafarnib partly rescued this, shifting telomere motion back towards healthy-control levels. C75 gave a complete rescue for every motion measure the team quantified. The authors conclude that their work gives a quantitative way to see how mutations in the nuclear lamina disturb chromosome behaviour and how well progeria treatments correct it, and they propose that abnormal telomere mobility is a defining and previously underappreciated hallmark of aging driven by nuclear envelope defects.",
+   "limits": "This synopsis is based on the abstract only; the full text was not reviewed. The abstract does not say how many patient and control cell lines were studied, what drug doses were used or how large the differences were. The work was done in cells grown in a dish, not in tissues or patients. Telomere motion is a measure of how chromatin behaves; the abstract does not show that restoring it improves DNA damage, cell health or disease outcomes. C75 is an experimental compound, and HGPS is a rare single-gene disease, so how far this extends to ordinary human aging is an open question.",
+   "terms": [
+    {
+     "term": "Hutchinson-Gilford progeria syndrome (HGPS)",
+     "definition": "A rare genetic disease that causes features of accelerated aging in childhood."
+    },
+    {
+     "term": "Progerin",
+     "definition": "A mutant, permanently lipid-tagged form of lamin A that accumulates at the nuclear envelope in HGPS."
+    },
+    {
+     "term": "Nuclear lamina",
+     "definition": "A protein mesh lining the inside of the nuclear envelope that supports the nucleus and helps organise chromosomes."
+    },
+    {
+     "term": "Telomere",
+     "definition": "The repetitive DNA cap at each chromosome end that protects it from damage."
+    },
+    {
+     "term": "Single-particle tracking",
+     "definition": "A microscopy technique that records the path of individual labelled molecules or spots over time."
+    },
+    {
+     "term": "Diffusion coefficient",
+     "definition": "A number describing how quickly something spreads out through random movement."
+    },
+    {
+     "term": "Lonafarnib",
+     "definition": "A farnesyltransferase inhibitor, a drug that blocks attachment of the farnesyl lipid tag that helps anchor progerin to the membrane."
+    },
+    {
+     "term": "ICMT",
+     "definition": "Isoprenylcysteine carboxyl methyltransferase, an enzyme that finishes processing lipid-tagged proteins such as progerin; C75 blocks it."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "resistance-training-leukocyte-telomere-length-us-men",
+  "group": "latest",
+  "title": "Associations between resistance training and leucocyte telomere length in US males",
+  "authors": [
+   "Gioi Spinello",
+   "Yiwen Zhang",
+   "Immaculata De Vivo",
+   "Tatiana Moro",
+   "Antonio Paoli",
+   "Edward L. Giovannucci"
+  ],
+  "authorsShort": "Spinello G et al.",
+  "firstAuthor": "Spinello G",
+  "journal": "Experimental Gerontology",
+  "pubDate": "2026-12-07",
+  "doi": "10.1016/j.exger.2026.113414",
+  "url": "https://doi.org/10.1016/j.exger.2026.113414",
+  "pmid": "43144800",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "likely open access (Crossref lists CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.exger.2026.113414",
+   "source": "Crossref licence metadata 2026-12-07; Unpaywall had no record yet, so access on the publisher site was not confirmed"
+  },
+  "whyItMatters": "In 2,426 US men, lifting weights, even two hours or more a week, was not linked to longer blood telomeres: a useful reality check on claims that strength training protects telomeres.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are the protective caps on the ends of chromosomes. They tend to shorten as cells divide and as people age, and leukocyte (white blood cell) telomere length is widely used as a biomarker of biological aging. The authors note that telomeres are sensitive to inflammation, which can speed their loss, and that physical activity, especially aerobic exercise, may help preserve them. Resistance training (lifting weights or other strength work) has been linked to lower inflammation and is sometimes promoted as an anti-aging intervention, but whether it is related to telomere length has been much less clear. For anyone who lifts with longevity in mind, this is a direct test of one popular claim.",
+   "did": "The researchers used data from the Health Professionals Follow-up Study, a long-running cohort of male US health professionals. They included men who gave blood samples between 1993 and 1995, had a leukocyte telomere length measurement and reported on their resistance training. Men with diabetes, cancer or cardiovascular disease at or before the blood draw were excluded, leaving 2,426 participants. This was a cross-sectional analysis, meaning training and telomere length were compared at a single point in time. Telomere length was log-transformed and converted to z-scores, and the team used multivariable linear regression to adjust for other factors, reporting differences in standard-deviation units with 95% confidence intervals. They also looked at training duration, up to 120 minutes or more a week, and at aerobic activity and resistance training together.",
+   "found": "Compared with no resistance training, doing any resistance training was not associated with longer telomeres after adjustment (beta 0.01 standard deviations; 95% CI -0.08 to 0.11). Training for longer, up to at least 120 minutes a week, was also not significantly associated with telomere length (beta 0.09; 95% CI -0.10 to 0.28). In joint analyses, combining aerobic activity with resistance training did not show a clear association either. The authors conclude that higher levels of resistance training were not significantly linked to longer telomeres in this group and that studies with more detailed training measures are needed.",
+   "limits": "This synopsis is based on the abstract only. A cross-sectional design cannot show cause and effect or track how telomeres change over time. Training was self-reported, and the abstract notes that more detailed training assessments are needed. The sample is men only, all health professionals, and the blood samples are from the mid-1990s, so results may not apply to women, other groups or modern training styles. A null result in one cohort does not prove resistance training has no effect on telomeres, and telomere length is only one of many aging markers; this study says nothing about strength training's other well-documented health effects.",
+   "terms": [
+    {
+     "term": "Leukocyte telomere length (LTL)",
+     "definition": "The average length of telomeres in white blood cells, a common blood biomarker of biological aging."
+    },
+    {
+     "term": "Resistance training",
+     "definition": "Exercise against a load, such as weights or bands, to build strength and muscle."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A study that measures exposure and outcome at the same point in time, so it shows associations, not causes."
+    },
+    {
+     "term": "Multivariable adjustment",
+     "definition": "Statistically accounting for other factors, such as age or smoking, that could confound a comparison."
+    },
+    {
+     "term": "95% confidence interval (CI)",
+     "definition": "A range of values compatible with the data; an interval spanning zero means no clear association."
+    },
+    {
+     "term": "z-score",
+     "definition": "A value expressed as the number of standard deviations from the group average."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "coupled-cg-non-cg-dna-methylation-brain-aging",
+  "group": "latest",
+  "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+  "authors": [
+   "Alejandro González-Ramón",
+   "Matthew A. Kocher",
+   "Raúl F. Pérez",
+   "Agustín F. Fernández",
+   "Mario F. Fraga",
+   "Jose V. Sanchez-Mut"
+  ],
+  "authorsShort": "González-Ramón A et al.",
+  "firstAuthor": "González-Ramón A",
+  "journal": "Nature Communications",
+  "pubDate": "2026-12-05",
+  "doi": "10.1038/s41467-026-79948-x",
+  "url": "https://doi.org/10.1038/s41467-026-79948-x",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41467-026-79948-x",
+   "source": "OpenAlex and Unpaywall 2026-12-07: gold; Crossref licence CC BY-NC-ND 4.0"
+  },
+  "whyItMatters": "Two kinds of DNA methylation in brain cells become increasingly locked together with age in humans, chimpanzees and mice, a conserved 'coupled methylation' signature tied to switched-on developmental genes and weaker synaptic genes.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1.5
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "DNA methylation, small chemical tags on DNA that help control which genes are switched on, changes across the genome as we age. These changes are the basis of epigenetic clocks, but the authors note that the principles behind them remain unclear. Most methylation sits at CG sites, where the letter C is followed by G. Neurons are unusual in also carrying a lot of methylation at non-CG sites. The brain is central to healthy aging, so understanding how its methylation is reorganised over a lifetime could help explain age-related changes in brain function and help interpret aging clocks built from brain tissue.",
+   "did": "The researchers compared CG and non-CG methylation and how they relate to each other with age in humans, chimpanzees and mice, and looked at whether this relationship is conserved across species. They then analysed in depth where in the genome age-related changes occur, in terms of chromatin domains (regions of DNA packaged in more open or more closed ways) and the surrounding DNA sequence, and linked these patterns to gene expression. The abstract does not give sample sizes, the brain regions or cell types studied, or the sequencing methods used.",
+   "found": "They report a coupling between CG and non-CG methylation, which they call Coupled Methylation, that strengthens with age in all three species. In-depth analysis showed that it arises from two mechanistically distinct processes, which separate age-related methylation changes into opposing chromatin domains and sequence contexts. These processes have both programmatic (orderly, seemingly built-in) and stochastic (random, drift-like) features. The programmatic features were associated with increased expression of developmental genes normally kept silent by the Polycomb system, while the stochastic features were associated with decreased expression of cell-identity and synaptic pathways. The authors propose Coupled Methylation as an evolutionarily conserved epigenetic hallmark of aging and a framework for interpreting age-related methylation changes across vertebrate brains.",
+   "limits": "This synopsis is based on the abstract only; the article is open access, but its full text was not reviewed for this summary. The abstract gives no numbers, sample sizes or effect sizes, so the strength of the associations cannot be judged here. Links between methylation patterns and gene expression are associations and do not by themselves show that one causes the other. How these brain-specific patterns relate to blood-based epigenetic clocks, or to cognitive aging in living people, is not addressed in the abstract.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "Addition of a methyl group to DNA, usually on the base cytosine, which helps regulate gene activity."
+    },
+    {
+     "term": "CG (CpG) site",
+     "definition": "A spot where cytosine is followed by guanine; the most common location of DNA methylation."
+    },
+    {
+     "term": "Non-CG methylation",
+     "definition": "Methylation at cytosines not followed by guanine; abundant in neurons."
+    },
+    {
+     "term": "Chromatin domain",
+     "definition": "A region of the genome with a particular packaging state, more open (active) or more compact (silent)."
+    },
+    {
+     "term": "Polycomb",
+     "definition": "A group of proteins that keep many developmental genes switched off in mature cells."
+    },
+    {
+     "term": "Epigenetic drift",
+     "definition": "Gradual, partly random change in methylation patterns with age."
+    },
+    {
+     "term": "Synaptic pathways",
+     "definition": "Sets of genes needed for synapses, the connections through which neurons communicate."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "childhood-poverty-epigenetic-aging-fourteen-clocks-multiverse",
+  "group": "latest",
+  "title": "Childhood Poverty and Epigenetic Aging in Fourteen Clocks: A Multiverse Analysis of the Future of Families and Child Wellbeing Study",
+  "authors": [
+   "Jamie Lars Hanson"
+  ],
+  "authorsShort": "Hanson JL",
+  "firstAuthor": "Hanson JL",
+  "journal": "medRxiv (preprint)",
+  "pubDate": "2026-12-05",
+  "doi": "10.64898/2026.12.03.26369597",
+  "url": "https://doi.org/10.64898/2026.12.03.26369597",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://www.medrxiv.org/content/medrxiv/early/2026/12/05/2026.12.03.26369597.full.pdf",
+   "source": "medRxiv preprints are free to read (OpenAlex 2026-12-07: green)"
+  },
+  "whyItMatters": "Testing 18,144 ways of analysing the same children shows that whether childhood poverty 'speeds up' epigenetic aging, and even in which direction, depends mostly on which clock you pick: a caution for reading any epigenetic-age result.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks estimate biological age from DNA methylation. Several studies have linked growing up in poverty to faster epigenetic aging, but the author notes that the findings are inconsistent, and that studies differ in which clock they use, how they measure poverty, which covariates they adjust for and how they handle technical issues. When results can swing with these choices, it is hard to know what is real. A multiverse analysis tackles this by running every reasonable combination of choices and looking at the whole spread of answers, rather than reporting one chosen analysis.",
+   "did": "The study used the Future of Families and Child Wellbeing Study, a US birth cohort with saliva DNA methylation for 2,039 children at age 9, age 15 or both. The author crossed 14 epigenetic clock scores with 9 measures of income-to-needs and material hardship from birth to age 9, 2 ages, 3 covariate sets, 3 ways of adjusting for cell composition, 4 approaches to handling array and batch effects, and adjustment or not for childhood adversity. This gave 18,144 analysis specifications, each tested against a permutation null, a reference built by shuffling the data to show what chance alone would produce.",
+   "found": "Greater poverty was associated with a faster pace of aging (median 0.051 standard deviations per standard deviation of poverty; 50.4% of specifications significant, all positive; permutation P = .002) and with older estimates on second-generation clocks (median 0.022; 24.9% significantly positive; P = .002). First-generation clocks showed the reverse, with poverty linked to younger estimates (median -0.027; 29.6% significantly negative; P = .002), and the pediatric clock was unrelated to poverty (P = .60). Clock choice explained 77% of the variation in estimates. Income-to-needs measures replicated far more often than material hardship (62.3% versus 8.9% of pace-of-aging specifications significant), and adjustment for race and ethnicity was the next largest source of variability. Effects were small: each standard deviation of poverty corresponded to about 0.8% faster aging on DunedinPACE. The author concludes that the choice of clock determines whether childhood poverty appears to accelerate epigenetic aging, and in which direction.",
+   "limits": "PREPRINT: this work has not yet been peer reviewed (medRxiv), and its findings may change. This synopsis is based on the abstract only. Methylation was measured in saliva, and most clocks were built from blood, so tissue differences may matter. The design is observational and cannot show that poverty causes changes in methylation. The study covers one US cohort of children followed to age 15, so it cannot say whether these differences predict later health. The small effect sizes mean the findings say more about how to read clocks than about any individual child.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A model that estimates biological age from DNA methylation at selected sites."
+    },
+    {
+     "term": "First- and second-generation clocks",
+     "definition": "Early clocks trained to predict chronological age, versus later ones trained on health or mortality-related measures."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A methylation measure of the current pace of biological aging rather than accumulated age."
+    },
+    {
+     "term": "Multiverse analysis",
+     "definition": "Running every reasonable combination of analysis choices to see how much results depend on them."
+    },
+    {
+     "term": "Permutation null",
+     "definition": "A baseline built by repeatedly shuffling the data to show what results chance alone would produce."
+    },
+    {
+     "term": "Income-to-needs ratio",
+     "definition": "Household income divided by the poverty threshold for that family size."
+    }
+   ]
+  }
  }
 ]
