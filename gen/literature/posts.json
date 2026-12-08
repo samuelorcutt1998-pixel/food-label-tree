@@ -13521,5 +13521,167 @@
     }
    ]
   }
+ },
+ {
+  "slug": "terc-deficient-zebrafish-telomeropathy-aging-model",
+  "group": "latest",
+  "title": "A Telomerase RNA Component-Deficient Zebrafish Model Recapitulates Features of Telomeropathy-Associated Aging",
+  "authors": [
+   "Miriam Fernández-Lajarín",
+   "Diana García-Moreno",
+   "Jesús García-Castillo",
+   "David Hernández-Silva",
+   "Victoriano Mulero",
+   "Francisca Alcaraz-Pérez",
+   "María Luisa Cayuela"
+  ],
+  "authorsShort": "Fernández-Lajarín M et al.",
+  "firstAuthor": "Fernández-Lajarín M",
+  "journal": "Aging Cell",
+  "pubDate": "2026-12-08",
+  "doi": "10.1111/acel.70809",
+  "url": "https://doi.org/10.1111/acel.70809",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/acel.70809",
+   "source": "Aging Cell is a fully open-access journal; Crossref lists a CC BY 4.0 licence (checked 2026-12-08). The publisher site blocked automated full-text retrieval, so only the abstract was used."
+  },
+  "whyItMatters": "Zebrafish missing the RNA half of telomerase lose telomere length, live shorter, become infertile and decline over generations, giving researchers a new living model of telomere-driven aging beyond the usual TERT-focused animals.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are the protective caps at the ends of chromosomes, and their dysfunction is counted among the central hallmarks of aging. When telomeres cannot be maintained, people can develop a group of inherited conditions called telomeropathies, which include features of early aging. Telomeres are maintained by telomerase, an enzyme complex with two core parts: a protein (TERT, telomerase reverse transcriptase) and an RNA template (TERC, the telomerase RNA component). The authors point out that most animal models have focused on TERT, even though disease-causing variants are found in several parts of the complex in patients, including TERC and telomere-associated proteins. Because people with telomeropathies carry different faulty genes, researchers need a range of animal models to study them, and that is the gap this paper sets out to fill.",
+   "did": "The team created and characterised a stable line of zebrafish lacking a working terc gene. Zebrafish are small vertebrates that are widely used in aging and blood-development research because they breed quickly and their embryos are transparent. The researchers then followed these terc-deficient fish over their lives and across generations, looking at telomere length, lifespan, fertility, blood-cell development and signs of tissue dysfunction, and compared what they saw with what has been reported for tert-deficient zebrafish.",
+   "found": "According to the abstract, loss of terc caused telomeres to shorten progressively, shortened lifespan, made the fish infertile and produced a decline over successive generations, which fits with telomeres not being maintained properly. Fish lacking both copies of terc also showed changes in blood-cell formation during development and early signs of tissue dysfunction linked with premature aging. These features largely overlapped with those already described in tert-deficient fish, which the authors take as evidence that the problems come mainly from telomere loss itself rather than from some separate job of the RNA. They argue that the new line is still valuable as a complementary genetic system that better reflects the genetic variety of human telomeropathies, and that it could support comparisons between telomerase components and screening of candidate drugs or compounds.",
+   "limits": "This synopsis is based on the abstract only; the publisher's full text could not be retrieved automatically, and the abstract gives no numbers (for example, how much shorter telomeres or lifespans were, or how many fish were studied). Zebrafish differ from humans in telomere biology and lifespan, so results do not translate directly to people. The phenotypes mostly mirror existing tert-deficient models, so the study mainly adds a tool rather than a new mechanism; any terc-specific effects remain, in the authors' words, potential and for future comparative work. Drug screening is proposed, not tested here.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "The repetitive DNA cap at each chromosome end that protects it from damage and shortens with cell division."
+    },
+    {
+     "term": "Telomerase",
+     "definition": "An enzyme complex that adds telomere repeats back onto chromosome ends."
+    },
+    {
+     "term": "TERT",
+     "definition": "Telomerase reverse transcriptase, the protein part of telomerase that builds the DNA repeats."
+    },
+    {
+     "term": "TERC",
+     "definition": "The telomerase RNA component, the RNA template telomerase copies when it extends telomeres."
+    },
+    {
+     "term": "Telomeropathy",
+     "definition": "An inherited disorder caused by faulty telomere maintenance, often with early-aging features."
+    },
+    {
+     "term": "Hematopoiesis",
+     "definition": "The formation of blood cells from stem and progenitor cells."
+    },
+    {
+     "term": "Generational decline",
+     "definition": "Worsening of features in each successive generation as telomeres get shorter when passed from parent to offspring."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "incarceration-epigenetic-aging-grimage-hrs",
+  "group": "latest",
+  "title": "\"Release me to the streets but keep whatever's left of me\": impact of county- and individual-level incarceration on biological aging among mid-to-late life adults",
+  "authors": [
+   "Muriel Taks Calle",
+   "Carla L. Foster",
+   "Cailyn Clemons",
+   "Ida Wilson",
+   "Paris B. Adkins-Jackson"
+  ],
+  "authorsShort": "Calle MT et al.",
+  "firstAuthor": "Calle MT",
+  "journal": "American Journal of Epidemiology",
+  "pubDate": "2026-12-07",
+  "doi": "10.1093/aje/kwag311",
+  "url": "https://doi.org/10.1093/aje/kwag311",
+  "pmid": "43146593",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled (no open-access licence found)",
+   "isOpen": false,
+   "url": null,
+   "source": "Crossref licence is the publisher's standard (non-open) model, checked 2026-12-08; no free copy found"
+  },
+  "whyItMatters": "In 4,059 older US adults, having been incarcerated was linked to a GrimAge epigenetic clock reading roughly 19-20 months older in Latine and White participants after adjustment, adding to evidence that social exposures leave marks on DNA methylation.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks estimate biological age from chemical tags (methyl groups) on DNA. The authors note that these clocks have shown value in predicting cognitive decline and dementia, and that stress, including stress from experiences of racism, can affect the body's systems through inflammation. Incarceration in the United States is unevenly distributed by race and ethnicity, and it can act both on individuals who are jailed and on whole communities. This study asks whether incarceration works as a structural determinant of unhealthy aging that shows up at the level of DNA methylation, which matters for understanding why biological aging differs so much between groups of people of the same calendar age.",
+   "did": "This was a cross-sectional study of 4,059 participants in the Health and Retirement Study (HRS), a large US survey of mid-to-late life adults, who were racialized as Black, Latine or White. The researchers used GrimAge acceleration, a DNA methylation clock trained to reflect mortality risk, as the outcome. They looked at two kinds of exposure: county-level disparities in jail and prison rates between Black and White residents and between Latine and White residents during 1985-1994 and 1995-2005, including whether those gaps widened between periods; and each person's own self-reported history of incarceration. Linear regression models estimated how these exposures related to GrimAge acceleration.",
+   "found": "Latine participants living in counties where the Black-White jail and prison gap widened across the two periods had GrimAge acceleration about 1 to 3 months higher than Latine participants in counties without such widening. A personal history of incarceration was linked to faster epigenetic aging in all racialized groups in unadjusted models. After adjustment, the association stayed statistically significant only for Latine and White participants, at about 19 and 20 months of accelerated aging respectively. The authors conclude that exposure to incarceration, at both community and individual levels, acts as a racialized structural determinant of health in later life.",
+   "limits": "This synopsis is based on the abstract only; the paper is paywalled and the full text was not reviewed, so the adjustment variables and the results for Black participants after adjustment are not detailed here. The design is cross-sectional, so it cannot show that incarceration caused the faster clock readings or rule out other differences between people who were and were not incarcerated. Incarceration history was self-reported. Only one clock, GrimAge, was used, and other recent work shows that conclusions can shift depending on the clock chosen. The county-level effects for Latine participants were small.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age from DNA methylation levels at selected sites in the genome."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A second-generation epigenetic clock built to track mortality risk, partly using methylation-based estimates of blood proteins and smoking."
+    },
+    {
+     "term": "Age acceleration",
+     "definition": "How much older (or younger) a person's clock age is than expected for their calendar age."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "Small chemical tags on DNA that help control which genes are active and change with age."
+    },
+    {
+     "term": "Health and Retirement Study (HRS)",
+     "definition": "A long-running, nationally representative survey of Americans over 50 that includes biomarker data."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A study that measures exposure and outcome at the same time, so it shows associations but not cause and effect."
+    },
+    {
+     "term": "Structural determinant",
+     "definition": "A social or policy-level factor, such as incarceration rates, that shapes health across whole groups."
+    }
+   ]
+  }
  }
 ]
