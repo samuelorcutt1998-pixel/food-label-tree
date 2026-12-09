@@ -13683,5 +13683,543 @@
     }
    ]
   }
+ },
+ {
+  "slug": "ataxia-telangiectasia-carriers-age-associated-morbidity",
+  "group": "latest",
+  "title": "Increased age-associated morbidity in ataxia-telangiectasia heterozygotes in a genotype-defined cohort",
+  "authors": [
+   "Angela Chetrit",
+   "Relly Forer",
+   "Yael Ziv",
+   "Siegal Sadetzki",
+   "Yosef Shiloh"
+  ],
+  "doi": "10.1038/s41514-026-00579-z",
+  "url": "https://doi.org/10.1038/s41514-026-00579-z",
+  "authorsShort": "Chetrit A et al.",
+  "firstAuthor": "Chetrit A",
+  "journal": "npj Aging",
+  "pubDate": "2026-12-08",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41514-026-00579-z",
+   "source": "Crossref and the publisher page list a CC BY-NC-ND 4.0 licence (checked 2026-12-09). The page is an accelerated preview showing only the abstract, so only the abstract was used."
+  },
+  "whyItMatters": "Over 24 years, people carrying one faulty copy of the DNA-damage gene ATM had more cancers after 50 and more age-related chronic disease than their non-carrier relatives, suggesting that even partial loss of genome maintenance may speed up aging-related illness.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Genome instability, the build-up of damage and errors in DNA, is counted among the hallmarks of aging. Rare inherited disorders in which DNA repair fails, called genome instability syndromes, often show accelerated aging in some tissues but not others (segmental aging). Ataxia-telangiectasia (A-T) is a textbook example: it is caused by losing both working copies of the ATM gene, which coordinates the cell's response to DNA breaks. Most of these disorders are recessive, meaning a person needs two faulty copies to be affected. Carriers with only one faulty copy are far more common, but it has been unclear whether they quietly pay a health price as they age. If they do, that would link everyday differences in DNA-damage responses to the pace of age-related disease in the general population.",
+   "did": "The researchers ran a prospective cohort study lasting 24 years, based on genetic testing rather than family history alone. They followed two large extended families (kinships) affected by A-T that were similar in geography and socioeconomic background. Within these families they compared 103 relatives confirmed to carry one faulty ATM copy (A-T heterozygotes) with 732 relatives who did not carry it. Because both groups came from the same families, they shared much of their environment and background, which helps make the comparison fairer. The team tracked how the health of each group changed over time, including new cancers and other chronic illnesses.",
+   "found": "Compared with non-carriers in the same families, A-T carriers had a higher rate of various cancers after the age of 50. They also built up a greater total burden of other chronic diseases that usually come with age, including cardiovascular and circulatory conditions. The authors conclude that having only half the normal ATM activity (haploinsufficiency) is linked to more age-associated illness, and they suggest this has implications for precision medicine and for understanding the genetics of healthy aging.",
+   "limits": "This synopsis is based on the abstract only; the article is an accelerated preview and the full text was not available, so the abstract gives no effect sizes, confidence intervals or breakdowns by specific cancer or disease. The cohort is small (103 carriers) and drawn from two kinships, so results may not apply to other populations or to every ATM variant. As an observational study it shows association rather than proof that ATM carrier status causes the extra disease, although the within-family design reduces some confounding. Carriers are not born with A-T itself, so these findings concern a milder, partial loss of DNA-damage signalling.",
+   "terms": [
+    {
+     "term": "Genome instability",
+     "definition": "A raised tendency for DNA to break, mutate or rearrange, considered a hallmark of aging."
+    },
+    {
+     "term": "Ataxia-telangiectasia (A-T)",
+     "definition": "A rare recessive disorder caused by two faulty ATM genes, with nerve degeneration, immune problems, cancer risk and premature-aging features."
+    },
+    {
+     "term": "ATM",
+     "definition": "A gene whose protein senses DNA double-strand breaks and switches on the cell's repair and checkpoint response."
+    },
+    {
+     "term": "Heterozygote (carrier)",
+     "definition": "A person with one faulty and one normal copy of a gene."
+    },
+    {
+     "term": "Haploinsufficiency",
+     "definition": "When one working copy of a gene is not enough for fully normal function."
+    },
+    {
+     "term": "Segmental aging",
+     "definition": "Premature aging that affects some organs or features but not others."
+    },
+    {
+     "term": "Prospective cohort",
+     "definition": "A study that follows a defined group forward in time and records what happens to them."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dnmt3a-r882-clonal-hematopoiesis-neutrophils",
+  "group": "latest",
+  "title": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells",
+  "authors": [
+   "Giovanna Mantica",
+   "Aditi Vedi",
+   "Amos Tuval",
+   "Hector Huerga Encabo",
+   "Daniel Hayler",
+   "Aleksandra Krzywon",
+   "Emily Mitchell",
+   "William G. Dunn",
+   "Tamir Biezuner",
+   "Hugo P. Bastos",
+   "Yuran Wang",
+   "Giulia Rinaldi",
+   "Matthew Williams",
+   "Kendig Sham",
+   "Antonella Santoro",
+   "Joe Lee",
+   "Nick Williams",
+   "Anthony Y.K.C. Ng",
+   "Reiner Schulte",
+   "Adi Danin",
+   "Noa Chapal",
+   "Yoni Moskovitz",
+   "Laura Magnani",
+   "Andrea Arruda",
+   "Edoardo Fiorillo",
+   "Valeria Orrú",
+   "Michele Marongiu",
+   "Eoin McKinney",
+   "Francesco Cucca",
+   "Matthew Collin",
+   "Mark Minden",
+   "Andrew Conway Morris",
+   "Pedro M. Quiros",
+   "Milka Sarris",
+   "Peter Campbell",
+   "George S. Vassiliou",
+   "Margarete A. Fabre",
+   "Jyoti Nangalia",
+   "Dominique Bonnet",
+   "Liran Shlush",
+   "Elisa Laurenti"
+  ],
+  "doi": "10.1016/j.stem.2026.11.009",
+  "url": "https://doi.org/10.1016/j.stem.2026.11.009",
+  "authorsShort": "Mantica G et al.",
+  "firstAuthor": "Mantica G",
+  "journal": "Cell Stem Cell",
+  "pubDate": "2026-12-08",
+  "pmid": "43154147",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "likely open access (CC BY 4.0 listed in Crossref)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.stem.2026.11.009",
+   "source": "Crossref lists a CC BY 4.0 licence alongside Elsevier's standard terms (checked 2026-12-09); the publisher site blocked automated full-text retrieval (HTTP 403), so only the abstract was used."
+  },
+  "whyItMatters": "Blood stem cells carrying the common age-related DNMT3A-R882 mutation make more, and more inflammatory, neutrophils than normal stem cells in the same person, offering a concrete route from an acquired DNA mutation to the inflammatory diseases of aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "As people age, blood-forming stem cells pick up somatic mutations, changes in DNA acquired during life rather than inherited. Sometimes a stem cell with a mutation gains an edge and its descendants come to make up a noticeable share of the blood. This is called clonal hematopoiesis (CH), and it becomes common in older adults. CH has been tied to immune dysregulation and to higher risk of age-related inflammatory diseases, such as heart disease. What has been less clear is exactly how a particular mutation changes the way stem cells turn into the immune cells that carry out the body's defences. DNMT3A is the gene most often mutated in CH, and R882 is a common hotspot within it, so understanding its effects matters for a large number of older people.",
+   "did": "The team studied blood stem cells (hematopoietic stem cells, HSCs) taken from people who had DNMT3A-R882 clonal hematopoiesis. They used single-cell methods that combine functional tests with several layers of molecular data (multi-omics), which let them compare mutant stem cells with normal (wild-type) stem cells taken from the same individual. They traced the family-tree relationships among blood cells to see how the clonal structure of blood formation looked, tracked which kinds of cells each stem cell produced, and examined gene activity and behaviour of the resulting progenitor cells and mature neutrophils. Key findings were then checked in humanized mice, which carry human blood cells.",
+   "found": "According to the abstract, the DNMT3A-R882 mutation shifted the clonal architecture of blood formation toward a structure that looks like that of older people. Mutant stem cells produced fewer monocytes but more neutrophils, and those neutrophils were more mature than the ones made by normal stem cells in the same person. The intermediate myeloid progenitor cells carrying the mutation actually showed weaker inflammatory gene programmes, but the mature mutant neutrophils took on pro-inflammatory and immune-modulating gene activity and behaved differently, in ways the authors describe as typical of maladaptive immunity. The results held up in humanized mice. The authors propose that abnormal neutrophil production by these mutant stem cells is a possible treatment target linking clonal hematopoiesis to immune dysregulation and inflammatory disease.",
+   "limits": "This synopsis is based on the abstract only; the full text could not be retrieved automatically, so the number of donors, the size of the effects and the exact functional tests are not described here. Findings concern one mutation hotspot in one gene, so they may not apply to other CH mutations. The link to actual inflammatory disease in patients is proposed by the authors rather than shown in clinical outcomes, and humanized mice only partly reproduce human immunity.",
+   "terms": [
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired during life in body cells, not inherited and not passed to children."
+    },
+    {
+     "term": "Clonal hematopoiesis (CH)",
+     "definition": "When descendants of a single mutated blood stem cell make up a sizeable share of a person's blood cells; common with age."
+    },
+    {
+     "term": "DNMT3A",
+     "definition": "A gene for an enzyme that adds methyl tags to DNA; it is the most frequently mutated gene in clonal hematopoiesis."
+    },
+    {
+     "term": "R882",
+     "definition": "A specific position in the DNMT3A protein that is a common mutation hotspot."
+    },
+    {
+     "term": "Hematopoietic stem cell (HSC)",
+     "definition": "A stem cell in the bone marrow that can produce every type of blood cell."
+    },
+    {
+     "term": "Neutrophil",
+     "definition": "The most abundant white blood cell, a first responder in infection and inflammation."
+    },
+    {
+     "term": "Humanized mice",
+     "definition": "Mice engineered to carry human cells or tissues, here human blood-forming cells."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ageing-somatic-selection-counterselection-hypothesis",
+  "group": "latest",
+  "title": "Ageing and the complexities of Occam’s Razor: damage accumulation or somatic evolution",
+  "authors": [
+   "J. Wordsworth"
+  ],
+  "doi": "10.3389/fragi.2026.1979384",
+  "url": "https://doi.org/10.3389/fragi.2026.1979384",
+  "authorsShort": "Wordsworth J",
+  "firstAuthor": "Wordsworth J",
+  "journal": "Frontiers in Aging",
+  "pubDate": "2026-12-07",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.1979384/full",
+   "source": "Frontiers in Aging is fully open access; Crossref lists CC BY 4.0 (checked 2026-12-09). Full text read from the publisher page."
+  },
+  "whyItMatters": "A hypothesis paper arguing that aging is driven less by random DNA damage piling up and drifting through tissues, and more by a tug-of-war between mutant cells that win out (as in cancer) and the body's efforts to suppress them.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "A long-standing idea, the somatic mutation theory, holds that aging comes from random DNA damage building up in body cells, with faulty cells spreading by chance (genetic drift) and gradually wearing down tissue function. The author points out that this simple picture has run into problems: in experiments, extra exposure to damaging agents has sometimes left the lifespan of worms, flies and mice unchanged or even longer, and reducing damage has not reliably extended life. Meanwhile, evidence has grown that mutant cells do not just drift; in cancer and some other age-related conditions, cells with helpful mutations are actively selected and expand. This matters for anyone following DNA-and-aging research, because it reframes what somatic mutations might be doing.",
+   "did": "This is a Hypothesis and Theory article, not an experimental study. The single author reviews earlier work on damage accumulation, drift, inflammaging, cancer evolution and cell competition, and builds an argument that natural selection, not drift, should be the main force shaping cell populations in the body, just as it is for populations of organisms. The paper develops ideas the author and colleagues set out in earlier work, including a 'four process' model of aging, and lays out what this view would predict.",
+   "found": "The author argues that mutations which make cells more robust or proliferative can be positively selected within tissues, which he calls celerisis: the clonal spread of robust but still cooperative mutant cells, which raises the risk of cancer and fibrosis. Yet most aging tissues show the opposite, with slower metabolism, weaker cells and declining function. To explain this paradox he proposes a second force, counterselection: through cell communication and epigenetic control, tissues push back against overly robust cells, a process he names selective somatic regulation. The side effect is that the advantage can shift toward less robust cells, spreading a slowed-down phenotype that he labels intrinsic ageing. Aging, in this view, is the balance between somatic selection and counterselection rather than random drift alone. He accepts that drift and damage still contribute, especially in tissues with few cells, and says the model makes testable predictions.",
+   "limits": "This is a theory paper; it presents no new data, and its claims have not been tested experimentally, as the author acknowledges. It relies heavily on the author's own earlier models and argues against competing theories that many researchers still support. Terms such as celerisis are newly coined and not widely used. The synopsis draws on the abstract and the open-access full text, but it simplifies a long and detailed argument.",
+   "terms": [
+    {
+     "term": "Somatic mutation theory",
+     "definition": "The idea that aging results from DNA mutations accumulating in the body's cells over a lifetime."
+    },
+    {
+     "term": "Genetic drift",
+     "definition": "Changes in how common a variant is that happen by chance rather than because it gives an advantage."
+    },
+    {
+     "term": "Somatic selection",
+     "definition": "When mutant cells within a tissue outcompete normal cells because the mutation helps them survive or divide."
+    },
+    {
+     "term": "Counterselection",
+     "definition": "Forces that work against cells that would otherwise win out, here proposed to be applied by the tissue itself."
+    },
+    {
+     "term": "Celerisis",
+     "definition": "The author's term for the clonal spread of robust but still cooperative mutant cells."
+    },
+    {
+     "term": "Hyperfunction",
+     "definition": "Excess cell activity or growth, as in cancer and fibrosis."
+    },
+    {
+     "term": "Occam's Razor",
+     "definition": "The principle of preferring the simplest explanation that fits the evidence."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "epigenetic-ageing-clock-painted-lady-butterfly",
+  "group": "latest",
+  "title": "An epigenetic ageing clock in butterflies",
+  "authors": [
+   "Jesper Boman",
+   "Gemma Díaz-Martínez",
+   "Iu Vilaseca",
+   "Megan S. Reich",
+   "Niclas Backström",
+   "Gerard Talavera"
+  ],
+  "doi": "10.1098/rspb.2026.1679",
+  "url": "https://doi.org/10.1098/rspb.2026.1679",
+  "authorsShort": "Boman J et al.",
+  "firstAuthor": "Boman J",
+  "journal": "Proceedings of the Royal Society B: Biological Sciences",
+  "pubDate": "2026-12-09",
+  "pmid": "43154542",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1098/rspb.2026.1679",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-09); the publisher site blocked automated full-text retrieval (HTTP 403), so only the abstract was used."
+  },
+  "whyItMatters": "The first DNA methylation clock for a butterfly predicts the age of painted ladies to within about four days, showing epigenetic aging reaches into insects with lifespans of days.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "In mammals, including people, the pattern of chemical methyl tags on DNA changes so predictably with time that it can be used to estimate age. These estimates are called epigenetic clocks. Much less is known about whether the same thing happens in other animals, especially insects, which have quite different DNA methylation from mammals. If epigenetic aging turns out to be widespread across the animal kingdom, it would suggest that methylation drift with age is a deep, shared feature of biology rather than a quirk of long-lived mammals. A working clock in insects would also give ecologists a way to tell how old a wild animal is, which is otherwise usually impossible.",
+   "did": "The researchers built an epigenetic clock for the painted lady butterfly (Vanessa cardui), a migratory species. They measured DNA methylation in laboratory-raised butterflies of known age and used it to train a model that predicts chronological age, even though adult butterflies live only days rather than years. They looked at where in the genome the age-predicting genes sat, and then applied the clock to wild-caught butterflies to see whether it gave useful age estimates outside the lab.",
+   "found": "According to the abstract, this is the first epigenetic clock in Lepidoptera, the insect group that includes butterflies and moths. DNA methylation levels predicted chronological age, and the clock was highly accurate in laboratory-raised butterflies, with an error of 4.2 days. The genes that carried age information were clustered in particular parts of the genome rather than scattered evenly. The clock also gave useful age predictions for wild-caught butterflies, which let the authors make ecological estimates: they estimate that the trans-Saharan migration of this species takes 2.1 to 8.0 days. The authors present the work as a first blueprint for using molecular aging tools in insect behavioural ecology.",
+   "limits": "This synopsis is based on the abstract only; the full text could not be retrieved automatically, so the sample sizes, tissue used and the exact modelling method are not described here. The clock tracks chronological age in one insect species; it does not show that methylation changes cause aging or that they measure biological (health-related) age. An error of 4.2 days is meaningful when adults live only days to weeks. Accuracy in wild insects may be lower than in the lab, and the migration timing is an inference built on the clock, not a direct measurement.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A model that estimates age from DNA methylation levels at selected sites in the genome."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "Small chemical tags on DNA that help control which genes are active and shift with age."
+    },
+    {
+     "term": "Chronological age",
+     "definition": "Time since birth (or, here, adult emergence), as opposed to biological age."
+    },
+    {
+     "term": "Lepidoptera",
+     "definition": "The insect order made up of butterflies and moths."
+    },
+    {
+     "term": "Painted lady (Vanessa cardui)",
+     "definition": "A widespread butterfly known for long-distance migrations, including across the Sahara."
+    },
+    {
+     "term": "Prediction error",
+     "definition": "How far, on average, the clock's estimated age differs from the true age."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "spicy-food-epigenetic-aging-chinese-twins",
+  "group": "latest",
+  "title": "High-frequency spicy food intake is associated with accelerated epigenetic aging: Longitudinal evidence from Chinese twins",
+  "authors": [
+   "Ziyun Jiang",
+   "Zhiyu Wu",
+   "Ming Li",
+   "Weihua Cao",
+   "Jun Lv",
+   "Canqing Yu",
+   "Tao Huang",
+   "Dianjianyi Sun",
+   "Chunxiao Liao",
+   "Yuanjie Pang",
+   "Runhua Hu",
+   "Min Yu",
+   "Jinyi Zhou",
+   "Xianping Wu",
+   "Liming Li",
+   "Wenjing Gao"
+  ],
+  "doi": "10.1016/j.jnha.2026.101056",
+  "url": "https://doi.org/10.1016/j.jnha.2026.101056",
+  "authorsShort": "Jiang Z et al.",
+  "firstAuthor": "Jiang Z",
+  "journal": "The Journal of Nutrition, Health and Aging",
+  "pubDate": "2026-12-08",
+  "pmid": "43154050",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.jnha.2026.101056",
+   "source": "Crossref lists a CC BY-NC-ND 4.0 licence (checked 2026-12-09); full text was not retrieved, so only the abstract was used."
+  },
+  "whyItMatters": "In Chinese twins, eating spicy food more than five days a week was linked to older-looking DNA methylation clocks, and the link held when comparing identical twins with each other, a design that cancels out shared genes and upbringing.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Spicy food is eaten more and more widely around the world, but little is known about whether it affects biological aging. Epigenetic clocks, which estimate biological age from methyl tags on DNA, offer a way to look for such effects. Diet studies are often confounded by genes and family background, so twins, especially identical twins who share all their genes and much of their early environment, offer a stronger test of whether a habit itself is linked to faster aging.",
+   "did": "The researchers used data from the Chinese National Twin Registry. The cross-sectional sample had 828 people (414 twin pairs), and 314 people (157 pairs) took part in a five-year follow-up. They measured epigenetic age acceleration with three generations of clocks: Horvath's clock (HorvathAA), GrimAge (GrimAA) and DunedinPACE, which estimates the pace of aging. Spicy food intake was grouped by how many days per week people ate it. They used mixed-effects models to estimate associations, spline models to test for curved relationships, within-pair comparisons in identical (monozygotic) twins to strip out shared genetic and early-life factors, and longitudinal models of how age acceleration changed over follow-up.",
+   "found": "Compared with eating spicy food fewer than three days a week, eating it more than five days a week was linked to higher HorvathAA (regression estimate 1.29), higher GrimAA (0.62) and a slightly faster DunedinPACE (0.023). The Horvath link remained when identical twins were compared with each other (estimate 1.92). The spline analysis suggested a J-shaped pattern for HorvathAA, lowest at around two to three days a week and rising beyond four to five days, but this pattern was not supported by the other two clocks. Over follow-up, high-frequency intake at baseline was linked to a rise in GrimAA over time (estimate 1.29). The authors conclude that frequent spicy food intake is associated with accelerated epigenetic aging.",
+   "limits": "This synopsis is based on the abstract only; the full text was not reviewed, so the units of the estimates, details of how spice intake was measured and which other factors were adjusted for are not described. Intake appears to be self-reported frequency, not amount or type of spice. Several p-values were close to 0.05 and results were not consistent across all clocks or analyses, so the evidence is modest. The study is observational: even within twin pairs, other habits that travel with spicy food (such as salt, oil or alcohol) could explain the link. The follow-up group was small, and findings in a Chinese population may not apply elsewhere.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older or younger a person's clock-estimated age is than expected for their calendar age."
+    },
+    {
+     "term": "Horvath clock",
+     "definition": "A first-generation epigenetic clock that estimates age from methylation at 353 DNA sites."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A clock built to track mortality risk, partly using methylation-based estimates of blood proteins and smoking."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A methylation measure of how fast a person is aging right now, in biological years per calendar year."
+    },
+    {
+     "term": "Monozygotic twins",
+     "definition": "Identical twins, who share essentially all their DNA."
+    },
+    {
+     "term": "Within-pair analysis",
+     "definition": "Comparing twins with each other, so shared genes and family background cancel out."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "telomere-biology-disorders-adults-natural-history-preprint",
+  "group": "latest",
+  "title": "Natural history and prognostic factors in adults with telomere biology disorders",
+  "authors": [
+   "Alejandro Ferrer",
+   "Eva M. Carmona",
+   "Madeline A. Franke",
+   "Allison M. LeMahieu",
+   "Markie Zimmer",
+   "David Sanborn",
+   "Bradley Johnson",
+   "Yael Kusne",
+   "Surbhi Shah",
+   "Ana C. Zamora",
+   "Kathyrn T. del Valle",
+   "Laura Ongie",
+   "Kristen B. McCullough",
+   "Tariq Kewan",
+   "Ajoy L. Dias",
+   "Jodi L. Rindflesch",
+   "Douglas A. Simonetto",
+   "Patrick S. Kamath",
+   "Avni Y. Joshi",
+   "Cassie C. Kennedy",
+   "Terra L. Lasho",
+   "Christy M. Finke",
+   "Amar Zaidan",
+   "Christopher M. Sande",
+   "Daria V. Babushok",
+   "Mrinal M. Patnaik",
+   "Abhishek A. Mangaonkar"
+  ],
+  "doi": "10.64898/2026.12.06.26369786",
+  "url": "https://doi.org/10.64898/2026.12.06.26369786",
+  "authorsShort": "Ferrer A et al.",
+  "firstAuthor": "Ferrer A",
+  "journal": "medRxiv (preprint)",
+  "pubDate": "2026-12-08",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369786v1",
+   "source": "medRxiv preprints are free to read (checked 2026-12-09); only the abstract was used."
+  },
+  "whyItMatters": "In adults with inherited telomere-maintenance disorders, death rates were about 16 times those of the general population over a short follow-up, with lung scarring the clearest warning sign (preprint, not peer reviewed).",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are the protective caps at the ends of chromosomes, and they are maintained by the enzyme telomerase and related proteins. Telomere biology disorders (TBDs) are inherited conditions in which this upkeep is impaired, leading to accelerated cellular aging and problems in several organs, often the lungs, bone marrow and liver. They are rare, and in adults they can show up in so many different ways that they are often recognised late. Much of what is known comes from children, and the long-term course and survival of people diagnosed as adults has not been well described. Understanding this matters because TBDs are a natural human example of what happens when telomere maintenance fails.",
+   "did": "This was an observational cohort study of adults with TBD, with a subgroup evaluated prospectively and an external cohort used for validation. The main outcome was overall survival, with follow-up stopped (censored) at the time of any transplant. The researchers also compared mortality with that expected in the general population of the same age, sex and calendar year, using a standardized mortality ratio, and looked at which clinical features were linked to survival and what people died of.",
+   "found": "The discovery cohort included 113 adults, with a median age at diagnosis of 56 years; 59% were male. Interstitial lung disease (ILD), a scarring of the lungs, was present in 63%, bone marrow failure in 47% and liver fibrosis or cirrhosis in 30% of those who could be assessed. Over a median follow-up of two years, 24% died, most often from progressive ILD. Mortality was about 16 times higher than expected for the general population (SMR 16.25). ILD was linked to worse survival (hazard ratio about 5.5), this held in a sensitivity analysis, and it was confirmed in an external group of 53 patients (hazard ratio 3.2). The authors say this supports risk grouping and closer lung-focused monitoring.",
+   "limits": "PREPRINT: this work has not yet been peer reviewed (medRxiv), and its findings may change. This synopsis is based on the abstract only. The cohort is small and follow-up short, so confidence intervals are wide. The abstract does not say how patients were recruited; if they came mainly from specialist centres, more severe cases may be over-represented. As an observational study, it shows which features travel with worse survival, not what causes death. It concerns a rare inherited condition, so results do not describe ordinary telomere shortening in healthy aging.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "The repetitive DNA cap at each chromosome end that protects it and shortens with cell division."
+    },
+    {
+     "term": "Telomere biology disorder (TBD)",
+     "definition": "An inherited condition caused by faulty telomere maintenance, also called a telomeropathy."
+    },
+    {
+     "term": "Interstitial lung disease (ILD)",
+     "definition": "A group of conditions that cause scarring (fibrosis) of lung tissue."
+    },
+    {
+     "term": "Bone marrow failure",
+     "definition": "When the marrow cannot make enough blood cells."
+    },
+    {
+     "term": "Standardized mortality ratio (SMR)",
+     "definition": "Observed deaths divided by the deaths expected in a comparable general population."
+    },
+    {
+     "term": "Hazard ratio",
+     "definition": "How much more likely an event, such as death, is at any moment in one group than in another."
+    },
+    {
+     "term": "Preprint",
+     "definition": "A research paper shared publicly before it has been through peer review."
+    }
+   ]
+  }
  }
 ]
