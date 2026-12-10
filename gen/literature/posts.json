@@ -14221,5 +14221,335 @@
     }
    ]
   }
+ },
+ {
+  "slug": "sbs5-collateral-mutagenesis-dna-damage-funnel",
+  "group": "latest",
+  "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+  "authors": [
+   "Natanael Spisak",
+   "Marc de Manuel",
+   "Molly Przeworski"
+  ],
+  "doi": "10.1038/s41586-026-11407-5",
+  "url": "https://doi.org/10.1038/s41586-026-11407-5",
+  "authorsShort": "Spisak N, de Manuel M, Przeworski M",
+  "firstAuthor": "Spisak N",
+  "journal": "Nature",
+  "pubDate": "2026-12-09",
+  "pmid": "43161489",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41586-026-11407-5",
+   "source": "Crossref lists a CC BY 4.0 licence and the full text was freely readable on nature.com (checked 2026-12-10); the synopsis uses the abstract and the open-access full text."
+  },
+  "whyItMatters": "The most common age-accumulating mutation pattern in human cells, SBS5, appears to be a shared 'funnel' through which many kinds of DNA damage turn into mutations, via error-prone damage bypass and occasional mistakes during DNA repair itself.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 3
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Every cell slowly collects mutations over a lifetime, and this build-up is thought to contribute to cancer and to aging. Scientists sort these mutations into 'signatures', recurring patterns that often point to a cause, such as tobacco smoke or ultraviolet light. One signature, SBS5, is a puzzle: it is found in almost every cell type examined, including neurons that no longer divide and the egg and sperm lineages, and it is often the single most common signature. The paper notes that SBS5 mutations increase with age in both non-dividing neurons and dividing glial cells, so it is a candidate record of how genomes wear down with time. Yet its cause has been unknown. Knowing where it comes from would tell us what actually drives much of the age-related mutation burden in healthy tissue.",
+   "did": "The authors first checked whether SBS5 behaves like one process rather than a mix of unrelated ones. They then built a mathematical model of how mutations arise, covering errors in copying DNA, damage that is still unrepaired when a cell copies its genome, and errors made during repair. The model includes 'collateral mutations', errors made near a damaged site rather than at it, either when special low-accuracy polymerases copy past a lesion (translesion synthesis, TLS) or when repair enzymes refill a gap. They tested the model's predictions with large public datasets: whole cancer genomes, mutations from single cells or small clones in people without cancer (lung, liver, skin, colon), neurons, glia and germline data, plus maps of repair rates and repair-linked DNA synthesis along the genome.",
+   "found": "Across tumour types, SBS5 rose together with signatures of specific damage: tobacco smoke, tobacco chewing, the chemotherapy drug 5-fluorouracil, UV light and oxidative damage. Signatures of repair deficiency showed little or no link, and adding age and a cell-division proxy did not remove the associations. In normal lung and liver of smokers and in sun-exposed skin, SBS5 again tracked the damage signatures. Small clusters of nearby mutations, spaced as expected for TLS, suggested that some SBS5 mutations are TLS errors made just past a lesion. But many SBS5 mutations sat in regions of high repair, and in neurons and germ cells SBS5 did not depend on repair rate; in neurons it was enriched where repair-driven DNA synthesis is common. The authors conclude that SBS5 is a funnel: many damage types produce the same pattern, through both TLS and repair errors.",
+   "limits": "This is a modelling and re-analysis study of existing data, not an experiment that deliberately damaged cells. Signature attribution is hard for a flat pattern like SBS5, although the authors repeated analyses with alternative methods and an independent tumour dataset. Associations could still partly reflect confounders such as inflammation, as they acknowledge. Repair rates were estimated from a human cell line and applied to tissues. The specific polymerase or mechanism that would make TLS and repair produce the same pattern is proposed, not identified.",
+   "terms": [
+    {
+     "term": "Mutational signature",
+     "definition": "A recurring pattern of DNA changes that can point to the process that caused them."
+    },
+    {
+     "term": "SBS5",
+     "definition": "A broad, 'flat' single-base substitution signature found in nearly all human cells, rising with age."
+    },
+    {
+     "term": "Collateral mutation",
+     "definition": "An error made near, rather than at, a damaged DNA site during bypass or repair."
+    },
+    {
+     "term": "Translesion synthesis (TLS)",
+     "definition": "A damage-tolerance system in which low-accuracy polymerases copy past a lesion so replication can continue."
+    },
+    {
+     "term": "Nucleotide-excision repair (NER)",
+     "definition": "A repair pathway that cuts out bulky lesions and refills the gap with new DNA."
+    },
+    {
+     "term": "Postmitotic cell",
+     "definition": "A cell, such as a neuron, that no longer divides."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ultra-processed-food-epigenetic-age-hrs",
+  "group": "latest",
+  "title": "Ultra-Processed Food Consumption Associated with Accelerated Epigenetic Age: A Cross-Sectional Analysis of the Health and Retirement Study",
+  "authors": [
+   "Marrium Mansoor",
+   "Elayna R. Seago",
+   "Kevin P. Davy",
+   "Brenda M. Davy",
+   "Benjamin Katz"
+  ],
+  "doi": "10.1016/j.jand.2026.156955",
+  "url": "https://doi.org/10.1016/j.jand.2026.156955",
+  "authorsShort": "Mansoor M et al.",
+  "firstAuthor": "Mansoor M",
+  "journal": "Journal of the Academy of Nutrition and Dietetics",
+  "pubDate": "2026-12-09",
+  "pmid": "43160425",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": "https://doi.org/10.1016/j.jand.2026.156955",
+   "source": "Crossref lists only Elsevier's standard user licence (no open-access licence) as of 2026-12-10; only the PubMed abstract was used."
+  },
+  "whyItMatters": "In about 1,800 older US adults, eating more ultra-processed food, especially processed animal products and drinks, went with older-looking and faster-ticking epigenetic clocks, though the study cannot show cause and effect.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Ultra-processed foods (UPF), such as packaged snacks, processed meats and sugary drinks, have been linked to obesity and other poor health outcomes. Proposed reasons include overeating energy-dense food, changes to gut bacteria and oxidative stress. The authors reasoned that such effects might leave a mark on DNA methylation, the chemical tags on DNA that shift with age and are used by epigenetic clocks to estimate biological age. If diet quality shows up in these clocks, it would give a measurable molecular link between everyday eating patterns and how fast the body appears to be aging.",
+   "did": "The team used the Health and Retirement Study (HRS), a nationally representative US panel of middle-aged and older adults, drawing on its 2014 and 2016 waves. They included people who completed a food frequency questionnaire and gave a blood sample for epigenetic testing: 1,769 participants with an average age of 70.7 years, 59% women. They looked at total UPF intake and nine UPF categories, and five clocks: Horvath and Garagnani (which estimate calendar age), PhenoAge (phenotypic age), GrimAge2 (mortality risk) and DunedinPACE (pace of aging). Linear regression models were adjusted for age, sex, race, education, self-rated health, smoking and total energy intake.",
+   "found": "Total UPF intake was associated with higher GrimAge2 (beta 0.07) and faster DunedinPACE (beta 0.17). Among categories, processed animal products were linked to higher Horvath, Garagnani and GrimAge2 values and faster DunedinPACE (betas 0.06 to 0.13). UPF beverages were linked to higher GrimAge2 and faster DunedinPACE. Savory snacks were linked to faster DunedinPACE, while dairy yoghurt was linked to slower DunedinPACE (beta -0.06). The authors describe the work as preliminary and observational, pointing to specific UPF categories worth studying further.",
+   "limits": "This synopsis is based on the abstract only; the article is paywalled and the full text was not reviewed, so details such as how UPF was classified and how many tests were run are not described here. The design is cross-sectional, so it shows associations at one time point, not that UPF speeds up aging. Food frequency questionnaires rely on memory and can misclassify intake. People who eat more UPF may differ in other ways (income, activity, sleep) not fully captured by the adjustments. Effect sizes are small, and several categories were tested, which raises the chance of some false positives. The sample is older US adults, so results may not apply to younger people.",
+   "terms": [
+    {
+     "term": "Ultra-processed food (UPF)",
+     "definition": "Industrially made foods built mostly from extracted ingredients and additives, such as packaged snacks and soft drinks."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "Small chemical tags on DNA that help control genes and change with age."
+    },
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates age or aging from methylation at selected DNA sites."
+    },
+    {
+     "term": "GrimAge2",
+     "definition": "A clock designed to predict mortality risk, partly from methylation-based estimates of blood proteins and smoking."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A methylation measure of how fast a person is aging, in biological years per calendar year."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A study that measures exposure and outcome at the same time, so it cannot show which came first."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "skin-epidermis-dermis-dna-methylation-age-prediction",
+  "group": "latest",
+  "title": "DNA methylation-based age prediction for epidermal and dermal skin tissues",
+  "authors": [
+   "Jeong Min Lee",
+   "Jung Min Hwang",
+   "Soong Deok Lee",
+   "Moon-Young Kim",
+   "Si-Hyung Lee",
+   "Hwan Young Lee"
+  ],
+  "doi": "10.1038/s41514-026-00573-5",
+  "url": "https://doi.org/10.1038/s41514-026-00573-5",
+  "authorsShort": "Lee JM et al.",
+  "firstAuthor": "Lee JM",
+  "journal": "npj Aging",
+  "pubDate": "2026-12-09",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41514-026-00573-5",
+   "source": "Crossref lists a CC BY-NC-ND 4.0 licence (checked 2026-12-10). The publisher page is an accelerated preview showing only the abstract, so only the abstract was used."
+  },
+  "whyItMatters": "Separate DNA-methylation age models for the outer (epidermis) and inner (dermis) layers of skin estimated age within about 4 years, and the epidermal test worked on simple tape-strip samples, pointing to a minimally invasive skin-aging clock.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks estimate age from DNA methylation, chemical tags on DNA that change in predictable ways over a lifetime. Most clocks are built from blood, but methylation patterns differ between tissues and even between cell types within one organ. Skin is a clear example: the epidermis (the thin outer layer, made mainly of keratinocytes) and the dermis (the thicker inner layer, rich in fibroblasts and collagen) are built from different cells and age in different ways. A single skin clock may blur these differences. Layer-specific clocks could give a sharper picture of how each part of the skin ages, and a sampling method that does not need a biopsy would make such measurements far easier.",
+   "did": "The researchers built separate age-prediction models for epidermis and dermis. Rather than measuring methylation across the whole genome, they used targeted assays that read a small set of chosen DNA sites: single nucleotide primer extension (SNuPE) and amplicon-based massively parallel sequencing (MPS). They compared six regression (machine-learning) methods for turning methylation readings into an age estimate. They then checked whether age acceleration, the gap between estimated and real age, was biased by sex, the body site sampled, or the age range of donors, and they tested whether the epidermal model works on tape-stripped samples, where sticky tape lifts off surface skin cells.",
+   "found": "Support vector regression performed best among the six methods. For the epidermis, the amplicon-based MPS model had a mean absolute error (MAE) of 4.1 years and explained 86% of the variation in age (R² 0.86). For the dermis, a nine-marker SNuPE model had an MAE of 3.7 years and an R² of 0.90. Age-acceleration values showed minimal bias from sex, collection site or age range. The epidermal MPS model could also be applied to tape-stripped samples. The authors conclude that compartment-specific epigenetic age prediction in skin is feasible and that targeted methylation assays are useful for this.",
+   "limits": "This synopsis is based on the abstract only; the article is an accelerated preview and the full text was not available, so sample sizes, donor ancestry, the exact CpG sites, and whether accuracy was confirmed in an independent group of people are not described here. These are age-prediction models: an error of about four years shows they track calendar age well, but the abstract does not show whether faster-than-expected skin aging predicts wrinkles, sun damage, disease or anything else. Tape-strip results are described as showing applicability, without accuracy figures in the abstract.",
+   "terms": [
+    {
+     "term": "Epidermis",
+     "definition": "The thin outer layer of skin, made mostly of keratinocytes."
+    },
+    {
+     "term": "Dermis",
+     "definition": "The thicker layer beneath the epidermis, containing fibroblasts, collagen and blood vessels."
+    },
+    {
+     "term": "Mean absolute error (MAE)",
+     "definition": "The average size of the gap between predicted and actual age."
+    },
+    {
+     "term": "SNuPE",
+     "definition": "Single nucleotide primer extension, a targeted method for reading methylation at a few chosen DNA sites."
+    },
+    {
+     "term": "Massively parallel sequencing (MPS)",
+     "definition": "High-throughput sequencing that reads many DNA fragments at once."
+    },
+    {
+     "term": "Age acceleration",
+     "definition": "How much older or younger the clock estimate is than expected for a person's calendar age."
+    },
+    {
+     "term": "Tape stripping",
+     "definition": "Collecting surface skin cells by pressing and lifting adhesive tape, without a biopsy."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "clonal-hematopoiesis-mutations-multiple-myeloma-microenvironment",
+  "group": "latest",
+  "title": "Lineage-restricted clonal hematopoiesis mutations remodel bone marrow myeloid compartment to support malignant plasma cells",
+  "authors": [
+   "Song Cao",
+   "Yizhe Song",
+   "Reyka G. Jayasinghe",
+   "Julia T. Wang",
+   "Roman A. Smirnov",
+   "Wen-hung Chou",
+   "Catrina Fronick",
+   "Robert Fulton",
+   "Andrew Houston",
+   "Kapur B. Dhami",
+   "Yuwei Zhang",
+   "Matthew A. Wyczalkowski",
+   "Mark Hamilton",
+   "Michael C. Wendl",
+   "Karolyn Oetjen",
+   "Julie Fortier",
+   "Mark Fiala",
+   "Kiran Vij",
+   "Chaitanya R. Acharya",
+   "Graham Colditz",
+   "Matthew J. Walter",
+   "Daniel C. Link",
+   "John F. DiPersio",
+   "Michael Slade",
+   "George Mulligan",
+   "Ravi Vij",
+   "Feng Chen",
+   "Li Ding"
+  ],
+  "doi": "10.1038/s41467-026-79866-y",
+  "url": "https://doi.org/10.1038/s41467-026-79866-y",
+  "authorsShort": "Cao S et al.",
+  "firstAuthor": "Cao S",
+  "journal": "Nature Communications",
+  "pubDate": "2026-12-09",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41467-026-79866-y",
+   "source": "Crossref lists a CC BY-NC-ND 4.0 licence (checked 2026-12-10). The publisher page is an accelerated preview showing only the abstract, so only the abstract was used."
+  },
+  "whyItMatters": "Age-related clonal hematopoiesis mutations in the bone marrow's normal blood cells, not just in the cancer, were tied to pro-tumour signalling and, for TET2, shorter progression-free survival in multiple myeloma.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1.5
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "As people age, some blood stem cells pick up mutations in genes such as DNMT3A and TET2 and expand into large clones, a process called clonal hematopoiesis (CH). CH is common in older adults and has been linked to blood cancers and heart disease. Multiple myeloma (MM) is a cancer of plasma cells, mostly diagnosed in older people. CH mutations might contribute to it, but it has been hard to tell apart two situations: CH mutations sitting in the patient's normal blood and immune cells around the tumour, and the same genes mutated inside the myeloma cells themselves. Separating the two matters for understanding how an age-related change in blood stem cells might help a cancer grow.",
+   "did": "The researchers analysed whole-exome sequencing from 959 patients with MM and single-cell RNA sequencing (which reads gene activity in individual cells) from 315 patients. They classified CH-gene mutations as either tumour-microenvironment CH (TME-CH), found in non-cancer bone marrow cells, or myeloma somatic mutations in CH genes (MSM-CH), found in the cancer cells. Where the datasets overlapped they ran single-cell analyses on 37 TME-CH and 76 MSM-CH samples, compared with 25 samples without such mutations. They looked at which cell types carried the mutations, what signalling pathways were active, and how mutations related to progression-free survival.",
+   "found": "They identified 84 TME-CH mutations in 75 patients and 224 MSM-CH mutations in 163 patients. TET2 TME-CH mutations were concentrated in granulocyte-monocyte progenitors and monocytes, whereas DNMT3A TME-CH mutations were spread across both myeloid and lymphoid lineages. DNMT3A and TET2 TME-CH were associated with increased NF-κB, APRIL and BAFF signalling, pathways that support plasma-cell survival. Patients with TET2 TME-CH or truncating CREBBP mutations in the myeloma cells had shorter progression-free survival. The authors conclude that both kinds of CH-gene mutation are associated with the development and progression of MM.",
+   "limits": "This synopsis is based on the abstract only; the article is an accelerated preview and the full text was not available, so hazard ratios, adjustment for age or treatment, and validation details are not described here. The study is observational and finds associations; the abstract's title says CH 'remodels' the marrow to support myeloma, but causation is not shown by the abstract's data. Single-cell comparisons rest on fairly small groups (25 controls). The work concerns patients who already have myeloma, so it does not estimate how much CH raises the risk of developing myeloma in healthy older people.",
+   "terms": [
+    {
+     "term": "Clonal hematopoiesis (CH)",
+     "definition": "Expansion of a blood stem cell clone carrying a somatic mutation, common with age."
+    },
+    {
+     "term": "DNMT3A and TET2",
+     "definition": "Genes that add or remove DNA methylation; the most frequently mutated genes in CH."
+    },
+    {
+     "term": "Multiple myeloma",
+     "definition": "A blood cancer of antibody-producing plasma cells in the bone marrow."
+    },
+    {
+     "term": "Tumour microenvironment",
+     "definition": "The normal cells, signals and tissue surrounding a tumour."
+    },
+    {
+     "term": "Single-cell RNA sequencing",
+     "definition": "A method that measures which genes are active in thousands of individual cells."
+    },
+    {
+     "term": "Progression-free survival",
+     "definition": "How long patients live without their cancer worsening."
+    }
+   ]
+  }
  }
 ]
