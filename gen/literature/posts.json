@@ -14551,5 +14551,395 @@
     }
    ]
   }
+ },
+ {
+  "slug": "epigenetic-clocks-cognitive-decline-hippocampal-atrophy-asian-memory-clinic",
+  "group": "latest",
+  "title": "Predictive Associations of Epigenetic Aging Clocks With Cognitive Decline, Hippocampal Atrophy and Cerebrovascular Disease",
+  "authors": [
+   "Ming Ann Sim",
+   "Jian Hua Tay",
+   "Rajkumar Dorajoo",
+   "Hyungwon Choi",
+   "Kok Pin Ng",
+   "Vera Yuan Cai",
+   "Amelia Yam",
+   "Yuek Ling Chai",
+   "Siew Pang Chan",
+   "Anqi Toh",
+   "Eddie J. Y. Chong",
+   "Narayanaswamy Venketasubramanian",
+   "Boon Yeow Tan",
+   "Saima Hilal",
+   "Arthur Mark Richards",
+   "Jian Jun Liu",
+   "Roger S. Y. Foo",
+   "Mitchell K. P. Lai",
+   "Andrea B. Maier",
+   "Christopher Chen"
+  ],
+  "doi": "10.1111/acel.70859",
+  "url": "https://doi.org/10.1111/acel.70859",
+  "authorsShort": "Sim MA et al.",
+  "firstAuthor": "Sim MA",
+  "journal": "Aging Cell",
+  "pubDate": "2026-12-10",
+  "pmid": "43167495",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/acel.70859",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-11); only the PubMed abstract was used for the synopsis."
+  },
+  "whyItMatters": "In 300 older Southeast-Asian memory-clinic patients, older-looking blood epigenetic clocks went with faster memory decline and more hippocampal shrinkage over about three years, with GrimAge also linked to new small strokes.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks read chemical tags (DNA methylation) at chosen spots in the genome to estimate how 'old' a person's body looks biologically. Because they only need a blood sample, there is interest in whether they can flag who is likely to lose memory or develop brain blood-vessel disease. Most of the evidence so far comes from European-ancestry groups, and the authors note that Southeast-Asian populations have been little studied. Testing the clocks in a memory clinic, where people are already being followed for thinking problems, asks a practical question: does a higher biological age at the start predict what happens to the brain over the next few years?",
+   "did": "The team studied a memory-clinic cohort in Southeast Asia that had repeated thinking tests and brain scans. At baseline they measured blood DNA methylation with the Illumina EPIC array and computed nine clocks spanning several 'generations': Hannum, Horvath, PhenoAge, GrimAge, GrimAgeV2, DunedinPACE and the three Ying clocks (YingDamage, YingCausage, YingAdaptage). They related these to later change in memory and executive function, to hippocampal atrophy, and to markers of cerebrovascular disease (CeVD) on imaging. They also measured 1,441 plasma proteins (Olink panel) to see which proteins might sit on the path between epigenetic age and cognitive decline. The study included 300 people, average age 73.3 years, 55% women, followed for about 39 months on average.",
+   "found": "Older epigenetic age on six clocks (Horvath, Hannum, PhenoAge, GrimAge, GrimAgeV2 and YingCausage) was associated with a steeper decline in memory and greater hippocampal shrinkage over follow-up. GrimAge was additionally linked to new lacunes, small deep-brain infarcts that mark small-vessel disease, and to a faster decline in executive function. In the protein analysis, 93 proteins appeared to partly mediate the link between epigenetic age and cognitive decline; the strongest were NEFL (a marker of nerve-fibre damage), KLK4 and CCL27. Pathways over-represented among these proteins included cell adhesion and cytokine (immune-signalling) activity. The authors conclude that blood epigenetic clocks may be useful prognostic markers for brain atrophy, CeVD and cognitive decline in this population, and call for further study.",
+   "limits": "This synopsis is based on the abstract only; the open-access full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The cohort is a memory-clinic sample of 300 people, so it is modest in size and not representative of the general population. Clocks were measured once, at baseline, so the study cannot show whether changing epigenetic age changes brain outcomes. Associations do not prove the clocks reflect a cause; mediation by proteins is a statistical result, not proof of mechanism. Several clocks and outcomes were tested, which raises the chance of some chance findings. Results in Southeast-Asian patients may not transfer to other groups.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age from DNA methylation at selected genome sites."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A clock trained to predict mortality risk, built from methylation-based estimates of blood proteins and smoking."
+    },
+    {
+     "term": "Hippocampal atrophy",
+     "definition": "Shrinkage of the hippocampus, a memory centre of the brain."
+    },
+    {
+     "term": "Cerebrovascular disease (CeVD)",
+     "definition": "Damage to the brain's blood vessels, seen on scans as small infarcts or white-matter changes."
+    },
+    {
+     "term": "Lacune",
+     "definition": "A small, deep brain infarct caused by blockage of a tiny artery."
+    },
+    {
+     "term": "Mediation analysis",
+     "definition": "A statistical test of whether a third factor could carry part of the link between two others."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "telomere-length-donors-recipients-decades-after-stem-cell-transplant",
+  "group": "latest",
+  "title": "Donor-recipient lymphocyte telomere comparisons in long-term survivors of allogeneic hematopoietic cell transplantation",
+  "authors": [
+   "Isbah Khan",
+   "Ted Gooley",
+   "Cecilia Yeung",
+   "Paul A. Carpenter",
+   "Geraldine Aubert",
+   "Stephanie J. Lee",
+   "Jerald P. Radich",
+   "Rainer Storb",
+   "Masumi Ueda Oshima"
+  ],
+  "doi": "10.3324/haematol.2026.301485",
+  "url": "https://doi.org/10.3324/haematol.2026.301485",
+  "authorsShort": "Khan I et al.",
+  "firstAuthor": "Khan I",
+  "journal": "Haematologica",
+  "pubDate": "2026-12-10",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY-NC 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.3324/haematol.2026.301485",
+   "source": "Crossref lists a CC BY-NC 4.0 licence (checked 2026-12-11); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "Blood cells transplanted decades ago had telomeres about 0.64 kb shorter than the same donor's own cells today, a rare natural test of how much extra dividing ages a blood system.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are protective caps on chromosome ends that shorten each time a cell divides. Very short telomeres are linked to blood-system failure and to some cancers, and telomere shortening is one of the classic hallmarks of aging. An allogeneic stem-cell transplant (HCT) offers an unusual natural experiment: a small number of donor stem cells must rebuild an entire blood and immune system in the recipient, which demands a great deal of extra cell division. Comparing the recipient's blood with the donor's own blood, which share the same genetic origin, shows how much that extra work has aged the transplanted cells. The authors say such comparisons decades after transplant had not been reported before.",
+   "did": "The researchers collected blood from 30 related donor-recipient pairs, with recipients sampled a median of 36 years after transplant (range 7 to 46 years). Using Flow-FISH, a method that measures telomere length in individual cell types, they measured telomeres in total lymphocytes, naive T cells, memory T cells, B cells and natural killer (NK) cells, and compared each value with the expected range for the person's age. They also tested for somatic mutations in genes associated with myeloid blood cancers, the same genes involved in clonal hematopoiesis.",
+   "found": "Recipients' lymphocyte telomeres were on average 0.64 kb (plus or minus 0.54) shorter than their donors'. Far more recipients than donors had telomeres below the 10th percentile for age in at least one cell type (70% vs 27%, p=0.0017), and the shortfall was most marked in naive T cells. In regression analysis, an older donor age at the time of transplant, but not the time elapsed since transplant, was associated with shorter recipient telomeres in all cell types. Numerically more recipients had very short telomeres if they had received myeloablative irradiation, had a female donor or had been transplanted for a malignancy. Six recipients carrying pathogenic ASXL1, TET2 or DNMT3A variants had the lowest median telomere lengths across all lymphocyte types. The authors present the work as a foundation for studying telomere dynamics and clonal disorder risk in long-term survivors.",
+   "limits": "This synopsis is based on the abstract only; the open-access full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The study is small (30 pairs) and cross-sectional, with one sample per person, so it cannot show how telomeres changed over time. The comparisons of irradiation, donor sex and diagnosis are described as numerical differences rather than firm statistical results. The link between clonal-hematopoiesis mutations and short telomeres rests on six people. Long-term survivors are a selected group, so people who did poorly after transplant are not represented.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "A repetitive DNA cap that protects chromosome ends and shortens as cells divide."
+    },
+    {
+     "term": "Allogeneic HCT",
+     "definition": "A stem-cell (bone marrow) transplant from another person, here a relative."
+    },
+    {
+     "term": "Flow-FISH",
+     "definition": "A lab method combining flow cytometry and fluorescent probes to measure telomere length in specific cell types."
+    },
+    {
+     "term": "Naive T cell",
+     "definition": "A T cell that has not yet met its target, important for responding to new infections."
+    },
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "Expansion of blood cells descended from one stem cell carrying an acquired mutation, such as in DNMT3A or TET2."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dna-methylation-frailty-progression-aging-mice",
+  "group": "latest",
+  "title": "DNA methylation signatures of frailty progression: A longitudinal study of female and male mice",
+  "authors": [
+   "Dantong Zhu",
+   "Shyleen Frost",
+   "Patrick Griffin",
+   "Maeve McNamara",
+   "David A. Sinclair",
+   "Alice E. Kane"
+  ],
+  "doi": "10.1371/journal.page.0000061",
+  "url": "https://doi.org/10.1371/journal.page.0000061",
+  "authorsShort": "Zhu D, Frost S, Griffin P, McNamara M, Sinclair DA, Kane AE",
+  "firstAuthor": "Zhu D",
+  "journal": "PLOS Aging and Health",
+  "pubDate": "2026-12-10",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1371/journal.page.0000061",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-11); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "Following 89 mice from middle to old age, the authors found blood DNA methylation changes that track and predict frailty separately from calendar age, pointing toward markers of health decline rather than just time passed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Frailty is a state of reduced reserve in which a person, or an animal, becomes more vulnerable to illness, falls and death. Two individuals of the same age can differ widely in frailty, so it is a useful measure of biological rather than chronological aging. Most epigenetic clocks are trained mainly to predict age, which means they may miss changes tied specifically to declining health. Mice let researchers follow the same animals repeatedly across most of their lifespan under controlled conditions, which makes it easier to ask whether DNA methylation changes accompany or even foreshadow frailty, and whether those changes differ between females and males.",
+   "did": "The team followed C57BL/6JNIA mice (40 females and 49 males) from 13 to 30 months of age, a span covering middle age to old age in mice. At repeated time points they scored a frailty index (FI), a tally of health deficits, and measured DNA methylation in blood immune cells (PBMCs). They picked CpG sites whose methylation differed with frailty and grouped neighbouring sites into differentially methylated regions (DMRs) by smoothing. Linear mixed models, which handle repeated measures in the same animal, sorted DMRs into those linked to frailty independent of age (AIFI) and those linked to frailty dependent on age (ADFI). Analyses were run on both sexes combined and on each sex separately, and DMRs were tested for whether they predicted later frailty.",
+   "found": "The study identified 925 frailty-related DMRs. Age-independent frailty DMRs were enriched in nervous- and endocrine-system pathways, which the authors read as reflecting health status rather than the passage of time. Age-dependent frailty DMRs were mostly in signalling and lipid-metabolism pathways. As frailty progressed, signalling-related regions tended to gain methylation, while lipid-metabolism and cytochrome P450 regions tended to lose it. Females and males shared some patterns and differed in others. Methylation changes at 296 DMRs predicted later frailty progression, and 28 of these held up in a sensitivity test that included an intervention, which the authors cite as support for their robustness.",
+   "limits": "This synopsis is based on the abstract only; the open-access full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. This is a mouse study in a single inbred strain, so the specific regions may not carry over to humans or to genetically diverse animals. Group sizes are modest for a genome-wide analysis, and sex-stratified analyses are smaller still. Pathway enrichment suggests themes but does not show that these methylation changes cause frailty. The abstract does not name the intervention used in the sensitivity test, and blood methylation may not reflect changes in other tissues.",
+   "terms": [
+    {
+     "term": "Frailty index (FI)",
+     "definition": "A score counting health deficits; higher means frailer."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "Chemical tags on DNA that help control genes and shift with age."
+    },
+    {
+     "term": "Differentially methylated region (DMR)",
+     "definition": "A stretch of DNA whose methylation differs between groups or conditions."
+    },
+    {
+     "term": "PBMC",
+     "definition": "Peripheral blood mononuclear cells, mainly lymphocytes and monocytes."
+    },
+    {
+     "term": "Linear mixed model",
+     "definition": "A statistical model for repeated measurements on the same individuals."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "pkg-activation-oxidative-dna-damage-osteoblast-senescence-osteoporosis",
+  "group": "latest",
+  "title": "Protein kinase G activation prevents osteoblast senescence and age-dependent osteoporosis",
+  "authors": [
+   "Hema Kalyanaraman",
+   "Shyamsundar Pal China",
+   "Darren E. Casteel",
+   "Alexandra Q. Nguyen",
+   "Jordan D. Nguyen",
+   "Shunhui Zhuang",
+   "Adriano Chan",
+   "Gerry R. Boss",
+   "Renate B. Pilz"
+  ],
+  "doi": "10.1038/s41413-026-00586-6",
+  "url": "https://doi.org/10.1038/s41413-026-00586-6",
+  "authorsShort": "Kalyanaraman H et al.",
+  "firstAuthor": "Kalyanaraman H",
+  "journal": "Bone Research",
+  "pubDate": "2026-12-10",
+  "pmid": "43161268",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41413-026-00586-6",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-11); only the PubMed abstract was used for the synopsis."
+  },
+  "whyItMatters": "In old mice, boosting the NO/cGMP/PKG signalling pathway cut oxidative DNA damage and senescence in bone-forming cells and prevented age-related bone loss, with senescence features reversing when DNA damage fell.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Osteoporosis affects more than 5% of men and more than 25% of women over 65, according to the paper, and raises the risk of fractures, disability and death. Age-related bone loss stacks on top of the bone loss caused by falling oestrogen in women, and current drugs have major limitations. One proposed driver of aging bone is the build-up of senescent cells, damaged cells that stop dividing and release inflammatory signals. DNA damage, including oxidative damage, is a key trigger of senescence. The authors and others had already shown that the nitric oxide (NO), cGMP and protein kinase G (PKG) signalling pathway helps build bone in young mice. Here they asked whether it can protect old bone, and whether it acts through DNA damage and senescence.",
+   "did": "The researchers used two approaches in aging male and female mice. In one, they expressed a permanently switched-on form of PKG2 specifically in osteoblasts, the bone-forming cells. In the other, they treated old mice with nitrosyl-cobinamide (NOCbi), a direct NO donor that activates the pathway. They measured bone volume, bone strength, bone formation and resorption, markers of oxidative stress, DNA damage and senescence in bone, and inflammatory cytokines. They also isolated osteoblasts from old mice and tested in the dish whether activating PKG genetically or with drugs changed senescence.",
+   "found": "Both strategies prevented age-dependent bone loss in males and females. They preserved osteoblast and osteocyte function, increased trabecular (spongy) and cortical (outer shell) bone volume, reduced bone resorption and improved bone strength in old mice. Either the PKG2 transgene or NOCbi reduced markers of oxidative stress, DNA damage and senescence in the bones of old mice and lowered production of inflammatory cytokines that drive bone breakdown. In osteoblasts from old mice, senescent changes measured by several criteria were reversible when oxidative DNA damage was reduced by activating PKG. The authors suggest NOCbi may be a new treatment for age-related osteoporosis.",
+   "limits": "This synopsis is based on the abstract only; the open-access full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. All results come from mice and cultured mouse cells; NOCbi has not been tested in people for this purpose, and the abstract gives no safety data. The abstract does not report how large the bone changes were. Showing that senescence reverses when DNA damage falls supports, but does not on its own prove, that DNA damage is the main route by which PKG acts, since the pathway has other effects.",
+   "terms": [
+    {
+     "term": "Osteoblast",
+     "definition": "A cell that builds new bone."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A state in which damaged cells stop dividing and release inflammatory signals."
+    },
+    {
+     "term": "Oxidative DNA damage",
+     "definition": "Chemical damage to DNA caused by reactive oxygen species."
+    },
+    {
+     "term": "Protein kinase G (PKG)",
+     "definition": "An enzyme switched on by cGMP, downstream of nitric oxide signalling."
+    },
+    {
+     "term": "NO donor",
+     "definition": "A compound that releases nitric oxide, here nitrosyl-cobinamide (NOCbi)."
+    },
+    {
+     "term": "Trabecular bone",
+     "definition": "The spongy, honeycomb-like inner bone that is lost early in osteoporosis."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "epihydra-foundation-model-multi-epigenetic-clock",
+  "group": "latest",
+  "title": "EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation",
+  "authors": [
+   "Barry Ryan",
+   "Philip E Tarr",
+   "Jacques Fellay"
+  ],
+  "doi": "10.64898/2026.12.08.771391",
+  "url": "https://doi.org/10.64898/2026.12.08.771391",
+  "authorsShort": "Ryan B, Tarr PE, Fellay J",
+  "firstAuthor": "Ryan B",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-10",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.08.771391",
+   "source": "bioRxiv preprints are free to read (CC BY-NC 4.0 per Crossref)"
+  },
+  "whyItMatters": "A single AI model that reproduces several popular epigenetic clocks stays accurate when data are missing, which could help stop clocks disagreeing for technical rather than biological reasons. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "More than 50 epigenetic aging clocks have been published, each reading methylation at its own, partly overlapping set of CpG sites. Studies of anti-aging interventions and disease increasingly report several clocks at once and lean on whether they agree. But each clock is separately sensitive to technical problems, such as CpG sites that fail to measure in a sample. That means clocks can disagree because of measurement noise rather than real biology, which makes results harder to interpret, including the clock results that consumers and trials now rely on. A tool that computes many clocks robustly from the same data could make comparisons fairer.",
+   "did": "The authors built EpiHydra, a deep-learning framework with one shared 'backbone' and a small output 'head' for each clock. The backbone is MethylGPT, an existing foundation model trained on large amounts of DNA methylation data, adapted for aging using low-rank adaptation (LoRA), a lightweight way to fine-tune a big model. They trained heads to reproduce established clocks, tested how performance held up as increasing fractions of CpG sites were removed, and compared it with the original linear clocks and with principal-component versions designed to resist noise. They then applied it to an independent, non-public cohort from the Swiss HIV Cohort Study in which successful HIV treatment had previously been reported to lower epigenetic age acceleration.",
+   "found": "EpiHydra closely reproduced the Horvath, Hannum and PhenoAge clocks (correlation r of at least 0.94). As more CpG sites went missing, its accuracy declined more slowly than that of the original linear clocks and the principal-component clocks. In the Swiss HIV cohort it reproduced the published fall in epigenetic age acceleration after successful treatment. The EpiHydra version of the Horvath clock detected this fall more strongly than the original Horvath clock (P<0.001 vs P=0.03) and agreed better with the other clocks. The authors describe it as a unified, robust and scalable way to estimate several clocks at once.",
+   "limits": "This is a preprint and has not been peer reviewed. This synopsis is based on the abstract only; the open-access full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The model was shown to reproduce three clocks in the abstract; how it handles newer clocks such as GrimAge or DunedinPACE is not stated there. The validation cohort is not public, so others cannot easily check it. Reproducing an existing clock more robustly does not make that clock a better measure of biological aging; it inherits the original clock's strengths and weaknesses. Deep-learning models are also harder to interpret than simple linear clocks.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age from DNA methylation at selected sites."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A spot in DNA where a C is followed by a G, the usual place methylation occurs."
+    },
+    {
+     "term": "Foundation model",
+     "definition": "A large AI model trained on broad data that can be adapted to specific tasks."
+    },
+    {
+     "term": "Low-rank adaptation (LoRA)",
+     "definition": "A cheap way to fine-tune a large model by training a small number of added parameters."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older or younger a clock estimate is than calendar age."
+    }
+   ]
+  }
  }
 ]
