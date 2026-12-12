@@ -14941,5 +14941,375 @@
     }
    ]
   }
+ },
+ {
+  "slug": "temporal-hierarchy-dna-methylation-epigenetic-aging-timescales",
+  "group": "latest",
+  "title": "A temporal hierarchy determines epigenetic aging",
+  "authors": [
+   "Matteo Ciarchi",
+   "Benjamin D. Simons",
+   "Steffen Rulands"
+  ],
+  "doi": "10.1038/s43587-026-01268-y",
+  "url": "https://doi.org/10.1038/s43587-026-01268-y",
+  "authorsShort": "Ciarchi M et al.",
+  "firstAuthor": "Ciarchi M",
+  "journal": "Nature Aging",
+  "pubDate": "2026-12-11",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1038/s43587-026-01268-y",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-12); the abstract and open-access full text on nature.com were used."
+  },
+  "whyItMatters": "A physics-style model suggests the slow DNA methylation drift that epigenetic clocks measure is built up from fast, noisy enzyme events at neighbouring DNA sites, rather than being driven by some separate slow process.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Epigenetic clocks work because DNA methylation, a chemical tag on cytosines in CpG sites, changes in a predictable way as we age. But the enzymes that add and remove these tags act in milliseconds, while aging unfolds over decades. How do very fast molecular events add up to such a slow, steady drift? The authors frame two possibilities: either a slow outside driver (for example, gradual changes in metabolism that supplies methyl groups) pushes methylation along, or the drift is built from the fast molecular events themselves. Knowing which is true matters for what epigenetic clocks are actually measuring and for whether 'resetting' them makes sense.",
+   "did": "This is mainly a modelling study that re-analyses existing mouse data covering different timescales. For the short term, the team used published bisulfite-sequencing data from mouse embryonic fibroblasts, where single-cell-derived clones could be compared with their parent cultures over a few cell divisions. From the change in methylation between parent and daughters they worked out which methylation levels act as stable resting points. They then built a minimal mathematical model, borrowed from the physics of magnets, in which each CpG site switches randomly but is nudged by the methylation state of nearby sites. A single parameter, the 'coordination strength', sets how much neighbours matter relative to random noise. For the long term, they tested the same model against published longitudinal methylation data from mouse blood, cortex, heart, lung and liver, plus single-cell data from mouse blood.",
+   "found": "In the short-term data, genome-wide methylation behaved as if it had three stable resting points: fully unmethylated, about half methylated, and fully methylated. The one-parameter model reproduced this pattern, and the estimated coordination strength for given sites was largely consistent across tissues, which the authors read as a sign that the drift starts at the molecular level. Putting the pieces together, they propose a three-level hierarchy: random enzyme-DNA events over milliseconds; convergence of methylation levels toward their resting points over days to weeks; and rare random jumps between resting points over years to decades, which slowly pull methylation toward intermediate levels. This slowest timescale depended strongly on coordination strength; typical estimates were around 100 months (about 8 years) and could reach about 1,000 months (80 years), often longer than a mouse lifespan. Sites used in a mouse epigenetic clock (the Petkovich clock) had shorter slowest timescales than the genome as a whole.",
+   "limits": "The model is deliberately minimal and phenomenological: it describes the pattern without proving the molecular machinery. The authors point to DNMT1 and DNMT3 enzymes working cooperatively over short stretches of DNA as a plausible mechanism, but say pinning it down needs more experiments. Coordination strength is a statistical estimate and may be shaped by CpG density, replication timing or chromatin state. All data come from mice, mostly re-used from earlier studies; whether the timescales scale with lifespan in humans is left as an open question. No intervention was tested.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "A small chemical tag on cytosine bases, mostly at CpG sites, that helps control which genes are active."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A spot in DNA where a cytosine is followed by a guanine; the main place methylation occurs."
+    },
+    {
+     "term": "Epigenetic drift",
+     "definition": "The gradual, partly random change in methylation patterns with age."
+    },
+    {
+     "term": "Fixed point",
+     "definition": "In a dynamical model, a state the system settles toward (stable) or moves away from (unstable)."
+    },
+    {
+     "term": "Coordination strength",
+     "definition": "In this model, how strongly a CpG site's methylation follows that of its neighbours versus random noise."
+    },
+    {
+     "term": "Bisulfite sequencing",
+     "definition": "A sequencing method that reads which cytosines are methylated."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "brain-mitochondrial-dna-mutations-ageing-single-cell-mouse-naked-mole-rat",
+  "group": "latest",
+  "title": "Mapping brain mitochondrial DNA ageing",
+  "authors": [
+   "Alistair P. Green",
+   "Ferdinando Insalata",
+   "Emre Fertan",
+   "Zoe J. Golder",
+   "Yu Nie",
+   "Maria Grazia Spillantini",
+   "Patrick F. Chinnery",
+   "Nick S. Jones"
+  ],
+  "doi": "10.64898/2026.12.09.772263",
+  "url": "https://doi.org/10.64898/2026.12.09.772263",
+  "authorsShort": "Green AP et al.",
+  "firstAuthor": "Green AP",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-11",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.09.772263",
+   "source": "bioRxiv preprints are free to read (CC BY 4.0 per Crossref); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "Single-cell data suggest most mitochondrial DNA mutations in ageing brains hide in tiny fractions of cells, invisible to bulk sequencing, and build up more slowly in long-lived naked mole-rats than in mice. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Mitochondria carry their own small genome, mitochondrial DNA (mtDNA), present in many copies per cell. Mutations in mtDNA build up with age and have long been suspected of contributing to aging, especially in energy-hungry tissues like the brain. But a mutation that is common in one cell and absent in its neighbours is diluted out when tissue is sequenced in bulk, so the true burden may have been underestimated. Comparing a short-lived species (mouse) with a remarkably long-lived one (naked mole-rat) also tests whether mutation build-up tracks lifespan.",
+   "did": "The team generated 28,522 new single-cell transcriptomes from 7 mice and 4 naked mole-rats and combined them with public datasets, for more than 7.1 million cells from 343 animals across three sequencing methods, including new Oxford Nanopore long-read data. They called mtDNA mutations cell by cell, measured heteroplasmy (the share of mtDNA copies in a cell that carry a mutation), looked for signs of natural selection acting on mutations, and linked each cell's mutation burden to its gene activity.",
+   "found": "More than 95% of mtDNA mutations were found in under 1% of cells, which the authors call low-prevalence mutations that bulk sequencing would miss. These mutations built up in a coordinated way across cell types, and by 24 months a macroscopic fraction of mouse brain cells carried a low-prevalence mutation at near-100% (homoplasmic) levels. At matched ages, naked mole-rat microglia carried markedly fewer heteroplasmic mutations than mouse microglia, suggesting slower accumulation in the longer-lived species. Calibrating on near-homoplasmic mutation levels, the authors predict a naked mole-rat lifespan of 33 years, which they say fits recent experiments. Low-prevalence mutations showed little sign of being selected against, unlike mutations shared by many cells, which showed clear purifying selection. Mutations co-occurred in the same mitochondrial gene within a cell 60% more often than chance, more so for transversions than transitions. Cells with higher heteroplasmy or several mutations showed stronger, dose-like shifts in gene activity, with lower activity of metabolic, lysosomal and endocytic pathways.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. Mutations were read largely from RNA-sequencing data, which can carry technical errors that mimic mutations; how these were controlled is not described in the abstract. The naked mole-rat comparison rests on only four animals and on microglia. The lifespan prediction is a model-based extrapolation. Links between mutation burden and gene activity are associations and do not show that the mutations cause functional decline.",
+   "terms": [
+    {
+     "term": "Mitochondrial DNA (mtDNA)",
+     "definition": "The small, separate genome inside mitochondria, present in many copies per cell."
+    },
+    {
+     "term": "Heteroplasmy",
+     "definition": "The share of a cell's mtDNA copies that carry a particular mutation."
+    },
+    {
+     "term": "Homoplasmy",
+     "definition": "When (nearly) all mtDNA copies in a cell carry the same variant."
+    },
+    {
+     "term": "Purifying selection",
+     "definition": "The removal of harmful mutations because cells carrying them do worse."
+    },
+    {
+     "term": "Microglia",
+     "definition": "The brain's resident immune cells."
+    },
+    {
+     "term": "Transition / transversion",
+     "definition": "Two classes of single-letter DNA change: swapping within the same base type versus between types."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "urinary-phenols-phthalates-epigenetic-age-men-fertility-center",
+  "group": "latest",
+  "title": "Associations of urinary phenol and phthalate biomarker concentrations with blood epigenetic age among men attending a fertility center",
+  "authors": [
+   "Mínguez Alarcón L",
+   "Inkster AM",
+   "Williams PL",
+   "Ford JB",
+   "Dadd R",
+   "Chavarro JE",
+   "Calafat AM",
+   "Hauser R",
+   "Cardenas A"
+  ],
+  "doi": "10.1016/j.envres.2026.126338",
+  "url": "https://doi.org/10.1016/j.envres.2026.126338",
+  "authorsShort": "Mínguez Alarcón L et al.",
+  "firstAuthor": "Mínguez Alarcón L",
+  "journal": "Environmental Research",
+  "pubDate": "2026-12-11",
+  "pmid": "43172377",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "not determined (likely subscription)",
+   "isOpen": false,
+   "url": null,
+   "source": "No Crossref/OpenAlex record yet and doi.org returned 404 on 2026-12-12 (DOI not yet registered); abstract read on PubMed 43172377."
+  },
+  "whyItMatters": "In 159 men, a few everyday chemicals (a paraben, some phthalates) showed weak hints of older-looking epigenetic age, but none held up after correcting for multiple tests, so the study is a hypothesis generator, not evidence of harm.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Endocrine-disrupting chemicals such as bisphenol A, parabens (preservatives in cosmetics and foods) and phthalates (used in plastics and personal-care products) are found in most people's urine. Whether they speed up biological aging is an open question, and the authors note that studies in men are scarce. Epigenetic clocks, which estimate biological age from blood DNA methylation, offer a way to look for such effects.",
+   "did": "The study used data from 159 men attending a Boston fertility clinic who took part in the Environmental and Reproductive Health (EARTH) Study between 2004 and 2019. Urine samples were analysed for bisphenol A, parabens and phthalate metabolites, and blood DNA methylation was used to compute several epigenetic aging measures, including GrimAge2 and SystemsAge (which gives separate ages for body systems). The researchers used linear regression adjusted for possible confounders, modelled each chemical on a doubling scale, ran models that also adjusted for blood cell composition, and tested the chemicals as a mixture with Bayesian kernel machine regression.",
+   "found": "Several associations reached nominal statistical significance (p below 0.05), but none remained significant after false-discovery-rate correction for the many tests run. Among the nominal results: each doubling of urinary propylparaben went with about 0.26 years higher GrimAge2; the summed parabens went with about 1.03 years higher SystemsAge musculoskeletal age; and propylparaben went with about 0.62 years higher heart age. In models adjusted for cell composition, each doubling of high-molecular-weight phthalates went with about 0.65 years higher immune age. The overall chemical mixture was not associated with any epigenetic aging measure. The authors explicitly present these findings as hypothesis-generating and in need of replication.",
+   "limits": "This synopsis is based on the abstract only; the full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The sample is small and specific (men at a fertility clinic in one city), so results may not apply to other men. Urine levels of these chemicals change quickly, so one or a few samples may not reflect long-term exposure. Many chemicals and clocks were tested and none survived multiple-testing correction, so the nominal hits could be chance. The design is observational and cannot show cause and effect.",
+   "terms": [
+    {
+     "term": "Endocrine-disrupting chemical (EDC)",
+     "definition": "A substance that can interfere with the body's hormone systems."
+    },
+    {
+     "term": "Paraben / phthalate",
+     "definition": "Common preservatives (parabens) and plasticisers (phthalates) found in consumer products."
+    },
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age from DNA methylation at selected genome sites."
+    },
+    {
+     "term": "GrimAge2",
+     "definition": "An updated clock trained to predict mortality risk."
+    },
+    {
+     "term": "False discovery rate (FDR)",
+     "definition": "A correction that limits false positives when many statistical tests are run."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "thymus-output-telomere-length-elderly-breast-cancer-chemotherapy-tolerance",
+  "group": "latest",
+  "title": "Thymus output and peripheral blood telomere length changes in elderly breast cancer patients and their association with treatment tolerance",
+  "authors": [
+   "Xufeng Pan",
+   "Wei Wang"
+  ],
+  "doi": "10.1016/j.exger.2026.113398",
+  "url": "https://doi.org/10.1016/j.exger.2026.113398",
+  "authorsShort": "Pan X, Wang W",
+  "firstAuthor": "Pan X",
+  "journal": "Experimental Gerontology",
+  "pubDate": "2026-12-11",
+  "pmid": "43172340",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "gold (open access, CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1016/j.exger.2026.113398",
+   "source": "Crossref lists a CC BY-NC-ND 4.0 version-of-record licence and OpenAlex marks it gold OA (checked 2026-12-12); only the PubMed abstract was used for the synopsis."
+  },
+  "whyItMatters": "In 62 women aged 65+, low thymus output before chemotherapy predicted faster blood telomere loss during treatment and poorer tolerance, pointing to immune-aging markers that might help tailor treatment.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Chemotherapy wipes out many immune cells, and the body has to rebuild them. In older people that rebuilding is harder: the thymus, which makes new T cells, shrinks with age, and telomeres (protective DNA caps on chromosome ends) in blood cells shorten, signalling that the cells which produce new lymphocytes are running low on divisions. The authors note that how these two signs of immune aging together affect an older patient's ability to tolerate chemotherapy has been poorly described.",
+   "did": "This prospective observational study enrolled 62 women aged 65 or older with newly diagnosed stage II-III breast cancer receiving standard chemotherapy. Thymic output was measured as signal-joint T-cell receptor excision circles (sjTREC), small DNA circles left behind when new T cells are made, counted with droplet digital PCR. Blood leukocyte telomere length was measured by quantitative PCR. Both were taken at four time points: before treatment, at week 6, at week 12 (end of treatment) and six months after. Treatment intolerance was defined in advance as needing a dose reduction, a delayed cycle, early stopping or an unplanned hospital stay.",
+   "found": "Twenty-four of the 62 patients (38.7%) met the definition of treatment intolerance. Patients in the lowest third for baseline sjTREC had a 3.0-fold higher rate of dose reduction and a 4.9-fold higher rate of stopping treatment than those in the highest third. Each log-unit lower baseline sjTREC was associated with an extra 0.52 kb of telomere loss over the course of treatment. Structural equation modelling supported baseline thymic output as a mediator between pre-treatment immune reserve and cumulative toxicity. A model combining baseline sjTREC and telomere length separated tolerant from intolerant patients with an area under the curve of 0.831. The authors propose pre-treatment thymic output and telomere length as complementary markers for estimating chemotherapy tolerance risk.",
+   "limits": "This synopsis is based on the abstract only; the full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. With 62 patients, the study is small, and the prediction model has not been tested in a separate group of patients, so its accuracy may be overstated. Telomere length by quantitative PCR is a relative, fairly noisy measure. The design is observational: chemotherapy itself drives cell division and telomere loss, so the direction of links is hard to untangle. It is not stated in the abstract which chemotherapy regimens were used or how they differed between groups.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "A repetitive DNA cap that protects chromosome ends and shortens as cells divide."
+    },
+    {
+     "term": "Thymus",
+     "definition": "An organ behind the breastbone where new T cells mature; it shrinks with age."
+    },
+    {
+     "term": "sjTREC",
+     "definition": "A DNA circle made when a new T cell forms; its level in blood reflects recent thymus output."
+    },
+    {
+     "term": "Immunosenescence",
+     "definition": "The gradual decline of the immune system with age."
+    },
+    {
+     "term": "Area under the curve (AUC)",
+     "definition": "A 0.5-1.0 score of how well a test separates two groups; 1.0 is perfect."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dna-methylation-epigenetic-age-mothers-down-syndrome-west-bengal",
+  "group": "latest",
+  "title": "Genome-wide DNA methylation profiling reveals altered epigenetic patterns in mothers of children with Down syndrome: a case-control study from West Bengal, India",
+  "authors": [
+   "Samudra Pal",
+   "Agnish Ganguly",
+   "Upamanyu Pal",
+   "Pinku Halder",
+   "Sujay Ghosh"
+  ],
+  "doi": "10.1080/17501911.2026.2774672",
+  "url": "https://doi.org/10.1080/17501911.2026.2774672",
+  "authorsShort": "Pal S et al.",
+  "firstAuthor": "Pal S",
+  "journal": "Epigenomics",
+  "pubDate": "2026-12-11",
+  "pmid": "43170493",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "closed (subscription)",
+   "isOpen": false,
+   "url": null,
+   "source": "OpenAlex marks it closed (checked 2026-12-12); only the PubMed abstract was used."
+  },
+  "whyItMatters": "Mothers of children with Down syndrome had blood epigenetic ages about 3 years older and shorter methylation-estimated telomeres than matched mothers, but the pattern looked like a fixed offset rather than faster aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Mothers of children with Down syndrome (DS) have been reported to show signs of earlier biological aging and physiological stress, but the genome-wide epigenetic changes behind this are poorly defined. Studying blood DNA methylation, epigenetic clocks and a methylation-based estimate of telomere length can show whether these mothers look biologically older and which biological pathways might be involved. The study comes from West Bengal, India, a population under-represented in epigenetic aging research.",
+   "did": "Researchers profiled blood DNA methylation in 60 mothers of children with DS and 48 age-matched control mothers using the Illumina MethylationEPIC array. They searched for differentially methylated CpG sites with standard statistical tools, correcting for hidden technical factors and for blood cell mix. They computed epigenetic age with the Horvath and PhenoAge clocks and estimated telomere length from methylation (DNAmTL). They also compared how epigenetic age rose with chronological age in each group.",
+   "found": "The team found 3,477 CpG sites with clearly different methylation between groups (false discovery rate below 0.05 and a difference greater than 0.10), 63% of them more methylated in DS mothers. Chromosome 21, the chromosome present in three copies in Down syndrome, showed marked promoter hypermethylation. The differences were concentrated in pathways for GABA transport, synaptic vesicle cycling, oxidative stress and metabolic regulation. Epigenetic age was about 3.2 to 3.4 years higher in DS mothers. Because the slopes of epigenetic against chronological age were parallel in the two groups, the authors interpret this as an early-aging baseline shift rather than faster aging over time. DNAmTL was shorter in DS mothers (6.895 vs 7.242 kb).",
+   "limits": "This synopsis is based on the abstract only; the full text was not reviewed for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. Blood was sampled after the children were born, so the study cannot tell whether these patterns existed before conception, arose during pregnancy, or reflect the stress of caregiving; the authors call for prospective pre-conception studies. The groups are modest in size and from one region. DNAmTL is an estimate from methylation, not a direct telomere measurement. As a case-control association study, it cannot show cause and effect.",
+   "terms": [
+    {
+     "term": "Down syndrome",
+     "definition": "A condition caused by an extra copy of chromosome 21."
+    },
+    {
+     "term": "Differentially methylated CpG",
+     "definition": "A genome site whose methylation level differs between groups."
+    },
+    {
+     "term": "Horvath / PhenoAge clocks",
+     "definition": "Two widely used epigenetic clocks; Horvath tracks age across tissues, PhenoAge tracks health-related aging."
+    },
+    {
+     "term": "DNAmTL",
+     "definition": "A telomere-length estimate calculated from DNA methylation patterns."
+    },
+    {
+     "term": "Promoter hypermethylation",
+     "definition": "Extra methylation in the switch region of a gene, often linked to lower gene activity."
+    }
+   ]
+  }
  }
 ]
