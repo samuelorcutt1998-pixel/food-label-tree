@@ -15311,5 +15311,242 @@
     }
    ]
   }
+ },
+ {
+  "slug": "epigenetic-clock-performance-ethnicity-caucasian-yakutian-russia",
+  "group": "latest",
+  "title": "Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity",
+  "authors": [
+   "Alena Kalyakulina",
+   "Igor Yusipov",
+   "Vladimir Maximov",
+   "Andrew Ryabikov",
+   "Mikhail Ivanchenko",
+   "Sofia Malyutina"
+  ],
+  "doi": "10.64898/2026.12.07.771844",
+  "url": "https://doi.org/10.64898/2026.12.07.771844",
+  "authorsShort": "Kalyakulina A et al.",
+  "firstAuthor": "Kalyakulina A",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-12",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.07.771844",
+   "source": "bioRxiv preprints are free to read; the full-text page could not be fetched (HTTP 403 on 2026-12-13), so only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "A head-to-head test of 61 DNA methylation aging measures in two ethnic groups from Russia finds they can disagree, and some are sensitive to routine data cleaning, so 'faster aging' in one group may partly be a property of the clock chosen. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks, which estimate biological age from DNA methylation patterns in blood, are now used to compare groups of people: smokers versus non-smokers, rich versus poor, one population versus another. Most clocks were trained on data dominated by people of European ancestry. If a clock behaves differently in another population, or gives different answers depending on how the raw data were cleaned, then an apparent difference in the 'pace of aging' between groups may partly reflect the tool rather than biology. This preprint asks how much the choice of clock matters for between-population comparisons.",
+   "did": "The team analysed whole-blood DNA methylation data from 545 participants in two groups, described as Caucasian and Yakutian (an Indigenous people of north-eastern Siberia), drawn from three regions of Russia. They ran 61 different DNA methylation-based aging measures on the same data. For each measure they checked whether all the CpG sites it needs were present in the data, and how much its output changed when lower-quality CpG sites were filtered out, a routine processing step. For clocks that output an age in years, they also measured how well the estimate tracked chronological age (correlation), how large the errors were, and whether there was a systematic over- or under-estimate (bias). Finally they compared the two groups on each measure, looked at how the measures correlated with each other in each group, and used dimensionality-reduction methods to see whether the groups separated overall.",
+   "found": "Eighteen of the 61 measures showed moderate or significant differences between filtered and unfiltered data, meaning their results depended noticeably on a routine processing choice. Clocks varied in how well they estimated chronological age, and some showed substantial systematic bias even when they correlated strongly with age; in other words, a clock can rank people correctly by age yet still be consistently off by a fixed amount. When the two groups were compared, there was no single consistent answer: different clocks pointed to different patterns, rather than uniformly showing one group aging faster or slower. Among clocks that report age in years, the Han clock and RetroelementAgeV2 showed pronounced group differences and were relatively robust to filtering. SystemsAge, which gives separate ages for different body systems, showed differences across systems, especially musculoskeletal and immune. Among measures not expressed in years, HypoClock showed the strongest group difference and was relatively robust to filtering. Correlations among the measures differed between groups, but the overall methylation-age profiles did not clearly separate the groups. The authors conclude that clocks should be checked for performance and applicability before being used to compare populations, and that model choice should weigh both biological relevance and sensitivity to data processing.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The sample of 545 people is modest when split into two groups across three regions, and the abstract does not give the size of each group or how region, age, sex, health or lifestyle were accounted for, so ethnicity may be mixed up with other differences. Without an independent 'true' biological age, the study can show that clocks disagree but not which one is right. Results come from blood only and from populations in Russia, so they may not carry over to other ancestries or tissues.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates age or biological age from DNA methylation levels at selected CpG sites."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "A chemical tag on DNA, mostly at CpG sites, that changes in partly predictable ways with age."
+    },
+    {
+     "term": "CpG filtering",
+     "definition": "Removing low-quality or unreliable methylation measurements before analysis."
+    },
+    {
+     "term": "Systematic bias",
+     "definition": "A consistent over- or under-estimate, as opposed to random error."
+    },
+    {
+     "term": "SystemsAge",
+     "definition": "A methylation-based measure that gives separate aging scores for different body systems."
+    },
+    {
+     "term": "Dimensionality reduction",
+     "definition": "Statistical methods that compress many measures into a few summary axes to look for overall patterns."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "telomere-shortening-redox-imbalance-environmental-exposure-review",
+  "group": "latest",
+  "title": "Telomere Shortening: The Role of Redox Imbalance and Environmental Exposure Throughout Life",
+  "authors": [
+   "Nonanzit Pérez-Hernández",
+   "Verónica Marusa Borgonio-Cuadra",
+   "Alondra Díaz-Alarcón",
+   "Enrique Torres-Garrido",
+   "Suri Yaret Martínez-Ordaz",
+   "Clara Villamil-Castañeda",
+   "Diego B. Ortega Zhindón",
+   "Jorge L. Cervantes-Salazar",
+   "Juan Calderón-Colmenero",
+   "José Manuel Rodríguez-Pérez"
+  ],
+  "doi": "10.3390/antiox15121653",
+  "url": "https://doi.org/10.3390/antiox15121653",
+  "authorsShort": "Pérez-Hernández N et al.",
+  "firstAuthor": "Pérez-Hernández N",
+  "journal": "Antioxidants",
+  "pubDate": "2026-12-11",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.3390/antiox15121653",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-13); the abstract and open-access full text on mdpi.com were used."
+  },
+  "whyItMatters": "A narrative review on why guanine-rich telomeres are especially exposed to oxidative DNA damage, how cells defend and repair them, and why telomere length on its own is a shaky biomarker of aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Telomeres are the protective caps of repeated DNA and proteins at the ends of chromosomes. They shorten as cells divide and are one of the best-known hallmarks of aging. Yet people of the same age can have very different telomere lengths, and telomere tests are increasingly sold as a readout of 'biological age'. This review pulls together evidence on what drives telomere damage beyond simple cell division, with a focus on oxidative stress (an imbalance between reactive oxygen species and antioxidant defences) and on exposures from pregnancy through adult life. It also spells out the pitfalls in reading telomere length as a health marker.",
+   "did": "This is a narrative review, not a new experiment. The authors searched PubMed, Scopus and Web of Science, emphasising studies from 2020 to 2026, and selected papers they judged relevant and rigorous. They cover telomere structure (the shelterin protein complex and the enzyme telomerase), mechanisms of telomere damage, antioxidant and DNA repair defences, how telomere length compares with epigenetic clocks as an aging marker, methodological problems in measuring telomeres, and a range of lifestyle, mental health and environmental exposures.",
+   "found": "The core argument is that telomeres are an unusually easy target for oxidative damage. Their DNA is rich in guanine, the base most easily oxidised, and oxidation produces a lesion called 8-oxoguanine. The review describes evidence that this lesion weakens the binding of the shelterin proteins TRF1 and TRF2, can stop telomerase from adding new repeats, and can lead to stalled DNA copying and loss of telomere sequence. The tightly folded structures that protect chromosome ends (T-loops and G-quadruplexes) also make it harder for repair enzymes to reach the damage, so lesions can persist longer than elsewhere in the genome and keep DNA-damage alarms switched on. Base excision repair is described as the main pathway for fixing these oxidative lesions, alongside antioxidant systems such as the NRF2 pathway and peroxiredoxin 1, and NAD+-dependent sirtuins. The authors contrast telomere length with epigenetic clocks, treating them as related but distinct signals. They then survey links between shorter telomeres and smoking, alcohol, substance use, chronic stress, depression and anxiety (including during pregnancy), ionising radiation, heavy metals, air pollution, microplastics and pesticides. A dedicated section on interpretation warns about large differences between individuals, tissues and cell types, regression to the mean in repeated measurements, poor agreement between methods for tracking change over time, and reverse causation, where disease shortens telomeres rather than the other way round. The authors conclude that telomere length is shaped by environmental exposures and should not be used as a standalone indicator of aging.",
+   "limits": "As a narrative review, it reflects the authors' choice of studies rather than a systematic search with pre-set criteria, and it does not pool results or grade the strength of evidence. Many of the exposure links it describes come from observational studies, which cannot prove that the exposure causes telomere shortening. Much of the mechanistic evidence comes from cell and animal work. The review itself stresses that telomere length measurements vary by method and cell type, so individual results from consumer telomere tests should be read with caution.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "Repeated DNA sequence plus proteins capping the ends of chromosomes."
+    },
+    {
+     "term": "Shelterin",
+     "definition": "A six-protein complex (including TRF1 and TRF2) that protects telomeres from being treated as broken DNA."
+    },
+    {
+     "term": "Telomerase",
+     "definition": "The enzyme that adds telomere repeats back onto chromosome ends."
+    },
+    {
+     "term": "8-oxoguanine (8-oxoG)",
+     "definition": "A common oxidative DNA lesion formed when guanine is damaged by reactive oxygen species."
+    },
+    {
+     "term": "Base excision repair (BER)",
+     "definition": "A DNA repair pathway that removes small damaged bases, such as oxidised guanine."
+    },
+    {
+     "term": "Regression to the mean",
+     "definition": "The tendency of extreme measurements to move toward the average on re-testing, which can mimic real change."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "biological-age-phenoage-breast-cancer-mendelian-randomization-epigenetic-age-acceleration",
+  "group": "latest",
+  "title": "Clinical biomarker-derived biological age and prevalent breast cancer: observational analyses and complementary Mendelian randomization of epigenetic age acceleration",
+  "authors": [
+   "Liyao Yan",
+   "Junming Hu",
+   "Syed Haseeb Zia",
+   "Wenjie Li",
+   "Wenwen Zhang",
+   "Shuang Zhang",
+   "Jiaxin Zhang",
+   "Zhao Liu"
+  ],
+  "doi": "10.3389/fonc.2026.1992636",
+  "url": "https://doi.org/10.3389/fonc.2026.1992636",
+  "authorsShort": "Yan L et al.",
+  "firstAuthor": "Yan L",
+  "journal": "Frontiers in Oncology",
+  "pubDate": "2026-12-11",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.3389/fonc.2026.1992636",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-13); the abstract and open-access full text on frontiersin.org were used."
+  },
+  "whyItMatters": "A blood-test-based biological age showed only a weak, fragile link with breast cancer, and a genetic (Mendelian randomization) test found no robust evidence that faster DNA methylation aging (GrimAge or PhenoAge acceleration) causes breast cancer.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Breast cancer becomes more common with age, and 'biological age' measures try to capture how fast someone is aging compared with their birthdays. If faster biological aging raised breast cancer risk, such measures might help identify women at higher risk. This paper looks at two different kinds of biological age. One is built from routine blood tests (clinical biomarkers). The other is based on DNA methylation, the epigenetic clocks GrimAge and PhenoAge. The DNA methylation part is what ties it to this reading room: it asks whether genetically faster epigenetic aging plausibly causes breast cancer.",
+   "did": "First, the authors analysed 6,573 women from the US National Health and Nutrition Examination Survey (NHANES), comparing those who reported a past breast cancer diagnosis with those who did not. Biological age was calculated from routine blood tests using two methods (Klemera-Doubal biological age and phenotypic age, PhenoAge), with statistical adjustment for chronological age and a range of checks, including matching women of exactly the same age and correcting for multiple tests. They repeated the comparison in a separate hospital-based group of 400 women in China. Second, in a separate genetic analysis called Mendelian randomization, they used gene variants linked to DNA methylation-based GrimAge acceleration and PhenoAge acceleration (from studies of about 34,000 people of European ancestry) and tested whether those variants also predicted breast cancer in a large genetic study of 17,389 cases and 240,341 controls.",
+   "found": "In NHANES, higher blood-test PhenoAge was linked to slightly higher odds of having had breast cancer (odds ratio 1.026 per year, 95% CI 1.005 to 1.048). This link did not survive the most conservative correction for running 24 tests, and when women were matched exactly by age it shrank and was no longer statistically significant (odds ratio 1.025, 95% CI 0.997 to 1.053). The hospital group also showed an association for PhenoAge (odds ratio 1.04), but the authors note this was not a population-based sample. In the genetic analysis, there was no robust evidence that genetically predicted DNA methylation age acceleration affects breast cancer risk: the main estimates were an odds ratio of 0.98 (95% CI 0.93 to 1.04) for GrimAge acceleration and 1.01 (0.98 to 1.04) for PhenoAge acceleration, and the sensitivity methods agreed. The authors stress that the blood-test measures and the DNA methylation measures are different constructs and should be interpreted separately.",
+   "limits": "The observational analyses are cross-sectional and rely on self-reported past cancer, so they cannot show whether faster aging came before cancer or was caused by the disease or its treatment. The genetic analysis was explicitly exploratory: there were too few strong genetic variants at the usual threshold, so the authors used a relaxed threshold and ended up with only 6 GrimAge and 9 PhenoAge variants, which limits statistical power. They also could not rule out overlap between the genetic study populations, and all genetic data were from people of European ancestry. A null result here is not proof that epigenetic aging has no role in breast cancer; it means this study found no robust signal.",
+   "terms": [
+    {
+     "term": "PhenoAge",
+     "definition": "A biological age measure; one version is built from routine blood tests, and a separate DNA methylation clock carries the same name."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A DNA methylation clock designed to predict lifespan and health span."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older (or younger) a person's methylation-based age is than their actual age."
+    },
+    {
+     "term": "Mendelian randomization",
+     "definition": "A method that uses inherited gene variants as natural experiments to test whether an exposure may cause an outcome."
+    },
+    {
+     "term": "Odds ratio",
+     "definition": "A measure of association; values above 1 mean higher odds of the outcome, below 1 lower odds."
+    },
+    {
+     "term": "Cross-sectional study",
+     "definition": "A snapshot study measuring exposure and outcome at the same time, which cannot show which came first."
+    }
+   ]
+  }
  }
 ]
