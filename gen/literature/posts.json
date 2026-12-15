@@ -16082,5 +16082,84 @@
     }
    ]
   }
+ },
+ {
+  "slug": "epigenetic-age-atezolizumab-efficacy-nsclc-bladder-cancer",
+  "group": "latest",
+  "title": "Epigenetic age and clinical efficacy of atezolizumab checkpoint inhibitor treatment in metastatic non-small cell lung cancer and urothelial bladder cancer",
+  "authors": [
+   "Vylyny Chat",
+   "Cameron Adams",
+   "Aurelie Felez",
+   "Marie Waldvogel",
+   "Nicole Bienz",
+   "Victor Alejandro Alejandro Iglesias",
+   "Minu K. Srivastava",
+   "Barzin Y. Nabet",
+   "Sanjeev Mariathasan",
+   "Stephen Leslie",
+   "Christian Hammer",
+   "Mark I. McCarthy"
+  ],
+  "doi": "10.1158/2767-9764.crc-26-0428",
+  "url": "https://doi.org/10.1158/2767-9764.crc-26-0428",
+  "authorsShort": "Chat V et al.",
+  "firstAuthor": "Chat V",
+  "journal": "Cancer Research Communications",
+  "pubDate": "2026-12-14",
+  "pmid": "43188853",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (gold)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1158/2767-9764.crc-26-0428",
+   "source": "Cancer Research Communications is an open-access AACR journal; Crossref licence metadata (fetched 2026-12-15) lists CC BY 4.0. The full-text page could not be fetched for this summary (HTTP 403), so only the PubMed abstract was used."
+  },
+  "whyItMatters": "In 750 patients from three atezolizumab trials, four blood epigenetic clocks did not predict who benefited from checkpoint immunotherapy, a useful null result for anyone hoping biological age could guide cancer treatment.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "As people age, the immune system is gradually remodelled, and chronological age is only a rough guide to how far that process has gone. Immune-checkpoint inhibitors, drugs that release the brakes on the immune system so it can attack tumours, depend on a working immune response. So it is reasonable to ask whether a person's biological age, rather than their birthday age, affects how well these drugs work. Epigenetic clocks, which estimate age from chemical methyl marks on DNA in blood, are one of the most widely used measures of biological aging. If they predicted response to immunotherapy, they could in principle help doctors choose treatments; if they do not, that is also worth knowing before such tests are marketed for this purpose.",
+   "did": "The researchers used blood samples taken before treatment from 750 patients with metastatic non-small cell lung cancer (NSCLC) or urothelial bladder cancer who took part in three randomised clinical trials: IMpower131, IMpower150 and IMvigor211. These trials compared the checkpoint inhibitor atezolizumab with comparator treatments. The team measured DNA methylation in whole blood and calculated epigenetic age with four established clocks: Horvath, Horvath2, Hannum and Levine (PhenoAge). They used multivariable regression models to test whether epigenetic age was linked to three outcomes: objective tumour response, overall survival and progression-free survival. Because many comparisons were made, they set a strict multiple-testing threshold (Bonferroni p<0.002) for the main analysis, plus a looser exploratory threshold (p<0.008) that accounts for the four clocks being correlated with one another.",
+   "found": "In the primary analysis, none of the four clocks showed a statistically significant association with how well atezolizumab worked, whether measured by tumour response, overall survival or progression-free survival. At the looser exploratory threshold, one signal appeared: in the atezolizumab arm of IMpower131 (lung cancer), the Horvath2 clock was suggestively associated with better response (odds ratio 0.83, 95% CI 0.73 to 0.94; p=0.006). The authors' overall conclusion is that they found no association between epigenetic age and checkpoint-inhibitor outcomes, and they describe the IMpower131 result as an interesting exploratory finding that needs to be replicated in other datasets.",
+   "limits": "This synopsis is based on the abstract only; the full text could not be retrieved for this daily summary, so details such as the covariates in the models, results by cancer type and treatment arm, and the authors' own discussion of caveats are not covered here. The authors state that the study was powered only to detect large effects (odds ratios of about 2.77 or more, or 0.36 or less), so smaller but still clinically meaningful effects cannot be ruled out. The single suggestive result comes from one clock in one trial arm and did not pass the main significance threshold, so it could be a chance finding. The patients had advanced cancer and had enrolled in clinical trials, so they may not represent the general population, and blood methylation can be influenced by the cancer itself and by blood cell composition. Only four first- and second-generation clocks were tested; newer clocks such as GrimAge or DunedinPACE are not mentioned in the abstract.",
+   "terms": [
+    {
+     "term": "Epigenetic age (eAge)",
+     "definition": "An estimate of biological age calculated from DNA methylation patterns, here measured in blood."
+    },
+    {
+     "term": "Immune-checkpoint inhibitor (ICI)",
+     "definition": "A drug, such as atezolizumab, that blocks proteins tumours use to switch off immune cells, letting the immune system attack the cancer."
+    },
+    {
+     "term": "Progression-free survival (PFS)",
+     "definition": "How long patients live without their cancer getting worse."
+    },
+    {
+     "term": "Bonferroni correction",
+     "definition": "A strict adjustment that lowers the p-value needed to call a result significant when many tests are run, to reduce false positives."
+    },
+    {
+     "term": "Odds ratio (OR)",
+     "definition": "A measure comparing the odds of an outcome between groups; 1 means no difference."
+    }
+   ]
+  }
  }
 ]
