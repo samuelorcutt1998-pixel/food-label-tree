@@ -15697,5 +15697,390 @@
     }
    ]
   }
+ },
+ {
+  "slug": "cd4-cd8-ratio-epigenetic-aging-hiv",
+  "group": "latest",
+  "title": "CD4/CD8 ratio and epigenetic aging biomarkers in people with HIV",
+  "authors": [
+   "Alejandro de Gea-Grela",
+   "Andrés Esteban-Cantos",
+   "Cristina Marcelo",
+   "Francisco Jurado",
+   "Lucía Gutiérrez-García",
+   "María de Lagarde",
+   "Adriana Pinto",
+   "Rosa de Miguel",
+   "María del Mar Arcos",
+   "Carlos Manuel Oñoro",
+   "Alejandro Díez-Vidal",
+   "Jose I Bernardino",
+   "Berta Rodés",
+   "José R Arribas",
+   "Rocio Montejano"
+  ],
+  "doi": "10.1111/hiv.70379",
+  "url": "https://doi.org/10.1111/hiv.70379",
+  "authorsShort": "de Gea-Grela A et al.",
+  "firstAuthor": "de Gea-Grela A",
+  "journal": "HIV Medicine",
+  "pubDate": "2026-12-14",
+  "pmid": "43187488",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY-NC-ND 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1111/hiv.70379",
+   "source": "Crossref lists a CC BY-NC-ND 4.0 licence (checked 2026-12-15); only the PubMed abstract was used for the synopsis."
+  },
+  "whyItMatters": "In people with HIV on treatment, poorer immune recovery (a low CD4/CD8 ratio) went with shorter methylation-estimated telomere length, while the popular GrimAge V2 and DunedinPACE clocks did not track the ratio, showing that different aging clocks capture different things.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "People living with HIV tend to look biologically older on DNA methylation tests than HIV-negative people of the same age, even when antiretroviral therapy keeps the virus suppressed. But there are now many different epigenetic aging measures, each built in a different way, and they may not all capture the same process. One marker of how well the immune system has recovered on treatment is the CD4/CD8 ratio, the balance between two kinds of T cells; a low ratio is a sign of incomplete recovery. This study asks which epigenetic aging measures, if any, move with that ratio, which helps clarify what each clock is actually picking up in HIV.",
+   "did": "This was a cross-sectional study, meaning each person was measured once. The authors compared 12 blood-based epigenetic aging biomarkers across four groups: 30 HIV-negative blood donors, 35 people with HIV on antiretroviral therapy whose CD4/CD8 ratio was above 1, 29 treated people with a ratio below 0.7, and 12 elite controllers, a rare group who keep the virus in check without treatment. The 12 measures included seven original DNA methylation aging measures and five versions corrected with a statistical method based on principal components, which is meant to reduce technical noise. They used regression models for adjusted group comparisons and rank correlations to relate each measure to the CD4/CD8 ratio across all 76 people with HIV. The pre-specified main outcome was the principal-component-corrected, age-adjusted DNA methylation estimate of telomere length (DNAmTL).",
+   "found": "All 12 measures differed across the groups. In exploratory comparisons with donors, GrimAge V2 acceleration was about 4.9 years higher in treated people with a good ratio and about 4.7 years higher in elite controllers, and DunedinPACE (a pace-of-aging score) was higher in both treated groups. Among people with HIV, the corrected methylation-based telomere length was lower in those with a ratio below 0.7 than in those above 1 (by 0.17 kb); this was the only association that survived correction for multiple comparisons, and it weakened but stayed nominally significant after adjusting for white-blood-cell composition. The corrected telomere measure, Horvath clock and Hannum clock also correlated with the ratio, but GrimAge V2 and DunedinPACE did not. Differences seen in elite controllers did not survive multiple-comparison correction.",
+   "limits": "This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The groups are small (12 to 35 people each), and a single time point cannot show whether immune recovery changes epigenetic aging or the other way round. Several of the headline group differences are labelled exploratory and only one association survived correction for many tests. Blood methylation measures are sensitive to shifts in immune-cell types, which is a particular concern when the exposure itself is an immune-cell ratio; the authors adjusted for this, and the telomere result weakened.",
+   "terms": [
+    {
+     "term": "CD4/CD8 ratio",
+     "definition": "The ratio of two kinds of T cells in blood; in HIV, a low ratio signals incomplete immune recovery."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older (or younger) a person's DNA methylation-based age estimate is than their actual age."
+    },
+    {
+     "term": "DNAmTL",
+     "definition": "An estimate of telomere length calculated from DNA methylation patterns rather than measured directly."
+    },
+    {
+     "term": "Elite controllers",
+     "definition": "People with HIV who keep the virus at very low levels without antiretroviral drugs."
+    },
+    {
+     "term": "Multiple-comparison correction",
+     "definition": "A statistical adjustment that reduces false positives when many tests are run at once."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "sexual-orientation-dnam-biological-aging-alspac-preprint",
+  "group": "latest",
+  "title": "Sexual orientation identity differences in DNA methylation-based measures of biological aging: a longitudinal cohort investigation from birth to young adulthood",
+  "authors": [
+   "Tyler D Harvey",
+   "Hung H Pham",
+   "John E. Pachankis",
+   "Kieran J. O'Donnell"
+  ],
+  "doi": "10.64898/2026.12.10.773029",
+  "url": "https://doi.org/10.64898/2026.12.10.773029",
+  "authorsShort": "Harvey TD et al.",
+  "firstAuthor": "Harvey TD",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-14",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.10.773029",
+   "source": "bioRxiv preprints are free to read (CC BY 4.0 per bioRxiv API, version 1 posted 2026-12-14); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "In a UK birth cohort followed from birth, methylation-based biological age did not differ by sexual orientation in childhood but was higher in sexual minority participants by adolescence, pointing to when such health gaps may start. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Sexual minority people, for example gay, lesbian and bisexual people, have higher rates of several health problems on average, often linked in research to the stress of stigma and discrimination. What is less clear is when underlying biological differences first appear. Epigenetic clocks, which estimate biological age from DNA methylation patterns in blood, can be measured repeatedly across life, so a cohort with samples from birth onward can show whether any difference is present from the start or emerges later. Knowing the timing matters for deciding when support or prevention might help most.",
+   "did": "The authors used the Avon Longitudinal Study of Parents and Children (ALSPAC), a UK birth cohort that has followed participants since the early 1990s. They compared DNA methylation-based measures of biological aging between participants who identified as sexual minority and those who identified as heterosexual, at several life stages from birth through childhood, adolescence and young adulthood. In young adulthood they also compared levels of 93 circulating inflammatory proteins.",
+   "found": "There were no significant differences in methylation-based biological age at birth or during childhood. In adolescence, differences appeared: sexual minority participants had higher biological age estimates than heterosexual participants on PhenoAge (about 1.16 years older, 95% CI 0.22 to 2.09) and on GrimAge V2 (about 0.65 years older, 95% CI 0.09 to 1.20). In young adulthood, 15 of the inflammatory proteins were higher in sexual minority participants. The authors conclude that adolescence and young adulthood are important periods for the emergence of differences in biological aging and inflammation associated with sexual orientation identity.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so group sizes, the exact clocks tested at each age, adjustments and the authors' own caveats are not covered here. The study shows associations, not causes; the abstract does not say which factors, such as stress, behaviour or other exposures, explain the differences. The confidence intervals are wide and the p-values modest, and it is not clear from the abstract how many clocks and time points were tested, which affects how much weight to put on individual results. ALSPAC comes from one region of England and is mostly of European ancestry, so results may not generalise.",
+   "terms": [
+    {
+     "term": "ALSPAC",
+     "definition": "The Avon Longitudinal Study of Parents and Children, a UK cohort following children born in 1991-92 and their parents."
+    },
+    {
+     "term": "DNA methylation (DNAm)",
+     "definition": "Chemical tags on DNA that change with age and exposures and are used to build aging clocks."
+    },
+    {
+     "term": "PhenoAge",
+     "definition": "An epigenetic clock trained to reflect clinical blood markers of aging and mortality risk."
+    },
+    {
+     "term": "GrimAge V2",
+     "definition": "An updated epigenetic clock built to predict mortality from methylation-based surrogates of blood proteins and smoking."
+    },
+    {
+     "term": "Sexual minority",
+     "definition": "People whose sexual orientation identity is not heterosexual."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ercc6l2-tp53-clonal-evolution-bone-marrow-failure-preprint",
+  "group": "latest",
+  "title": "Intense TP53 pathway selection drives clonal evolution from bone marrow failure to leukemia in ERCC6L2 disease",
+  "authors": [
+   "Suvi P.M. Douglas",
+   "Ilse Kaaja",
+   "Ina I Ikonen",
+   "Laura Langohr",
+   "Jessica Koski",
+   "Marja Hakkarainen",
+   "Lotta Katainen",
+   "Gisela Barbany",
+   "Eva Hellstrom-Lindberg",
+   "Kirsi Jahnukainen",
+   "Sakari Kakko",
+   "Timo Siitonen",
+   "Riitta Niinimaki",
+   "Esa Pitkanen",
+   "Ulla Wartiovaara-Kautto",
+   "Outi Kilpivaara"
+  ],
+  "doi": "10.64898/2026.09.16.26363199",
+  "url": "https://doi.org/10.64898/2026.09.16.26363199",
+  "authorsShort": "Douglas SPM et al.",
+  "firstAuthor": "Douglas SPM",
+  "journal": "medRxiv (preprint)",
+  "pubDate": "2026-12-14",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.09.16.26363199",
+   "source": "medRxiv preprints are free to read (CC BY-NC-ND 4.0 per medRxiv API). Version 2 posted 2026-12-14 (version 1 posted 2026-09-17); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "Whole-genome tracking of 29 patients with an inherited DNA-repair-related marrow failure showed blood stem-cell clones carrying TP53 mutations expanding steeply with age long before leukemia, a stark model of how age-linked somatic mutations and clonal selection lead to cancer. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "As we age, blood stem cells pick up somatic mutations, and some mutations give a cell a growth advantage so that its descendants take over a growing share of the blood; this is called clonal expansion and, in healthy older people, clonal hematopoiesis. Mutations in TP53, the gene for the p53 protein that guards the genome after DNA damage, are among the most dangerous because they can lead to aggressive leukemia. ERCC6L2 disease is a rare inherited bone marrow failure syndrome caused by faults in a gene with a DNA-repair role, and patients almost always progress to a TP53-mutated myeloid cancer. Tracing how their blood clones evolve offers a magnified view of how DNA-repair defects, age and selection of mutant clones interact.",
+   "did": "The authors studied 29 patients with ERCC6L2 disease, many sampled repeatedly over time. They combined whole-genome sequencing, which reads all of a sample's DNA to find acquired mutations and their patterns, with single-cell RNA sequencing, which shows what individual cells are doing. They compared the findings with Shwachman-Diamond syndrome, another inherited marrow failure condition prone to TP53 mutations, to map somatic evolution from marrow failure through to malignancy.",
+   "found": "ERCC6L2 disease was marked by early, intense and repeated selection of TP53-mutant clones. Compared with Shwachman-Diamond syndrome, TP53 mutations were more frequent, more often several per patient, and expanded more steeply with age; every patient without a TP53 mutation was a child. The number of separate TP53 mutations exceeded that seen in ordinary TP53-mutated myeloid cancers and was evident before any malignancy. Missense mutations dominated the marrow failure phase, while other mutation types appeared once patients had cancer, consistent with the second copy of the gene being knocked out. Apart from TP53, PPM1D, another gene in the p53 pathway, was the only recurrent driver. Despite ERCC6L2's DNA-repair role, no disease-specific mutational signature was found; the mutation patterns instead reflected age-associated processes. Progression to cancer came with complex chromosome changes, recurrent losses on chromosomes 5, 7 and 12p, and kataegis (clustered mutations), in a branching pattern dominated by red-cell precursors.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This page covers version 2, posted 14 December 2026. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so detailed numbers and the authors' own caveats are not covered here. The disease is very rare and the cohort is 29 patients, so it is unclear how far the findings extend to ordinary age-related clonal hematopoiesis; the authors suggest relevance beyond the syndrome, but that is an interpretation rather than a tested result.",
+   "terms": [
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired in a body cell during life, not inherited, and passed only to that cell's descendants."
+    },
+    {
+     "term": "Clonal evolution",
+     "definition": "The process by which cells with advantageous mutations expand and acquire further changes over time."
+    },
+    {
+     "term": "TP53",
+     "definition": "The gene encoding p53, a protein that halts or kills cells with damaged DNA; often called the guardian of the genome."
+    },
+    {
+     "term": "Mutational signature",
+     "definition": "A characteristic pattern of DNA changes that points to the process, such as aging or a repair defect, that caused them."
+    },
+    {
+     "term": "Kataegis",
+     "definition": "Clusters of many mutations in a small stretch of DNA, often linked to specific DNA-editing enzymes."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "rtel1-atpase-dead-telomere-synthesis-tert-reduction",
+  "group": "latest",
+  "title": "Impaired synthesis of both telomere strands and adaptive TERT reduction in RTEL1 ATPase-dead cells",
+  "authors": [
+   "Guanhui Wu",
+   "Mingfeng Liu",
+   "Arthur J Zaug",
+   "John L Rinn",
+   "Thomas R Cech"
+  ],
+  "doi": "10.1093/nar/gkag1366",
+  "url": "https://doi.org/10.1093/nar/gkag1366",
+  "authorsShort": "Wu G et al.",
+  "firstAuthor": "Wu G",
+  "journal": "Nucleic Acids Research",
+  "pubDate": "2026-12-15",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1093/nar/gkag1366",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-15); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "Disabling the motor of the telomere helicase RTEL1 cut copying of both telomere strands by half or more, and cells survived by turning down telomerase itself, an unexpected link between two key guardians of chromosome ends.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Telomeres are protective caps of repeated DNA at the ends of chromosomes. They shorten with cell division and age, and short telomeres are a hallmark of aging; inherited faults in telomere-maintenance genes cause telomere biology disorders with features of premature aging such as bone marrow failure and lung fibrosis. RTEL1 is one such gene. Its protein is a helicase, an enzyme that unwinds DNA, and it is thought to help the replication machinery get through telomere DNA by undoing knotted structures called G-quadruplexes and the looped telomere end (the T-loop). Exactly how it does this has been unclear. Telomerase, built around the TERT protein, is the enzyme that adds telomere repeats back, and how the two systems interact is part of the puzzle.",
+   "did": "The research group had previously made human HeLa cancer cells in which both copies of RTEL1 carry a mutation that kills its ATPase activity, the energy-using motor the helicase needs to work. In this study they measured how much new telomere DNA these cells made on each of the two strands, examined TERT messenger RNA levels and telomerase activity, checked for activation of ALT (an alternative, telomerase-independent way of lengthening telomeres), forced TERT overexpression to see how cells responded, and tried to rescue the defects by expressing the longest form of RTEL1 at near-normal levels.",
+   "found": "Cells with ATPase-dead RTEL1 showed a 50% to 77% reduction in synthesis of both telomere strands, indicating that the enzyme's motor matters for both leading-strand and lagging-strand copying. Unexpectedly, the same cells had much lower TERT mRNA and about 80% less telomerase activity, without switching on ALT. Forcing TERT back up slowed cell growth and caused cells to pile up in late S/G2, the late stages of DNA copying before division, suggesting the natural drop in TERT is an adaptation that helps the cells survive. Restoring the longest RTEL1 isoform at roughly physiological levels did not fix the growth defects, implying other RTEL1 isoforms are important. The authors conclude there is an unexpected interplay between RTEL1 and telomerase, and that cancer cells compensate for RTEL1 dysfunction by lowering TERT.",
+   "limits": "This synopsis is based on the abstract only; although the article is open access, the full text was not reviewed for this daily summary, so methods details and the authors' own caveats are not covered here. The work was done in HeLa cancer cells, which have abnormal genomes and rely on telomerase, so the results may not carry over to normal human cells or to patients with RTEL1-related disease. It is a cell-culture study that does not directly measure aging.",
+   "terms": [
+    {
+     "term": "Telomere",
+     "definition": "Repeated DNA sequence that caps and protects each chromosome end and shortens over cell divisions."
+    },
+    {
+     "term": "Helicase",
+     "definition": "An enzyme that uses energy to unwind or untangle DNA structures."
+    },
+    {
+     "term": "ATPase activity",
+     "definition": "The ability of an enzyme to break down ATP for energy; for a helicase, this powers its movement on DNA."
+    },
+    {
+     "term": "TERT / telomerase",
+     "definition": "Telomerase is the enzyme that adds telomere repeats; TERT is its core protein component."
+    },
+    {
+     "term": "Leading and lagging strands",
+     "definition": "The two DNA strands at a replication fork, copied continuously and in short pieces respectively."
+    },
+    {
+     "term": "ALT",
+     "definition": "Alternative Lengthening of Telomeres, a telomerase-independent way some cancer cells maintain telomeres."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "parental-aces-adolescent-epigenetic-age-acceleration-preprint",
+  "group": "latest",
+  "title": "Maternal and Paternal Adverse Childhood Experiences on Adolescent Epigenetic Age Acceleration",
+  "authors": [
+   "Jenny Zhen-Duan",
+   "Alexandre A. Lussier",
+   "Anna E. Wilson",
+   "Alejandra D. Chavez",
+   "Sarah M. Merrill",
+   "Kristin Valentino"
+  ],
+  "doi": "10.21203/rs.3.rs-11931715/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11931715/v1",
+  "authorsShort": "Zhen-Duan J et al.",
+  "firstAuthor": "Zhen-Duan J",
+  "journal": "Research Square (preprint)",
+  "pubDate": "2026-12-14",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11931715/v1",
+   "source": "Research Square preprints are free to read (Crossref licence metadata fetched 2026-12-15: CC BY 4.0); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "In 117 Mexican-origin teenagers, mothers' and fathers' own childhood adversity were linked, in opposite directions, to the teens' epigenetic age, and the father-child relationship changed the picture. Not yet peer reviewed.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Adverse childhood experiences (ACEs), such as abuse, neglect or household dysfunction, have been linked to poorer health later in life, and some studies suggest their effects can reach the next generation. One way researchers look for this is epigenetic age acceleration: whether a child's DNA methylation pattern looks older than their actual age. Most of that work has focused on mothers and infants and on adversity within the family. Less is known about fathers, about community-level adversity such as violence or discrimination, which falls more heavily on racial and ethnic minority communities, and about whether any effects persist into adolescence or can be buffered by good family relationships.",
+   "did": "The authors studied 117 Mexican-origin adolescents and their parents. They estimated the adolescents' epigenetic age acceleration with two clocks: the Pediatric Buccal Epigenetic (PedBE) clock, designed for cheek-swab samples from children, and the Horvath clock. Parents' own family-level and community-level ACEs were assessed. The researchers used path analysis, a regression-based method that models several relationships at once, and tested whether the quality of the parent-child relationship changed the associations.",
+   "found": "Parents' family-level ACEs were associated with adolescents' epigenetic age acceleration, but in different directions: mothers' family-level ACEs were linked to faster epigenetic aging in their teens (β = 0.33), while fathers' were linked to slower epigenetic aging (-0.13). Parents' community-level ACEs were not associated with the teens' epigenetic age. The quality of the father-child relationship moderated the link with fathers' ACEs: where that relationship was rated high quality, fathers' family-level ACEs were associated with slightly faster epigenetic aging (0.06) and community-level ACEs with slightly slower aging (-0.07). The authors conclude that fathers' as well as mothers' childhood experiences relate to offspring epigenetic aging into adolescence, and that family environment matters.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so details such as which clock drove each result, the sample type for each clock, covariates and the authors' own caveats are not covered here. The sample is small (117 families), the design is observational, and the opposite-direction results for mothers and fathers, plus the small moderated effects, are hard to interpret and may not replicate. Pediatric epigenetic clocks are not validated predictors of later disease, so faster or slower clock age in teens does not translate directly into health outcomes.",
+   "terms": [
+    {
+     "term": "Adverse childhood experiences (ACEs)",
+     "definition": "Stressful or traumatic events in childhood, such as abuse, neglect, household dysfunction or community violence."
+    },
+    {
+     "term": "Epigenetic age acceleration (EAA)",
+     "definition": "The gap between DNA methylation-estimated age and actual age; positive values suggest faster biological aging."
+    },
+    {
+     "term": "PedBE clock",
+     "definition": "The Pediatric Buccal Epigenetic clock, built to estimate age from cheek-cell DNA methylation in children."
+    },
+    {
+     "term": "Path analysis",
+     "definition": "A statistical method that estimates several linked regression relationships at the same time."
+    },
+    {
+     "term": "Moderation",
+     "definition": "When a third factor changes the strength or direction of the link between two others."
+    }
+   ]
+  }
  }
 ]
