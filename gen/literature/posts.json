@@ -16161,5 +16161,555 @@
     }
    ]
   }
+ },
+ {
+  "slug": "sirt6-s10-phosphorylation-dna-repair-line1-lifespan-mice",
+  "group": "latest",
+  "title": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice",
+  "authors": [
+   "Zhihui Zhang",
+   "Matthew Simon",
+   "Yuan Liang",
+   "Alexander Tyshkovskiy",
+   "Mila Kaplan",
+   "Denis Firsanov",
+   "Victoria Paige",
+   "Seyed Ali Biashad",
+   "Vadim N. Gladyshev",
+   "Andrei Seluanov",
+   "Vera Gorbunova"
+  ],
+  "doi": "10.1371/journal.pbio.3003812",
+  "url": "https://doi.org/10.1371/journal.pbio.3003812",
+  "authorsShort": "Zhang Z et al.",
+  "firstAuthor": "Zhang Z",
+  "journal": "PLOS Biology",
+  "pubDate": "2026-12-15",
+  "pmid": "43191730",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1371/journal.pbio.3003812",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-16); only the PubMed abstract was used for the synopsis."
+  },
+  "whyItMatters": "Mice engineered so that the longevity protein SIRT6 repairs DNA better actually lived shorter (males), apparently because SIRT6 was pulled away from keeping 'jumping genes' (LINE1) silent, suggesting that controlling LINE1 can matter more for lifespan than extra DNA repair.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1.5
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "SIRT6 is one of the best-studied longevity proteins: it helps repair broken DNA, regulates metabolism and keeps LINE1 elements quiet. LINE1s are 'jumping genes', stretches of DNA that can copy themselves around the genome and that tend to wake up with age, where their activity is linked to inflammation and genome damage. Because SIRT6 does all of these jobs, it has been hard to tell which one actually matters most for how long an animal lives. More DNA repair is often assumed to be simply good for longevity. This study tests that assumption by tilting SIRT6 towards one job at the expense of the other.",
+   "did": "A chemical tag on SIRT6, a phosphate attached at a position called Serine 10, is known to help send SIRT6 to sites of DNA damage. The researchers built two strains of mice with a single change at that position. In the 'phospho-null' S10A mice the site can no longer be tagged. In the 'phosphomimetic' S10E mice the site permanently imitates the tagged form, so SIRT6 should behave as if it is always being directed to damaged DNA. They then compared DNA repair capacity, LINE1 expression and lifespan in these mutants and in normal (wild-type) mice.",
+   "found": "Against expectations, the S10E mice, whose SIRT6 behaves as if permanently tagged, showed significantly enhanced DNA repair capacity, yet the males had a shorter lifespan than both wild-type and S10A mice. The S10E mice also had higher LINE1 expression. The authors interpret this as SIRT6 boosting DNA repair at the cost of weaker LINE1 silencing. They conclude that both SIRT6 roles matter for longevity, but when the balance between them is shifted, losing control over LINE1 has a stronger effect on lifespan than gaining extra DNA repair does.",
+   "limits": "This synopsis is based on the abstract only, even though the full text is openly available; methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The lifespan effect is reported for male mice; the abstract does not describe a matching result in females. The link between higher LINE1 expression and shorter life is an interpretation of associated findings in the same animals; the abstract does not say whether blocking LINE1 in the S10E mice rescued lifespan. As with any mouse study, the relevance to human aging still has to be shown.",
+   "terms": [
+    {
+     "term": "SIRT6",
+     "definition": "A sirtuin enzyme involved in DNA repair, metabolism and silencing of repetitive DNA; more SIRT6 has been linked to longer life in mice."
+    },
+    {
+     "term": "LINE1 (L1)",
+     "definition": "A family of retrotransposons, or 'jumping genes', that can copy and reinsert themselves into the genome; they tend to become more active with age."
+    },
+    {
+     "term": "Phosphorylation",
+     "definition": "Attachment of a phosphate group to a protein, which can change where it goes or what it does."
+    },
+    {
+     "term": "Phospho-null / phosphomimetic",
+     "definition": "Engineered protein changes that either prevent a site from being phosphorylated (S10A) or imitate permanent phosphorylation (S10E)."
+    },
+    {
+     "term": "DNA repair capacity",
+     "definition": "How efficiently cells fix damage to their DNA, such as double-strand breaks."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dna-methylation-mediates-aging-alzheimers-neuropathology-prefrontal-cortex",
+  "group": "latest",
+  "title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
+  "authors": [
+   "Dan Zhou",
+   "Wenli Zhai",
+   "Wenwei Fang",
+   "Yuan Zhou",
+   "Zuyun Liu",
+   "Changzheng Yuan",
+   "Lang Wu",
+   "Yu-Ting Hu",
+   "Jiayao Fan",
+   "Shiao Zhou",
+   "Huaqing Liu",
+   "Keqing Zhu",
+   "Yi Shen",
+   "Xiaoxin Yan",
+   "Wenying Qiu",
+   "Dandan Zhang",
+   "Chao Ma",
+   "Aimin Bao",
+   "Shumin Duan",
+   "Jing Zhang",
+   "the CBMAP Consortium",
+   "Keqing Zhu"
+  ],
+  "doi": "10.1038/s43587-026-01284-y",
+  "url": "https://doi.org/10.1038/s43587-026-01284-y",
+  "authorsShort": "Zhou D et al.",
+  "firstAuthor": "Zhou D",
+  "journal": "Nature Aging",
+  "pubDate": "2026-12-16",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": "https://doi.org/10.1038/s43587-026-01284-y",
+   "source": "Subscription journal; Crossref lists only Springer Nature text-and-data-mining terms, no open licence (checked 2026-12-16). Only the abstract on the publisher page was used."
+  },
+  "whyItMatters": "A lifespan DNA methylation atlas of 1,057 human prefrontal cortex samples, mostly from an East Asian brain bank, found 899 Alzheimer's-linked methylation sites and estimated that methylation changes account for 27.9% of aging's statistical effect on Alzheimer's brain pathology.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 2
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Age is the biggest risk factor for Alzheimer's disease, but how getting older translates into the plaques and tangles of Alzheimer's in the brain is not well understood. DNA methylation, chemical marks on DNA that help control which genes are switched on, shifts steadily with age and is the basis of epigenetic clocks. Most brain methylation data so far come from people of European ancestry, and much aging-clock work uses blood rather than brain. This study builds a large brain-tissue resource from an underrepresented population and asks whether methylation sits on the path between aging and Alzheimer's pathology.",
+   "did": "The researchers generated a lifespan DNA methylation atlas of the human prefrontal cortex, a brain region involved in planning and memory, using 1,057 samples from people aged 1 to 106 years in the China Brain Multi-omics Atlas Project. They looked for methylation sites that change with age, compared these with European brain data and with blood, searched for sites associated with Alzheimer's disease neuropathological change and related traits, examined which biological pathways the implicated genes belong to, and ran mediation analyses to estimate how much of aging's association with Alzheimer's pathology runs through methylation.",
+   "found": "Age-associated methylation changes were widespread in the prefrontal cortex. They were broadly consistent between East Asian and European brain tissue but distinct from those seen in blood, which underlines that methylation aging is tissue-specific. The team identified 899 CpG sites associated with Alzheimer's neuropathological change and related traits. Genes near these sites were enriched in Wnt–GTPase signalling, developmental patterning, cytoskeletal remodelling, neuronal shape formation and immune-related pathways. In the mediation analysis, DNA methylation changes mediated 27.9% of the effect of aging on Alzheimer's neuropathological change. The authors present the dataset as a foundational resource for studying neurodegeneration in underrepresented populations.",
+   "limits": "This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. Brain tissue is collected after death, so each person contributes one time point, and mediation analysis in such data shows a statistical pathway rather than proof that methylation changes cause pathology. Bulk tissue methylation can also reflect shifts in the mix of brain cell types. The finding that brain and blood methylation changes differ suggests blood-based clocks may not capture these brain-specific changes.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "Small chemical tags (methyl groups) on DNA, usually at CpG sites, that help regulate gene activity and change with age."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A spot in DNA where a C is followed by a G; the main place methylation occurs in human DNA."
+    },
+    {
+     "term": "Alzheimer's disease neuropathological change (ADNC)",
+     "definition": "A standard post-mortem rating of Alzheimer's brain pathology, based on amyloid plaques and tau tangles."
+    },
+    {
+     "term": "Mediation analysis",
+     "definition": "A statistical method that estimates how much of the link between an exposure (here, age) and an outcome runs through an intermediate factor (here, methylation)."
+    },
+    {
+     "term": "Prefrontal cortex",
+     "definition": "The front part of the brain's outer layer, involved in planning, decision-making and working memory."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "selecting-dna-methylation-clocks-geroscience-review",
+  "group": "latest",
+  "title": "Considerations for Selecting DNA Methylation Clocks in Geroscience: A Comprehensive Review",
+  "authors": [
+   "Fiona B.A.T. Agbor",
+   "Khalid W. Freij",
+   "Philemon Domoyeri",
+   "Kiari K. Davis",
+   "Prince J. Mosley",
+   "Edwin N. Aroke"
+  ],
+  "doi": "10.1002/adbi.70182",
+  "url": "https://doi.org/10.1002/adbi.70182",
+  "authorsShort": "Agbor FBAT et al.",
+  "firstAuthor": "Agbor FBAT",
+  "journal": "Advanced Biology",
+  "pubDate": "2026-12-15",
+  "pmid": "43191503",
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "openAccess": {
+   "status": "paywalled",
+   "isOpen": false,
+   "url": "https://doi.org/10.1002/adbi.70182",
+   "source": "Crossref lists only Wiley standard terms, no open licence (checked 2026-12-16). Only the PubMed abstract was used."
+  },
+  "whyItMatters": "A practical guide to choosing among first-, second- and third-generation epigenetic clocks, matched to the question being asked, with a warning that most clocks were built in European-ancestry groups and are not ready for individual clinical decisions.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "There are now dozens of DNA methylation clocks, tests that estimate biological age from chemical marks on DNA, and they are increasingly used in research and sold directly to consumers. But they were built for different purposes and do not all measure the same thing, so the choice of clock can change a study's conclusions. This review sets out how researchers should pick one, which also helps anyone reading clock results understand what a given number can and cannot tell them.",
+   "did": "This is a narrative review rather than new experiments. The authors survey the literature on DNA methylation clocks, which estimate epigenetic age from methylation patterns at specific CpG sites, and discuss the factors that affect how well they perform: tissue specificity, the diversity of the populations they were trained on, technical parameters, and analytical limitations. They then match clock types to research objectives, specimen types, study populations, disease endpoints and modelling needs.",
+   "found": "According to the review, first-generation clocks are strong estimators of chronological age and remain well suited to forensic and age-prediction uses. Second-generation clocks predict healthspan, functional decline and death risk better, which makes them particularly useful for epidemiology and research on social determinants of health. Third-generation pace-of-aging tools are described as ideal for intervention studies and for outcomes that change over short periods. The authors stress that most clocks were developed mainly in people of European ancestry, which limits their precision and generalisability for other groups, and that current tools lack the reliability needed for individual-level clinical decisions. They call for clocks trained in diverse populations and combined with other molecular ('multi-omic') biomarkers.",
+   "limits": "This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. As a narrative review, it reflects the authors' reading of the field; the abstract does not describe a systematic search or a formal head-to-head comparison of clocks, so its recommendations are expert guidance rather than new evidence.",
+   "terms": [
+    {
+     "term": "DNA methylation clock",
+     "definition": "A formula that turns methylation levels at chosen CpG sites into an estimate of age or aging rate."
+    },
+    {
+     "term": "First-generation clock",
+     "definition": "A clock trained to predict chronological age, such as the Horvath or Hannum clocks."
+    },
+    {
+     "term": "Second-generation clock",
+     "definition": "A clock trained on health outcomes or mortality risk, such as PhenoAge or GrimAge."
+    },
+    {
+     "term": "Third-generation (pace-of-aging) clock",
+     "definition": "A measure of how fast someone is aging right now, such as DunedinPACE, trained on change over time."
+    },
+    {
+     "term": "Multi-omic",
+     "definition": "Combining several kinds of molecular data, such as DNA methylation, proteins and metabolites."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ogg1-loss-age-related-neurodegeneration-drosophila-preprint",
+  "group": "latest",
+  "title": "Loss of the DNA Repair Protein OGG1 Causes Age-Related Degeneration, Behavioral Deficits, and Mitochondrial Stress",
+  "authors": [
+   "Alexander D. Law",
+   "Dani M. Long",
+   "Doris Kretzschmar"
+  ],
+  "doi": "10.20944/preprints202612.1510.v1",
+  "url": "https://doi.org/10.20944/preprints202612.1510.v1",
+  "authorsShort": "Law AD et al.",
+  "firstAuthor": "Law AD",
+  "journal": "Preprints.org (preprint)",
+  "pubDate": "2026-12-15",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.20944/preprints202612.1510.v1",
+   "source": "Preprints.org preprints are free to read (Crossref licence: CC BY 4.0; version 1 posted 2026-12-15); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "In fruit flies, turning down the repair enzyme for the most common oxidative DNA lesion (8-oxoG) caused progressive movement decline, poor sleep and brain degeneration, while boosting it helped aged flies, supporting unrepaired DNA damage as a driver of brain aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "This is a preprint and has not been peer reviewed; findings may change. Reactive oxygen species, by-products of normal metabolism, damage DNA, and the most common such lesion is 8-oxoguanine (8-oxoG), a chemically altered DNA letter. Damaged proteins and fats can be replaced, but DNA damage can last, especially in neurons, which do not divide and must keep the same DNA for life. The enzyme OGG1 removes 8-oxoG from both nuclear and mitochondrial DNA, and its levels fall with age. This study asks whether having less OGG1 is enough on its own to produce signs of brain aging.",
+   "did": "The researchers used the fruit fly Drosophila, in which OGG1 is highly conserved. They reduced fly OGG1 (dOGG1) using knockdown, and in other flies increased it by overexpression. They then tracked locomotion, sleep and neurodegeneration as the flies aged, tested sensitivity to paraquat, a chemical that causes oxidative stress in mitochondria, and measured oxidative stress inside mitochondria.",
+   "found": "Knocking down dOGG1 led to progressive decline in movement, sleep problems and neurodegeneration. In the other direction, overexpressing dOGG1 reduced sleep fragmentation and neurodegeneration in aged flies. Knockdown flies were more sensitive to paraquat and had higher levels of oxidative stress in their mitochondria. The authors conclude that reduced OGG1 activity worsens oxidative stress and contributes to age-related changes, and possibly to age-related neurodegenerative diseases.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The work is in flies, whose short lives and simple nervous systems make them useful models but do not guarantee the same effects in mammals or people. The abstract does not report numbers or describe directly measuring 8-oxoG accumulation, so the size of the effects and the exact mechanism linking the enzyme to the symptoms cannot be judged here.",
+   "terms": [
+    {
+     "term": "8-oxoguanine (8-oxoG)",
+     "definition": "The most common DNA lesion caused by reactive oxygen; it can cause mutations if not repaired."
+    },
+    {
+     "term": "OGG1",
+     "definition": "8-oxoguanine DNA glycosylase 1, the enzyme that cuts 8-oxoG out of DNA to start base excision repair."
+    },
+    {
+     "term": "Knockdown / overexpression",
+     "definition": "Lowering or raising how much of a gene's product a cell makes, to test what the gene does."
+    },
+    {
+     "term": "Paraquat",
+     "definition": "A herbicide used in the lab to cause oxidative stress, particularly in mitochondria."
+    },
+    {
+     "term": "Post-mitotic neuron",
+     "definition": "A nerve cell that no longer divides, so it must maintain its original DNA for the life of the organism."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "common-infections-epigenetic-aging-baltimore-eca-preprint",
+  "group": "latest",
+  "title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
+  "authors": [
+   "David W Sosnowski",
+   "Chunyu Liu",
+   "William W Eaton",
+   "Nan-Ping Weng",
+   "Luigi Ferrucci",
+   "Robert H Yolken",
+   "Adam P Spira",
+   "Brion S Maher"
+  ],
+  "doi": "10.64898/2026.12.14.26370420",
+  "url": "https://doi.org/10.64898/2026.12.14.26370420",
+  "authorsShort": "Sosnowski DW et al.",
+  "firstAuthor": "Sosnowski DW",
+  "journal": "medRxiv (preprint)",
+  "pubDate": "2026-12-15",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.14.26370420",
+   "source": "medRxiv preprints are free to read (Crossref licence: CC0; version 1 posted 2026-12-15); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "In older Baltimore adults, carrying antibodies to more persistent infections (CMV, EBV, HSV-1, VZV, Toxoplasma) went with a faster DunedinPACE pace of aging, and CMV in particular with older GrimAge, hinting that lifelong infections may add to biological aging.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "This is a preprint and has not been peer reviewed; findings may change. Many adults carry lifelong, usually silent infections such as cytomegalovirus (CMV), Epstein-Barr virus (EBV) and herpes simplex virus. These infections keep the immune system working in the background, and chronic immune activation is thought to speed biological aging. If common infections show up in epigenetic aging measures, that would point to infection control and vaccination as possible levers on healthy aging, and would also matter when interpreting someone's clock result.",
+   "did": "The team used data from older adults in the population-based Baltimore Epidemiologic Catchment Area Study, drawing on two waves: 2003–2004 and 2016–2022. They tested blood antibodies (seropositivity) for five common persistent infections: Toxoplasma gondii, CMV, EBV, herpes simplex virus type 1 (HSV-1) and varicella zoster virus (VZV). Using multivariable linear models, they related these to three DNA methylation measures, GrimAge acceleration, PhenoAge acceleration and DunedinPACE, both within each wave and across the two time points.",
+   "found": "Greater cumulative seropositivity, meaning antibodies to more of the infections, was associated with faster DunedinPACE at both time points and, in some analyses, with GrimAge acceleration. CMV seropositivity was associated with faster GrimAge acceleration at both time points and with faster PhenoAge acceleration at the later one. Being HSV-1 seropositive at both time points predicted faster DunedinPACE. The authors suggest that common persistent infections may contribute to biological aging and call for prospective studies of downstream functional and clinical outcomes.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The abstract does not give the sample size or effect sizes. This is observational data, so the associations do not prove that infections cause faster epigenetic aging; people with more infections may differ in other ways, such as income or health, and the abstract does not list which factors were adjusted for. Antibody tests show past exposure, not current infection activity.",
+   "terms": [
+    {
+     "term": "Seropositivity",
+     "definition": "Having antibodies to an infection in the blood, a sign of current or past exposure."
+    },
+    {
+     "term": "Cytomegalovirus (CMV)",
+     "definition": "A common herpes-family virus that stays in the body for life and strongly shapes the aging immune system."
+    },
+    {
+     "term": "GrimAge / PhenoAge acceleration",
+     "definition": "How much older (or younger) a person's methylation-estimated age is than their actual age, using clocks trained on mortality and health markers."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A DNA methylation measure of the current pace of biological aging; 1.0 means one year of aging per calendar year."
+    },
+    {
+     "term": "Multivariable linear model",
+     "definition": "A regression that estimates an association while accounting for other factors."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "stress-epigenetic-age-acceleration-clinical-aging-phenotypes-cancer",
+  "group": "latest",
+  "title": "Increased Stress and Accelerated Epigenetic Aging Are Associated With Worse Clinical Aging Phenotypes in Patients With Cancer",
+  "authors": [
+   "Lisa M. Morse",
+   "Sandra Weiss",
+   "Melisa L. Wong",
+   "Christine S. Ritchie",
+   "Thomas Hoffmann",
+   "Steven M. Paul",
+   "Bruce A. Cooper",
+   "Amy Byers",
+   "Sei Lee",
+   "Kate R. Oppegaard",
+   "Carolyn S. Harris",
+   "Joosun Shin",
+   "Dionéia Araldi",
+   "Yvette P. Conley",
+   "Marilyn J. Hammer",
+   "Margaret Wallhagen",
+   "Jon D. Levine",
+   "Christine Miaskowski"
+  ],
+  "doi": "10.1002/aac2.70033",
+  "url": "https://doi.org/10.1002/aac2.70033",
+  "authorsShort": "Morse LM et al.",
+  "firstAuthor": "Morse LM",
+  "journal": "Aging and Cancer",
+  "pubDate": "2026-12-15",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (CC BY 4.0)",
+   "isOpen": true,
+   "url": "https://doi.org/10.1002/aac2.70033",
+   "source": "Crossref lists a CC BY 4.0 licence (checked 2026-12-16); only the publisher abstract was used for the synopsis."
+  },
+  "whyItMatters": "Among 1,340 people on chemotherapy, those with the worst symptom-based 'clinical aging' profiles reported more stress, and only the three GrimAge clocks (of 14 tested) consistently showed faster epigenetic aging in the worse groups.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Cancer and its treatments are thought to speed biological aging, by 3 to 14 years according to the background the authors cite, and psychological stress and childhood adversity are also linked to faster aging. Doctors cannot easily see this 'accelerated aging' in a patient, so this group has been defining clinical aging phenotypes from everyday symptoms. This study checks whether those symptom-based groups line up with stress and with epigenetic clocks, which would support them as a practical window onto biological aging during cancer treatment.",
+   "did": "In 1,340 patients receiving chemotherapy, the researchers had already identified five clinical aging phenotypes, from Very Low to Very High, using eight indicators: fatigue, sleep disturbance, depression, anxiety, cognitive function, physical function, pain and psychological resilience. Patients completed questionnaires on global stress, cancer-related stress and cumulative life stress, and gave blood for DNA methylation analysis. Epigenetic age acceleration was estimated with 14 epigenetic clocks, and the groups were compared with standard statistical tests.",
+   "found": "Global and cancer-related stress scores rose step by step across the phenotypes, from Very Low to Very High, a dose-response pattern. Raw epigenetic age estimates were lowest in the Very Low group compared with the other four, even though that group was chronologically the oldest. Of the 14 clocks, only the three GrimAge clocks showed consistent increases in relative age acceleration, with higher values in the High and Very High groups than in the Very Low group. The authors conclude that subjective stress and objective epigenetic measures both support the clinical aging phenotypes as reflecting underlying cellular aging.",
+   "limits": "This synopsis is based on the abstract only, even though the full text is openly available; methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The comparison is cross-sectional, so it cannot say whether stress or faster epigenetic aging leads to worse symptoms or the reverse. Most clocks did not separate the groups consistently, so the epigenetic support rests mainly on GrimAge. The phenotypes were built from symptoms that chemotherapy itself causes, and the abstract does not say how cancer type or treatment stage were handled.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration (EAA)",
+     "definition": "The gap between methylation-estimated age and actual age; positive values suggest faster biological aging."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A second-generation epigenetic clock built to predict lifespan and health risk; the study used three versions."
+    },
+    {
+     "term": "Clinical aging phenotype",
+     "definition": "A group of patients defined by a shared pattern of symptoms and functioning thought to reflect biological aging."
+    },
+    {
+     "term": "Dose-response pattern",
+     "definition": "A steady increase in one measure as another increases, which strengthens the case for a real link."
+    },
+    {
+     "term": "Chemotherapy",
+     "definition": "Drug treatment that kills dividing cancer cells and can also damage healthy cells."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gotham-somatic-clone-genotype-phenotype-single-cell-preprint",
+  "group": "latest",
+  "title": "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells",
+  "authors": [
+   "Joe Pelt",
+   "Elliot Oliver Eton",
+   "Abigail Grace Thress",
+   "Josephine Dinah Kahn",
+   "Anders Rasmussen",
+   "Tamara Prieto",
+   "Hui Yang",
+   "Guillermo Garcia-Manero",
+   "John Zinno",
+   "Catherine Potenski",
+   "Mandeep Singh",
+   "Ivan Raimondi",
+   "Dan Landau"
+  ],
+  "doi": "10.64898/2026.12.11.773354",
+  "url": "https://doi.org/10.64898/2026.12.11.773354",
+  "authorsShort": "Pelt J et al.",
+  "firstAuthor": "Pelt J",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-14",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "openAccess": {
+   "status": "preprint",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.11.773354",
+   "source": "bioRxiv preprints are free to read (Crossref licence: CC BY-NC-ND 4.0; posted 2026-12-14); only the abstract was used for the synopsis."
+  },
+  "whyItMatters": "A new single-cell method read TET2 mutations and gene activity in nearly 589,000 blood cells from people with clonal hematopoiesis, showing mutant cells skew towards myeloid cells, stay less mature and switch on an IL1B-centred inflammatory program linked to heart disease.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "not fetched: paper is days old or newly indexed"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "This is a preprint and has not been peer reviewed; findings may change. As we age, our tissues fill up with clones, groups of cells descended from one cell that picked up a 'driver' mutation. In blood this is called clonal hematopoiesis, and it raises the risk of blood cancer and heart disease. To understand how a mutation causes trouble, you need to know which individual cells carry it and what those cells are doing. That is hard because clones are often small and spread across many cell types, so you need to examine huge numbers of cells. This preprint presents a method built to do that at scale.",
+   "did": "The team developed GoTHaM (Genotyping of Targeted Hotspots and Messenger RNA). Each cell is enclosed in a semipermeable capsule where targeted pieces of its genomic DNA are amplified alongside its whole set of messenger RNA, and both are barcoded through repeated rounds of PCR-based indexing. Because genotypes are read straight from DNA, the method does not depend on the mutated gene being switched on. The capsules can also be sorted by genotype, down to a single-letter variant, using fluorescent probes and rolling circle amplification. They tested sorting on a blood sample with a 1.65% TET2 mutant allele fraction, then applied GoTHaM to 588,934 blood cells from four people with TET2-mutant clonal hematopoiesis.",
+   "found": "Genotype sorting raised the fraction of mutant cells about 10-fold compared with the reference. In the main study, 86.8% of cells were genotyped, and three independent TET2-mutant clones were found in one person. Across clones and people, TET2-mutant cells were enriched in myeloid and dendritic cell lineages and depleted from T cells. Within lineages, mutant cells were linked to less mature states, for example classical over non-classical monocytes and naive over memory B cells, suggesting TET2 mutations disrupt the maturation of effector cells. Mutant monocytes also turned up an IL1B-centred TNFα/NF-κB inflammatory program, matching the pathways that connect TET2 clonal hematopoiesis to cardiovascular disease.",
+   "limits": "This is a preprint and has not been peer reviewed; findings may change. This synopsis is based on the abstract only; the full text was not available to us for this daily summary, so methods details, effect sizes beyond those in the abstract and the authors' own caveats are not covered here. The biological findings come from only four people, all with TET2 mutations, so they may not apply to other driver genes or larger groups. The paper is mainly a methods report; aging itself is not measured, although clonal hematopoiesis becomes much more common with age.",
+   "terms": [
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "Expansion of blood cells descended from a stem cell carrying a somatic mutation; common with age and linked to blood cancer and heart disease."
+    },
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired during life in body cells, not inherited."
+    },
+    {
+     "term": "TET2",
+     "definition": "A gene that helps remove DNA methylation; one of the most frequently mutated genes in clonal hematopoiesis."
+    },
+    {
+     "term": "Variant allele frequency (VAF)",
+     "definition": "The share of DNA copies in a sample that carry a given mutation."
+    },
+    {
+     "term": "IL1B / NF-κB program",
+     "definition": "A set of inflammatory genes centred on the signalling molecule interleukin-1 beta."
+    }
+   ]
+  }
  }
 ]
