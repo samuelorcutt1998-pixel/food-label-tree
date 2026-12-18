@@ -27,11 +27,11 @@ export const BASES = {
       wristR: { flex: -8 },
       handL: { flex: 28 },
       handR: { flex: 24 },
-      hipL: { flex: 32, abd: 10, twist: 6 },
-      hipR: { flex: 18, abd: 8, twist: -4 },
-      kneeL: { flex: 40 },
-      kneeR: { flex: 22 },
-      ankleL: { flex: 12 },
+      hipL: { flex: 28, abd: 12, twist: 4 },
+      hipR: { flex: 22, abd: 10, twist: -2 },
+      kneeL: { flex: 34 },
+      kneeR: { flex: 30 },
+      ankleL: { flex: 10 },
       ankleR: { flex: 8 },
     },
   },
@@ -141,8 +141,8 @@ export const BASES = {
       pelvis: { flex: 22 }, lumbar: { flex: 8 }, thoracic: { flex: 6 }, neck: { flex: 12 }, head: { flex: 6 },
       shoulderL: { flex: 28, abd: 22 }, shoulderR: { flex: 28, abd: 22 }, elbowL: { flex: 55 }, elbowR: { flex: 55 },
       handL: { flex: 10 }, handR: { flex: 10 },
-      hipL: { flex: 68, abd: 46 }, hipR: { flex: 68, abd: 46 }, kneeL: { flex: 108 }, kneeR: { flex: 108 },
-      ankleL: { flex: 85 }, ankleR: { flex: 85 },
+      hipL: { flex: 78, abd: 52 }, hipR: { flex: 78, abd: 52 }, kneeL: { flex: 118 }, kneeR: { flex: 118 },
+      ankleL: { flex: 18 }, ankleR: { flex: 18 },
     },
   },
   topKob: {
@@ -161,7 +161,7 @@ export const BASES = {
       pelvis: { flex: -6 }, lumbar: { flex: 6 }, thoracic: { flex: 4 }, neck: { flex: 4 },
       shoulderL: { flex: 58, abd: 26 }, shoulderR: { flex: 52, abd: 24 }, elbowL: { flex: 76 }, elbowR: { flex: 70 },
       handL: { flex: 18 }, handR: { flex: 16 },
-      hipL: { flex: 88, abd: 22, twist: 10 }, hipR: { flex: 88, abd: 22, twist: 10 },
+      hipL: { flex: 90, abd: 34, twist: 8 }, hipR: { flex: 90, abd: 34, twist: 8 },
       kneeL: { flex: 96 }, kneeR: { flex: 96 }, ankleL: { flex: 16 }, ankleR: { flex: 16 },
     },
   },
@@ -254,8 +254,8 @@ export const BASES = {
       pelvis: { flex: 16, twist: -12 }, lumbar: { flex: 4, twist: -6 }, thoracic: { flex: 2 }, neck: { flex: 8 },
       shoulderL: { flex: 28, abd: 18 }, shoulderR: { flex: 64, abd: 14 }, elbowL: { flex: 36 }, elbowR: { flex: 84 },
       handL: { flex: 8 }, handR: { flex: 14 },
-      hipL: { flex: 72, abd: 18 }, hipR: { flex: 40, abd: 28 }, kneeL: { flex: 70 }, kneeR: { flex: 108 },
-      ankleL: { flex: 40 }, ankleR: { flex: 50 },
+      hipL: { flex: 72, abd: 22 }, hipR: { flex: 40, abd: 32 }, kneeL: { flex: 70 }, kneeR: { flex: 108 },
+      ankleL: { flex: 16 }, ankleR: { flex: 20 },
     },
   },
 };
@@ -266,11 +266,11 @@ export const PAIRS = {
     b: { base: 'stand', x: 0, z: 0.78, yaw: 180 },
   },
   'side-control': {
-    top: { base: 'topSide', x: -0.22, z: -0.02, yaw: 90 },
+    top: { base: 'topSide', x: -0.08, z: 0.04, yaw: 90 },
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   mount: {
-    top: { base: 'topMount', x: 0, z: 0.02, yaw: 180 },
+    top: { base: 'topMount', x: 0, z: -0.02, yaw: 180 },
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   's-mount': {
@@ -282,7 +282,7 @@ export const PAIRS = {
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   'closed-guard': {
-    top: { base: 'topGuard', x: 0, z: 0.22, yaw: 180 },
+    top: { base: 'topGuard', x: 0, z: 0.12, yaw: 180 },
     bottom: { base: 'guardBottom', x: 0, z: 0, yaw: 0 },
   },
   butterfly: {
@@ -321,8 +321,8 @@ export const PAIRS = {
     bottom: { base: 'frontHeadBottom', x: 0, z: 0.22, yaw: 0 },
   },
   'back-control': {
-    top: { base: 'topBack', x: 0, z: -0.28, yaw: 0 },
-    bottom: { base: 'seated', x: 0, z: 0.02, yaw: 0, joints: { thoracic: { flex: 12 }, lumbar: { flex: 12 } } },
+    top: { base: 'topBack', x: 0, z: -0.22, yaw: 0 },
+    bottom: { base: 'seated', x: 0, z: 0.1, yaw: 0, joints: { thoracic: { flex: 14 }, lumbar: { flex: 10 } } },
   },
   turtle: {
     top: { base: 'topSide', x: 0, z: -0.32, yaw: 0, contacts: ['kneelL', 'kneelR'] },
