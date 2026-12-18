@@ -188,8 +188,8 @@ export const MOVES = [
     hot: [['a', 'shoulderL'], ['b', 'hipL']],
     grips: [['a', 'handL', 'b', 'hipL'], ['a', 'handR', 'b', 'hipR']],
     mid: {
-      blue: { base: 'shot', x: 0.12, z: -0.02, yaw: 18 },
-      red: { base: 'bent', x: 0, z: 0.28, yaw: 180 },
+      blue: { base: 'shot', x: 0.18, z: -0.1, yaw: 16 },
+      red: { base: 'bent', x: 0, z: 0.46, yaw: 180 },
     },
   }),
   mv({

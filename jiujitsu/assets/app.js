@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { preloadFigure, createAvatar } from './rig.js';
+import { preloadFigure, createAvatar, separatePair, measureOverlap, stanceReport } from './rig.js';
 import { OPEN_ROLES, materializeWho, colorize, pairWho } from './poses.js';
 import {
   FAMILIES, POSITIONS, MOVES, STEP_T, STEP_NAMES,
@@ -168,6 +168,7 @@ function applyPose() {
   const frame = poseNow();
   avatars.blue.apply(frame.posed.blue);
   avatars.red.apply(frame.posed.red);
+  separatePair(avatars.blue, avatars.red);
   avatars.blue.clearHighlights();
   avatars.red.clearHighlights();
   updateOverlay(frame);
@@ -580,6 +581,10 @@ function boot() {
     avatars,
     scene,
     camera,
+    overlap: () => measureOverlap(avatars.blue, avatars.red),
+    stance: () => ({ blue: stanceReport(avatars.blue), red: stanceReport(avatars.red) }),
+    positions: Object.keys(POSITIONS),
+    moves: MOVES.map((m) => m.id),
   };
 }
 
