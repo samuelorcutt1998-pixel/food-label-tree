@@ -4,6 +4,7 @@
 
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { createAvatar } from './rig.js';
 import { OPEN_ROLES, materializeWho, colorize, pairWho } from './poses.js';
 import {
@@ -36,20 +37,24 @@ const avatars = {
   red: createAvatar({ id: 'red', palette: 'red' }),
 };
 
-const viewEl = $('viewport');
+const viewEl = $('canvas-host');
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
 renderer.setSize(viewEl.clientWidth, viewEl.clientHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.05;
+renderer.toneMappingExposure = 1.08;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 viewEl.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x17140f);
-scene.fog = new THREE.Fog(0x17140f, 14, 28);
+scene.background = new THREE.Color(0x1a1612);
+scene.fog = new THREE.Fog(0x1a1612, 16, 32);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.62;
+pmrem.dispose();
 scene.add(avatars.blue.root, avatars.red.root);
 
 const camera = new THREE.PerspectiveCamera(38, viewEl.clientWidth / viewEl.clientHeight, 0.08, 40);
@@ -59,25 +64,38 @@ controls.target.set(0, 0.7, 0);
 controls.maxPolarAngle = Math.PI * 0.49;
 controls.minDistance = 0.8;
 controls.maxDistance = 12;
+controls.enablePan = true;
+controls.zoomSpeed = 0.8;
+controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+renderer.domElement.style.touchAction = 'none';
 camera.position.set(3.5, 1.7, 0.4);
 
 buildDojo(scene);
 
-const hemi = new THREE.HemisphereLight(0xfff1e0, 0x3a2a18, 0.55);
+const hemi = new THREE.HemisphereLight(0xfff3e4, 0x2a2118, 0.42);
 scene.add(hemi);
-const key = new THREE.DirectionalLight(0xfff4e4, 2.4);
-key.position.set(4, 8, 3);
+const key = new THREE.DirectionalLight(0xfff6ea, 2.7);
+key.position.set(4.2, 7.5, 3.2);
 key.castShadow = true;
 key.shadow.mapSize.set(2048, 2048);
+key.shadow.radius = 2.5;
 key.shadow.camera.left = -6;
 key.shadow.camera.right = 6;
 key.shadow.camera.top = 6;
 key.shadow.camera.bottom = -6;
 key.shadow.camera.near = 0.5;
-key.shadow.camera.far = 20;
-key.shadow.bias = -0.0004;
+key.shadow.camera.far = 22;
+key.shadow.bias = -0.00025;
 scene.add(key);
-scene.add(new THREE.DirectionalLight(0xc9d7ef, 0.7).translateX(-5).translateY(3).translateZ(-4));
+const coolRim = new THREE.DirectionalLight(0xc5d6ef, 1.35);
+coolRim.position.set(-5.5, 3.2, -4.2);
+scene.add(coolRim);
+const warmRim = new THREE.DirectionalLight(0xffc9a0, 0.85);
+warmRim.position.set(2.5, 2.4, -5);
+scene.add(warmRim);
+const bounce = new THREE.DirectionalLight(0xffe2c4, 0.35);
+bounce.position.set(0, -2, 4);
+scene.add(bounce);
 
 const overlay = buildOverlay(scene);
 
@@ -560,6 +578,7 @@ function boot() {
     audit: () => audit(),
     avatars,
     scene,
+    camera,
   };
 }
 
@@ -643,25 +662,36 @@ function tatamiTexture() {
   c.width = 1024;
   c.height = 1024;
   const g = c.getContext('2d');
-  g.fillStyle = '#c2a36a';
+  g.fillStyle = '#c6a56e';
   g.fillRect(0, 0, 1024, 1024);
-  for (let i = 0; i < 1400; i++) {
-    g.strokeStyle = `rgba(90,60,30,${0.04 + Math.random() * 0.08})`;
+  // straw weave
+  for (let i = 0; i < 2200; i++) {
+    g.strokeStyle = `rgba(80,52,24,${0.05 + Math.random() * 0.1})`;
+    g.lineWidth = 1;
     g.beginPath();
     const x = Math.random() * 1024;
     g.moveTo(x, 0);
-    g.lineTo(x + (Math.random() - 0.5) * 18, 1024);
+    g.bezierCurveTo(x + 8, 300, x - 8, 700, x + (Math.random() - 0.5) * 14, 1024);
     g.stroke();
   }
-  g.strokeStyle = '#1e4a34';
-  g.lineWidth = 46;
-  g.strokeRect(23, 23, 978, 978);
-  g.strokeStyle = 'rgba(255,255,255,.8)';
-  g.lineWidth = 4;
-  g.strokeRect(80, 80, 864, 864);
+  // two tatami panels with a stitched seam
+  g.strokeStyle = '#1b4630';
+  g.lineWidth = 42;
+  g.strokeRect(22, 22, 980, 980);
+  g.strokeStyle = '#163c29';
+  g.lineWidth = 10;
   g.beginPath();
-  g.moveTo(512, 120);
-  g.lineTo(512, 904);
+  g.moveTo(512, 28);
+  g.lineTo(512, 996);
+  g.stroke();
+  g.strokeStyle = 'rgba(255,248,230,.75)';
+  g.lineWidth = 3;
+  g.strokeRect(70, 70, 400, 884);
+  g.strokeRect(554, 70, 400, 884);
+  g.lineWidth = 2;
+  g.beginPath();
+  g.moveTo(512, 80);
+  g.lineTo(512, 944);
   g.stroke();
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;

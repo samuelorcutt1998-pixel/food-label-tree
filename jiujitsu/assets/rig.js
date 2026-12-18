@@ -11,6 +11,7 @@
 // both flex forward and abduct outward.
 
 import * as THREE from 'three';
+import { getFigureTemplate, BIND_ABD } from './sculpt.js';
 
 const DEG = Math.PI / 180;
 
@@ -93,53 +94,73 @@ function clampChannel(name, channel, value, sink) {
   return c;
 }
 
-function addMesh(parent, boneName, geometry, material, position, rotation, scale, contact) {
-  const mesh = new THREE.Mesh(geometry, material);
-  mesh.castShadow = true;
-  mesh.receiveShadow = true;
-  mesh.userData.bone = boneName;
-  if (contact) mesh.userData.contact = contact;
-  if (position) mesh.position.set(position[0], position[1], position[2]);
-  if (rotation) mesh.rotation.set(rotation[0], rotation[1], rotation[2]);
-  if (scale) mesh.scale.set(scale[0], scale[1], scale[2]);
-  parent.add(mesh);
-  return mesh;
+let MAPS = null;
+function canvasTex(w, h, draw, srgb) {
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.anisotropy = 8;
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  return t;
 }
-
-function capsuleY(len, radius) {
-  const total = Math.max(len + radius * 0.35, radius * 2.15);
-  const cyl = Math.max(0.012, total - radius * 2);
-  return new THREE.CapsuleGeometry(radius, cyl, 4, 10);
+function heightToNormal(src, strength) {
+  const w = src.width, h = src.height;
+  const s = src.getContext('2d').getImageData(0, 0, w, h).data;
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const g = c.getContext('2d');
+  const o = g.createImageData(w, h);
+  const H = (x, y) => s[(((y + h) % h) * w + ((x + w) % w)) * 4] / 255;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const dx = (H(x - 1, y) - H(x + 1, y)) * strength;
+    const dy = (H(x, y - 1) - H(x, y + 1)) * strength;
+    const l = Math.hypot(dx, dy, 1);
+    const i = (y * w + x) * 4;
+    o.data[i] = (dx / l * 0.5 + 0.5) * 255;
+    o.data[i + 1] = (dy / l * 0.5 + 0.5) * 255;
+    o.data[i + 2] = (1 / l * 0.5 + 0.5) * 255;
+    o.data[i + 3] = 255;
+  }
+  g.putImageData(o, 0, 0);
+  return c;
 }
-
-function link(parent, name, x, y, z) {
-  const g = new THREE.Group();
-  g.name = name;
-  g.position.set(x, y, z);
-  g.rotation.order = 'YXZ';
-  parent.add(g);
-  return g;
-}
-
-function marker(parent, name, x, y, z) {
-  const m = new THREE.Object3D();
-  m.name = name;
-  m.position.set(x, y, z);
-  parent.add(m);
-  return m;
-}
-
-function mat(color, rough, extra = {}) {
-  return new THREE.MeshPhysicalMaterial({
-    color,
-    roughness: rough,
-    metalness: 0,
-    sheen: extra.sheen ?? 0.25,
-    sheenColor: new THREE.Color(extra.sheenColor ?? 0xffe6d8),
-    sheenRoughness: 0.6,
-    clearcoat: extra.clearcoat ?? 0,
-    clearcoatRoughness: 0.4,
+function textureMaps() {
+  if (MAPS || typeof document === 'undefined') return MAPS;
+  const skinH = canvasTex(256, 256, (g, w, h) => {
+    g.fillStyle = '#808080'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 6000; i++) {
+      g.fillStyle = `rgba(0,0,0,${0.15 + Math.random() * 0.35})`;
+      g.fillRect(Math.random() * w, Math.random() * h, 1, 1 + Math.random() * 2);
+    }
+    for (let i = 0; i < 80; i++) {
+      g.strokeStyle = `rgba(255,255,255,${0.05 + Math.random() * 0.08})`;
+      g.beginPath();
+      g.moveTo(Math.random() * w, 0);
+      g.lineTo(Math.random() * w, h);
+      g.stroke();
+    }
   });
+  const clothH = canvasTex(256, 256, (g, w, h) => {
+    g.fillStyle = '#808080'; g.fillRect(0, 0, w, h);
+    g.strokeStyle = 'rgba(40,40,40,.55)';
+    for (let x = 0; x < w; x += 3) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); }
+    g.strokeStyle = 'rgba(220,220,220,.35)';
+    for (let y = 0; y < h; y += 3) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
+  });
+  const skinN = new THREE.CanvasTexture(heightToNormal(skinH.image, 2.2));
+  const clothN = new THREE.CanvasTexture(heightToNormal(clothH.image, 3.2));
+  for (const t of [skinN, clothN]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; }
+  const skinR = canvasTex(256, 256, (g, w, h) => {
+    g.fillStyle = '#9a9a9a'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 4000; i++) {
+      g.fillStyle = Math.random() < 0.5 ? '#b8b8b8' : '#6e6e6e';
+      g.fillRect(Math.random() * w, Math.random() * h, 2, 2);
+    }
+  });
+  MAPS = { skinN, clothN, skinR };
+  return MAPS;
 }
 
 /**
@@ -147,209 +168,244 @@ function mat(color, rough, extra = {}) {
  */
 export function createAvatar(opts) {
   const palette = PALETTES[opts.palette];
-  const skin = mat(palette.skin, 0.58, { sheen: 0.35, sheenColor: 0xffe0d0 });
-  const cloth = mat(palette.cloth, 0.78, { sheen: 0.12, sheenColor: 0xffffff, clearcoat: 0.08 });
-  const clothDark = mat(palette.clothDark, 0.8, { sheen: 0.08, sheenColor: 0xffffff });
-  const trim = mat(palette.trim, 0.45, { sheen: 0.2, sheenColor: 0xffffff, clearcoat: 0.25 });
-  const hair = mat(palette.hair, 0.72, { sheen: 0.15, sheenColor: 0x888888 });
-  const sole = mat(palette.sole, 0.9, { sheen: 0 });
-  const eyeW = mat(0xf4f1ea, 0.35, { sheen: 0.1, sheenColor: 0xffffff });
-  const eyeD = mat(0x1c1a18, 0.4, { sheen: 0 });
+  const maps = textureMaps() || {};
+  const template = getFigureTemplate();
+  const skinMat = new THREE.MeshPhysicalMaterial({
+    color: palette.skin,
+    roughness: 0.42,
+    metalness: 0,
+    roughnessMap: maps.skinR || null,
+    normalMap: maps.skinN || null,
+    normalScale: new THREE.Vector2(0.55, 0.55),
+    sheen: 0.5,
+    sheenColor: new THREE.Color(0xffb394),
+    sheenRoughness: 0.48,
+    clearcoat: 0.14,
+    clearcoatRoughness: 0.48,
+    specularIntensity: 0.42,
+    specularColor: new THREE.Color(0xffe0d0),
+  });
+  const headMat = skinMat.clone();
+  headMat.vertexColors = true;
+  const clothMat = new THREE.MeshPhysicalMaterial({
+    color: palette.cloth,
+    roughness: 0.72,
+    metalness: 0,
+    roughnessMap: maps.skinR || null,
+    normalMap: maps.clothN || null,
+    normalScale: new THREE.Vector2(0.85, 0.85),
+    sheen: 0.42,
+    sheenColor: new THREE.Color(0xffffff),
+    sheenRoughness: 0.62,
+    clearcoat: 0.06,
+    clearcoatRoughness: 0.7,
+    vertexColors: true,
+    polygonOffset: true,
+    polygonOffsetFactor: -1,
+    polygonOffsetUnits: -1,
+  });
+  const hairMat = new THREE.MeshPhysicalMaterial({
+    color: palette.hair,
+    roughness: 0.48,
+    metalness: 0.02,
+    sheen: 0.55,
+    sheenColor: new THREE.Color(0xc8b8a4),
+    sheenRoughness: 0.35,
+    clearcoat: 0.18,
+    clearcoatRoughness: 0.4,
+  });
+  const sclera = new THREE.MeshPhysicalMaterial({ color: 0xf3efe8, roughness: 0.28, clearcoat: 0.4, clearcoatRoughness: 0.2, sheen: 0.15, sheenColor: new THREE.Color(0xffffff) });
+  const iris = new THREE.MeshPhysicalMaterial({ color: opts.palette === 'blue' ? 0x3d4f38 : 0x4a3428, roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.15 });
+  const pupil = new THREE.MeshPhysicalMaterial({ color: 0x0c0b0a, roughness: 0.4 });
+  const cornea = new THREE.MeshPhysicalMaterial({
+    color: 0xffffff, roughness: 0.02, transmission: 0.85, thickness: 0.15,
+    transparent: true, opacity: 1, clearcoat: 1, clearcoatRoughness: 0.02, ior: 1.38,
+  });
 
   const root = new THREE.Group();
   root.name = opts.id;
   root.rotation.order = 'YXZ';
 
-  const pelvis = link(root, 'pelvis', 0, 0, 0);
-  const lumbar = link(pelvis, 'lumbar', 0, 0.11, 0);
-  const thoracic = link(lumbar, 'thoracic', 0, 0.17, 0);
-  const neck = link(thoracic, 'neck', 0, 0.25, 0);
-  const head = link(neck, 'head', 0, 0.12, 0.012);
-
-  const shoulderL = link(thoracic, 'shoulderL', -0.195, 0.175, 0);
-  const elbowL = link(shoulderL, 'elbowL', 0, -0.30, 0);
-  const wristL = link(elbowL, 'wristL', 0, -0.25, 0);
-  const handL = link(wristL, 'handL', 0, -0.075, 0.015);
-
-  const shoulderR = link(thoracic, 'shoulderR', 0.195, 0.175, 0);
-  const elbowR = link(shoulderR, 'elbowR', 0, -0.30, 0);
-  const wristR = link(elbowR, 'wristR', 0, -0.25, 0);
-  const handR = link(wristR, 'handR', 0, -0.075, 0.015);
-
-  const hipL = link(pelvis, 'hipL', -0.105, -0.05, 0);
-  const kneeL = link(hipL, 'kneeL', 0, -0.42, 0);
-  const ankleL = link(kneeL, 'ankleL', 0, -0.40, 0);
-  const footL = link(ankleL, 'footL', 0, -0.035, 0.015);
-
-  const hipR = link(pelvis, 'hipR', 0.105, -0.05, 0);
-  const kneeR = link(hipR, 'kneeR', 0, -0.42, 0);
-  const ankleR = link(kneeR, 'ankleR', 0, -0.40, 0);
-  const footR = link(ankleR, 'footR', 0, -0.035, 0.015);
-
-  const bones = {
-    pelvis, lumbar, thoracic, neck, head,
-    shoulderL, elbowL, wristL, handL,
-    shoulderR, elbowR, wristR, handR,
-    hipL, kneeL, ankleL, footL,
-    hipR, kneeR, ankleR, footR,
-  };
-
-  const markers = {
-    soleL: marker(footL, 'soleL', 0, -0.042, 0.07),
-    soleR: marker(footR, 'soleR', 0, -0.042, 0.07),
-    kneelL: marker(kneeL, 'kneelL', 0, -0.02, 0.055),
-    kneelR: marker(kneeR, 'kneelR', 0, -0.02, 0.055),
-    shinL: marker(kneeL, 'shinL', 0, -0.16, 0.04),
-    shinR: marker(kneeR, 'shinR', 0, -0.16, 0.04),
-    seat: marker(pelvis, 'seat', 0, -0.11, -0.02),
-    back: marker(thoracic, 'back', 0, 0.06, -0.115),
-    scapL: marker(thoracic, 'scapL', -0.09, 0.1, -0.09),
-    scapR: marker(thoracic, 'scapR', 0.09, 0.1, -0.09),
-    headBack: marker(head, 'headBack', 0, 0.01, -0.1),
-    palmL: marker(handL, 'palmL', 0, -0.02, 0.035),
-    palmR: marker(handR, 'palmR', 0, -0.02, 0.035),
-    hipSideL: marker(pelvis, 'hipSideL', -0.15, 0, 0),
-    hipSideR: marker(pelvis, 'hipSideR', 0.15, 0, 0),
-    elbowPtL: marker(elbowL, 'elbowPtL', 0, 0, -0.045),
-    elbowPtR: marker(elbowR, 'elbowPtR', 0, 0, -0.045),
-  };
-
-  // Volumes. Spine and limb capsules are parented to the joint that swings them
-  // and overlap the next joint so the figure reads as one body, not a stick.
-  addMesh(pelvis, 'pelvis', new THREE.SphereGeometry(1, 18, 14), clothDark, [0, -0.01, 0], null, [0.155, 0.1, 0.115], 'seat');
-  addMesh(pelvis, 'pelvis', new THREE.SphereGeometry(1, 14, 12), clothDark, [0, -0.02, -0.04], null, [0.13, 0.09, 0.09], 'seat');
-  addMesh(lumbar, 'lumbar', capsuleY(0.15, 0.105), cloth, [0, 0.07, 0.01], null, [1.15, 1, 0.95]);
-  addMesh(thoracic, 'thoracic', new THREE.SphereGeometry(1, 18, 14), cloth, [0, 0.1, 0.015], null, [0.185, 0.15, 0.12], 'back');
-  addMesh(thoracic, 'thoracic', capsuleY(0.2, 0.045), cloth, [0, 0.16, 0], [0, 0, Math.PI / 2]);
-  addMesh(neck, 'neck', capsuleY(0.1, 0.048), skin, [0, 0.05, 0]);
-  addMesh(head, 'head', new THREE.SphereGeometry(1, 20, 16), skin, [0, 0.02, 0.01], null, [0.105, 0.125, 0.115], 'headBack');
-  addMesh(head, 'head', new THREE.SphereGeometry(1, 14, 12), hair, [0, 0.07, -0.015], null, [0.108, 0.07, 0.11]);
-  addMesh(head, 'head', new THREE.SphereGeometry(0.014, 10, 8), eyeW, [-0.038, 0.03, 0.095]);
-  addMesh(head, 'head', new THREE.SphereGeometry(0.014, 10, 8), eyeW, [0.038, 0.03, 0.095]);
-  addMesh(head, 'head', new THREE.SphereGeometry(0.007, 8, 6), eyeD, [-0.038, 0.028, 0.106]);
-  addMesh(head, 'head', new THREE.SphereGeometry(0.007, 8, 6), eyeD, [0.038, 0.028, 0.106]);
-  addMesh(head, 'head', new THREE.SphereGeometry(0.022, 8, 6), skin, [0, -0.005, 0.1], null, [1, 0.7, 0.8]);
-
-  const logo = addMesh(thoracic, 'thoracic', new THREE.CircleGeometry(0.034, 18), trim, [0, 0.11, 0.125]);
-  logo.userData.logo = true;
-
-  // Upper arm, forearm — rashguard. Hands — skin, with a thumb so grips read.
-  function arm(side, shoulder, elbow, wrist, hand) {
-    const s = side === 'L' ? -1 : 1;
-    addMesh(shoulder, shoulder.name, new THREE.SphereGeometry(0.068, 14, 12), cloth, [0, -0.02, 0]);
-    addMesh(shoulder, shoulder.name, capsuleY(0.3, 0.048), cloth, [0, -0.15, 0]);
-    addMesh(shoulder, shoulder.name, capsuleY(0.08, 0.05), trim, [0, -0.08, 0]);
-    addMesh(elbow, elbow.name, new THREE.SphereGeometry(0.046, 12, 10), cloth, [0, 0, 0]);
-    addMesh(elbow, elbow.name, capsuleY(0.25, 0.04), cloth, [0, -0.125, 0]);
-    addMesh(wrist, wrist.name, capsuleY(0.09, 0.032), skin, [0, -0.03, 0.01]);
-    addMesh(hand, hand.name, new THREE.BoxGeometry(0.064, 0.034, 0.072), skin, [0, 0.005, 0.02], null, null, hand.name === 'handL' ? 'palmL' : 'palmR');
-    addMesh(hand, hand.name, capsuleY(0.045, 0.016), skin, [s * -0.03, -0.01, 0.02], [0.4, 0, s * 0.9]);
+  const bones = {};
+  const boneList = [];
+  let pelvis = null;
+  for (const [name, par, x, y, z] of template.hierarchy) {
+    const b = new THREE.Bone();
+    b.name = name;
+    b.position.set(x, y, z);
+    b.rotation.order = 'YXZ';
+    if (par) bones[par].add(b);
+    else pelvis = b;
+    bones[name] = b;
+    boneList.push(b);
   }
-  arm('L', shoulderL, elbowL, wristL, handL);
-  arm('R', shoulderR, elbowR, wristR, handR);
 
-  function leg(hip, knee, ankle, foot) {
-    addMesh(hip, hip.name, capsuleY(0.2, 0.072), clothDark, [0, -0.1, 0]);
-    addMesh(hip, hip.name, capsuleY(0.2, 0.058), skin, [0, -0.3, 0]);
-    addMesh(knee, knee.name, new THREE.SphereGeometry(0.055, 14, 12), skin, [0, 0, 0.01], null, null, knee.name === 'kneeL' ? 'kneelL' : 'kneelR');
-    addMesh(knee, knee.name, capsuleY(0.4, 0.046), skin, [0, -0.2, 0]);
-    addMesh(ankle, ankle.name, new THREE.SphereGeometry(0.04, 12, 10), skin, [0, -0.01, 0]);
-    addMesh(foot, foot.name, new THREE.BoxGeometry(0.086, 0.042, 0.2), skin, [0, 0.028, 0.045]);
-    addMesh(foot, foot.name, new THREE.BoxGeometry(0.078, 0.016, 0.18), sole, [0, 0.006, 0.04], null, null, foot.name === 'footL' ? 'soleL' : 'soleR');
+  const skinMesh = new THREE.SkinnedMesh(template.skinGeo, skinMat);
+  const clothMesh = new THREE.SkinnedMesh(template.clothGeo, clothMat);
+  const headMesh = new THREE.SkinnedMesh(template.headGeo, headMat);
+  const hairMesh = template.hairGeo ? new THREE.SkinnedMesh(template.hairGeo, hairMat) : null;
+  for (const m of [skinMesh, clothMesh, headMesh, hairMesh]) {
+    if (!m) continue;
+    m.castShadow = true;
+    m.receiveShadow = true;
+    m.frustumCulled = false;
+    root.add(m);
   }
-  leg(hipL, kneeL, ankleL, footL);
-  leg(hipR, kneeR, ankleR, footR);
+  skinMesh.add(pelvis);
+  // Match the sculpted A-pose before the bind inverses are captured.
+  bones.shoulderL.rotation.z = -BIND_ABD * DEG;
+  bones.shoulderR.rotation.z = BIND_ABD * DEG;
+  const skeleton = new THREE.Skeleton(boneList);
+  root.updateMatrixWorld(true);
+  skinMesh.bind(skeleton);
+  for (const m of [clothMesh, headMesh, hairMesh]) {
+    if (!m) continue;
+    m.skeleton = skeleton;
+    m.bindMatrix.copy(skinMesh.bindMatrix);
+    m.bindMatrixInverse.copy(skinMesh.bindMatrixInverse);
+  }
 
-  const meshes = [];
-  root.traverse((o) => { if (o.isMesh) meshes.push(o); });
-  const baseEmissive = new Map(meshes.map((m) => [m, m.material]));
+  const eyeGeo = new THREE.SphereGeometry(0.0125, 16, 12);
+  const irisGeo = new THREE.SphereGeometry(0.0062, 12, 10);
+  const pupilGeo = new THREE.SphereGeometry(0.003, 10, 8);
+  const corneaGeo = new THREE.SphereGeometry(0.0132, 16, 12);
+  for (const e of template.eyeLocal) {
+    const g = new THREE.Group();
+    g.position.set(e[0], e[1], e[2]);
+    const sc = new THREE.Mesh(eyeGeo, sclera);
+    const ir = new THREE.Mesh(irisGeo, iris); ir.position.z = 0.008;
+    const pu = new THREE.Mesh(pupilGeo, pupil); pu.position.z = 0.01;
+    const co = new THREE.Mesh(corneaGeo, cornea); co.position.z = 0.001;
+    for (const m of [sc, ir, pu, co]) { m.castShadow = false; m.receiveShadow = false; g.add(m); }
+    bones.head.add(g);
+  }
+  const browMat = new THREE.MeshPhysicalMaterial({ color: palette.hair, roughness: 0.7 });
+  for (const s of [-1, 1]) {
+    const brow = new THREE.Mesh(new THREE.BoxGeometry(0.028, 0.005, 0.008), browMat);
+    brow.position.set(s * 0.032, template.eyeLocal[0][1] + 0.018, template.eyeLocal[0][2] + 0.006);
+    brow.rotation.z = s * -0.25;
+    bones.head.add(brow);
+  }
+
+  const poseBones = {};
+  for (const name of Object.keys(SIGN)) poseBones[name] = bones[name];
+
+  const glows = {};
+  const meshes = [skinMesh, clothMesh, headMesh, hairMesh].filter(Boolean);
 
   const clamps = [];
   const v = new THREE.Vector3();
+  function curlFingers(body) {
+    for (const side of ['L', 'R']) {
+      const flex = (body.joints?.['hand' + side]?.flex || 0) * DEG;
+      for (let i = 0; i < 4; i++) bones[`f${side}${i}`].rotation.x = -flex * 0.85;
+      const thumb = bones['thumb' + side];
+      const sign = side === 'L' ? 1 : -1;
+      thumb.rotation.z = sign * flex * 0.35;
+      thumb.rotation.x = -flex * 0.45;
+    }
+  }
+
+  function probeMin(id) {
+    const head = id === 'headBack';
+    const indices = template.probes[id];
+    const mesh = head ? headMesh : skinMesh;
+    if (!indices || !indices.length || !mesh) return null;
+    let min = Infinity;
+    const step = indices.length > 400 ? 3 : 1;
+    for (let n = 0; n < indices.length; n += step) {
+      mesh.getVertexPosition(indices[n], v);
+      mesh.localToWorld(v);
+      if (v.y < min) min = v.y;
+    }
+    return min;
+  }
+
+  function syncSkeleton() {
+    root.updateMatrixWorld(true);
+  }
 
   function apply(body) {
     clamps.length = 0;
     root.position.set(body.x || 0, 0, body.z || 0);
     root.rotation.set(0, (body.yaw || 0) * DEG, 0);
-    for (const name of Object.keys(bones)) {
+    for (const name of Object.keys(poseBones)) {
       const src = body.joints?.[name] || {};
       const sign = SIGN[name];
       const flex = clampChannel(name, 'flex', src.flex || 0, clamps);
       const abd = clampChannel(name, 'abd', src.abd || 0, clamps);
       const twist = clampChannel(name, 'twist', src.twist || 0, clamps);
-      const b = bones[name];
+      const b = poseBones[name];
       b.rotation.order = 'YXZ';
       b.rotation.y = twist * sign.t * DEG;
       b.rotation.x = flex * sign.f * DEG;
       b.rotation.z = abd * sign.a * DEG;
     }
-    root.updateMatrixWorld(true);
-    const box = new THREE.Box3();
-    const contactY = (id) => {
-      let min = Infinity;
-      let tagged = false;
-      for (const m of meshes) {
-        if (m.userData.contact !== id) continue;
-        tagged = true;
-        box.setFromObject(m);
-        if (box.min.y < min) min = box.min.y;
-      }
-      if (tagged) return min;
-      const mk = markers[id];
-      if (!mk) return null;
-      mk.getWorldPosition(v);
-      return v.y;
-    };
+    curlFingers(body);
+    root.position.y = 0;
+    syncSkeleton();
     let shift = -Infinity;
     const contacts = body.contacts?.length ? body.contacts : [{ id: 'soleL', y: 0.02 }, { id: 'soleR', y: 0.02 }];
     for (const c of contacts) {
-      const y = contactY(c.id);
+      const y = probeMin(c.id);
       if (y == null || !Number.isFinite(y)) continue;
       const need = (c.y ?? 0.02) - y;
       if (need > shift) shift = need;
     }
     if (shift === -Infinity) shift = 0;
     root.position.y = shift;
-    root.updateMatrixWorld(true);
-    // Blends between distant poses can swing a limb through the mat. Plant the
-    // lowest mesh without undoing a pose that is already sitting on it.
-    box.makeEmpty();
-    for (const mesh of meshes) box.expandByObject(mesh);
-    if (box.min.y < 0.006) {
-      root.position.y += 0.006 - box.min.y;
-      root.updateMatrixWorld(true);
+    syncSkeleton();
+    let low = Infinity;
+    for (const id of ['hull', 'soleL', 'soleR', 'palmL', 'palmR', 'kneelL', 'kneelR']) {
+      const y = probeMin(id);
+      if (y != null && y < low) low = y;
+    }
+    if (low < 0.006) {
+      root.position.y += 0.006 - low;
+      syncSkeleton();
     }
     return clamps;
   }
 
-  function markerWorld(id, target) {
-    markers[id].getWorldPosition(target || v);
-    return (target || v).clone();
-  }
-
   function bounds() {
     const box = new THREE.Box3();
-    for (const m of meshes) box.expandByObject(m);
+    for (const id of ['hull', 'soleL', 'soleR', 'headBack']) {
+      const indices = template.probes[id];
+      const mesh = id === 'headBack' ? headMesh : skinMesh;
+      if (!indices || !mesh) continue;
+      const step = Math.max(1, Math.floor(indices.length / 80));
+      for (let n = 0; n < indices.length; n += step) {
+        mesh.getVertexPosition(indices[n], v);
+        mesh.localToWorld(v);
+        box.expandByPoint(v);
+      }
+    }
     return box;
   }
 
   function setHighlight(boneName, hex) {
-    for (const m of meshes) {
-      if (m.userData.bone !== boneName || m.userData.logo) continue;
-      if (!hex) {
-        m.material = baseEmissive.get(m);
-        continue;
-      }
-      const c = baseEmissive.get(m).clone();
-      c.emissive = new THREE.Color(hex);
-      c.emissiveIntensity = 0.55;
-      m.material = c;
+    const bone = bones[boneName];
+    if (!bone) return;
+    let g = glows[boneName];
+    if (!g) {
+      g = new THREE.Mesh(
+        new THREE.TorusGeometry(0.055, 0.008, 8, 16),
+        new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85, depthTest: false }),
+      );
+      g.renderOrder = 2;
+      bone.add(g);
+      glows[boneName] = g;
     }
+    g.visible = !!hex;
+    if (hex) g.material.color.setHex(hex);
   }
-
   function clearHighlights() {
-    for (const m of meshes) m.material = baseEmissive.get(m);
+    for (const g of Object.values(glows)) g.visible = false;
   }
 
-  return { id: opts.id, root, bones, markers, meshes, apply, markerWorld, bounds, setHighlight, clearHighlights, clamps };
+  return {
+    id: opts.id, root, bones: poseBones, markers: {}, meshes, apply, bounds,
+    setHighlight, clearHighlights, clamps,
+    markerWorld: () => null,
+  };
 }
