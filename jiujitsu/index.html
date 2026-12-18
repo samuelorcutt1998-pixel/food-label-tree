@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jiu-Jitsu · LeClaire Institute</title>
+<meta name="description" content="Jiu-Jitsu at the LeClaire Institute: two articulated bodies on a tatami, and a directed tree of positions, attacks, and countermoves.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LeClaire Institute">
+<meta property="og:title" content="Jiu-Jitsu · LeClaire Institute">
+<meta property="og:description" content="Chess in a three-dimensional space. Step through grips, kuzushi, the counter window, and the finish.">
+<meta property="og:image" content="https://orcuttshortcut.com/og.png">
+<meta name="theme-color" content="#3E5C76">
+<link rel="stylesheet" href="assets/studio.css">
+<style>
+:root{--hdr:#E4E4E4;--bg:#F0F0F0;--hair:#CBCBCB;--card:#F7F7F5;--text:#2B2B2B;--muted:#6E6E6E;--line:#D9D8D4;--chip:#ECEBE7;--acc:#3E5C76;--acc-soft:#3E5C7614;--serif:"Cormorant Garamond","Cormorant",Garamond,"EB Garamond",Georgia,"Times New Roman",serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+[data-theme=dark]{--hdr:#262625;--bg:#1F1F1E;--hair:#3A3936;--card:#2A2A28;--text:#E8E6E1;--muted:#A19E97;--line:#3A3936;--chip:#32322F;--acc:#8FA9C2;--acc-soft:#8FA9C21c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.hero{position:relative;background:var(--hdr);border-bottom:1px solid var(--hair);padding:36px 24px 32px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='260' viewBox='0 0 900 260'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath d='M-20 70 C 120 40, 210 120, 340 90 S 560 20, 700 70 S 860 140, 940 100' stroke-width='1.1'/%3E%3Cpath d='M-20 190 C 90 170, 180 210, 300 175 S 520 120, 640 160 S 820 230, 940 190' stroke-width='.8'/%3E%3C/g%3E%3C/svg%3E");background-size:900px 260px}
+[data-theme=dark] .hero::before{filter:invert(1)}
+.hero .in{max-width:920px;margin:auto;position:relative}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:8px 0 0}
+.hero p{margin:10px 0 0;color:var(--muted);max-width:680px}
+#theme{position:absolute;right:0;top:0;background:transparent;border:1px solid var(--hair);color:var(--muted);border-radius:4px;padding:5px 12px;cursor:pointer;font:inherit;font-size:.72rem;text-transform:uppercase;letter-spacing:.16em}
+#theme:hover{color:var(--text);border-color:var(--muted)}
+.crumbs{font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.crumbs a{text-decoration:none;border-bottom:1px solid var(--hair);padding-bottom:1px}
+.crumbs a:hover{color:var(--acc);border-color:var(--acc)}
+.ai{color:var(--acc);font-weight:600}
+.brand{display:inline-block;margin-bottom:10px;font-family:var(--serif);font-size:1.25rem;font-weight:500;text-decoration:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="hero"><div class="in">
+  <button id="theme" type="button">Dark</button>
+  <div><a class="brand" href="../">LeCl<span class="ai">ai</span>re Institute</a></div>
+  <nav class="crumbs"><a href="../">Home</a> › Jiu-Jitsu</nav>
+  <h1>Jiu-Jitsu</h1>
+  <p>Chess in a three-dimensional space. Two anatomically rigged bodies on a tatami, and a directed tree of positions, attacks, and the answers to those attacks. Blue wears the blue rashguard. Red wears the red. The line remembers who is on top.</p>
+</div></div>
+<p class="lede">Drag to orbit, scroll to zoom, right-drag to pan. Pick a move, then step through grips, kuzushi, the counter window, and the finish. A countermove branches the line the way a variation branches an opening.</p>
+<div class="studio">
+  <div class="stage">
+    <div class="viewport" id="viewport">
+      <div class="hud hud-tl" id="cams">
+        <button type="button" data-cam="Free Orbit">Free Orbit</button>
+        <button type="button" data-cam="Side View">Side View</button>
+        <button type="button" data-cam="Overhead">Overhead</button>
+        <button type="button" data-cam="Close-up">Close-up</button>
+        <button type="button" data-cam="Flip Side">Flip Side</button>
+      </div>
+      <div class="hud hud-bl">
+        <div class="legend"><span><i class="swatch b"></i>Blue</span><span><i class="swatch r"></i>Red</span></div>
+        <label class="bio"><input type="checkbox" id="bio" checked> Biomechanics</label>
+      </div>
+    </div>
+    <aside class="side">
+      <h2>Current line</h2>
+      <p class="who" id="who"></p>
+      <div class="line" id="line"></div>
+      <div class="line-actions">
+        <button type="button" id="undo">Undo</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+      <div class="search">
+        <input id="q" type="search" placeholder="Search a position, grip, or category" aria-label="Search moves">
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="cols">
+        <section>
+          <h3 id="moves-label">Moves</h3>
+          <div class="list" id="moves"></div>
+        </section>
+        <section>
+          <h3 id="counters-label">Countermoves</h3>
+          <div class="list" id="counters"></div>
+        </section>
+      </div>
+    </aside>
+  </div>
+  <section class="transport" aria-label="Playback">
+    <div class="row">
+      <button type="button" id="play" class="primary">Play</button>
+      <button type="button" id="back">Step back</button>
+      <button type="button" id="fwd">Step forward</button>
+      <input id="scrub" class="scrub" type="range" min="0" max="4" step="0.01" value="0" aria-label="Timeline">
+      <span class="spd" id="speeds">
+        <button type="button" data-speed="0.25">0.25×</button>
+        <button type="button" data-speed="0.5">0.5×</button>
+        <button type="button" data-speed="1" class="on">1×</button>
+        <button type="button" data-speed="1.5">1.5×</button>
+      </span>
+      <button type="button" id="loop">Loop</button>
+      <span id="step-readout">Position</span>
+    </div>
+    <h2 class="phase"><span id="phase">Standing / Neutral</span> <span id="window-flag" class="window-flag" hidden>Counter window</span></h2>
+    <div class="steps" id="steps"></div>
+    <div class="coach">
+      <p id="coach"></p>
+      <dl class="bio-list" id="bio-list"></dl>
+    </div>
+  </section>
+  <section class="map-wrap">
+    <h2>Variation map</h2>
+    <p class="who">Positions in columns. Click a position to stand there. Click a line to play that technique.</p>
+    <div class="map-scroll" id="map"></div>
+  </section>
+  <section class="index-wrap">
+    <h2>The whole tree</h2>
+    <div class="full" id="full"></div>
+  </section>
+</div>
+<script>
+const setT=t=>{document.documentElement.dataset.theme=t;theme.textContent=t=='dark'?'Light':'Dark'};
+let st=null;try{st=localStorage.getItem('theme')}catch(e){}
+setT(st||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+theme.onclick=()=>{const t=document.documentElement.dataset.theme=='dark'?'light':'dark';setT(t);try{localStorage.setItem('theme',t)}catch(e){}};
+</script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
