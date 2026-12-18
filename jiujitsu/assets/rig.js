@@ -1,48 +1,17 @@
-// Hierarchical anatomical avatar for the Jiu-Jitsu studio.
-// Same Three.js generation as anatomy/viewer3d (r160): MeshPhysicalMaterial,
-// sheen, and a parented frame chain — here a full skeleton rather than one joint.
-//
-// Coordinates: Y up, character faces +Z in the zero pose. Root yaw turns the
-// whole body. Joint channels are degrees:
-//   flex  — sagittal (hip/shoulder/elbow/knee/spine)
-//   abd   — away from the midline (0 on hinges)
-//   twist — rotation about the bone
-// Signs below map those names onto local Euler rotations so left and right
-// both flex forward and abduct outward.
+// Two independent copies of a CC0 rigged human (Grab3D man base mesh,
+// CC0-1.0, https://grab3d.com/models/characters/man-base-character/).
+// The GLB is a Meshy humanoid: meter-scale vertices, centimeter bone
+// translations, and an armature scale of 0.01. preloadFigure puts bones
+// and vertices in the same meter space and rebuilds the inverse binds.
+// Poses are the studio's flex / abd / twist channels, aimed in the
+// character frame rather than painted onto the old capsule skeleton.
 
 import * as THREE from 'three';
-import { getFigureTemplate, BIND_ABD } from './sculpt.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { clone as cloneSkeleton } from 'three/addons/utils/SkeletonUtils.js';
 
 const DEG = Math.PI / 180;
 
-// Empirically matched to Three.js YXZ Euler (positive X drops the local +Z axis).
-// Positive flex: spine bows forward, hips and shoulders reach forward,
-// elbows curl, knees bend the heel toward the hamstring.
-export const SIGN = {
-  pelvis: { f: 1, a: 1, t: 1 },
-  lumbar: { f: 1, a: 1, t: 1 },
-  thoracic: { f: 1, a: 1, t: 1 },
-  neck: { f: 1, a: 1, t: 1 },
-  head: { f: 1, a: 1, t: 1 },
-  shoulderL: { f: -1, a: -1, t: 1 },
-  shoulderR: { f: -1, a: 1, t: -1 },
-  elbowL: { f: -1, a: 0, t: 1 },
-  elbowR: { f: -1, a: 0, t: -1 },
-  wristL: { f: 1, a: -1, t: 1 },
-  wristR: { f: 1, a: 1, t: -1 },
-  handL: { f: 1, a: 0, t: 0 },
-  handR: { f: 1, a: 0, t: 0 },
-  hipL: { f: -1, a: -1, t: 1 },
-  hipR: { f: -1, a: 1, t: -1 },
-  kneeL: { f: 1, a: 0, t: 0 },
-  kneeR: { f: 1, a: 0, t: 0 },
-  ankleL: { f: -1, a: -1, t: 1 },
-  ankleR: { f: -1, a: 1, t: -1 },
-  footL: { f: 1, a: 0, t: 0 },
-  footR: { f: 1, a: 0, t: 0 },
-};
-
-// Anatomical stops. Values outside these are clamped and reported.
 export const LIMITS = {
   pelvis: { flex: [-100, 95], abd: [-28, 28], twist: [-45, 45] },
   lumbar: { flex: [-32, 48], abd: [-28, 28], twist: [-38, 38] },
@@ -68,23 +37,41 @@ export const LIMITS = {
 };
 
 export const PALETTES = {
-  blue: {
-    skin: 0xd7b094,
-    cloth: 0x1e4f99,
-    clothDark: 0x163872,
-    trim: 0xe7eef6,
-    hair: 0x241c18,
-    sole: 0x2a241e,
-  },
-  red: {
-    skin: 0xc99570,
-    cloth: 0x9a3030,
-    clothDark: 0x711f1f,
-    trim: 0xf6ece8,
-    hair: 0x3a2a22,
-    sole: 0x2a241e,
-  },
+  blue: { skin: 0xd7b094, cloth: 0x1d4e96, clothDark: 0x163056, hair: 0x241c18 },
+  red: { skin: 0xc99570, cloth: 0x9a3030, clothDark: 0x5c2428, hair: 0x3a2a22 },
 };
+
+// Positive flex pitches the torso forward and reaches a limb forward.
+// Positive abd carries a limb away from the midline.
+const SPINE = [
+  { id: 'pelvis', bone: 'Hips' },
+  { id: 'lumbar', bone: 'Spine02' },
+  { id: 'mid', bone: 'Spine01', drive: 'lumbar', scale: 0.55 },
+  { id: 'thoracic', bone: 'Spine' },
+  { id: 'neck', bone: 'neck' },
+  { id: 'head', bone: 'Head' },
+];
+
+const BALLS = [
+  { id: 'shoulderL', bone: 'LeftArm', side: 1, frame: 'chest' },
+  { id: 'shoulderR', bone: 'RightArm', side: -1, frame: 'chest' },
+  { id: 'hipL', bone: 'LeftUpLeg', side: 1, frame: 'pelvis' },
+  { id: 'hipR', bone: 'RightUpLeg', side: -1, frame: 'pelvis' },
+];
+
+// Hinge sign: positive flex bends the knee heel-to-hamstring and the elbow into a curl.
+const HINGES = [
+  { id: 'elbowL', bone: 'LeftForeArm', sign: -1 },
+  { id: 'elbowR', bone: 'RightForeArm', sign: -1 },
+  { id: 'kneeL', bone: 'LeftLeg', sign: 1 },
+  { id: 'kneeR', bone: 'RightLeg', sign: 1 },
+  { id: 'ankleL', bone: 'LeftFoot', sign: -1 },
+  { id: 'ankleR', bone: 'RightFoot', sign: -1 },
+  { id: 'footL', bone: 'LeftToeBase', sign: 1 },
+  { id: 'footR', bone: 'RightToeBase', sign: 1 },
+  { id: 'wristL', bone: 'LeftHand', sign: -1 },
+  { id: 'wristR', bone: 'RightHand', sign: -1 },
+];
 
 function clampChannel(name, channel, value, sink) {
   const lim = LIMITS[name]?.[channel];
@@ -94,267 +81,251 @@ function clampChannel(name, channel, value, sink) {
   return c;
 }
 
-let MAPS = null;
-function canvasTex(w, h, draw, srgb) {
+let TEMPLATE = null;
+const MAPS = {};
+
+function recolorMap(image, palette) {
   const c = document.createElement('canvas');
-  c.width = w; c.height = h;
-  draw(c.getContext('2d'), w, h);
-  const t = new THREE.CanvasTexture(c);
-  t.wrapS = t.wrapT = THREE.RepeatWrapping;
-  t.anisotropy = 8;
-  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
-  return t;
-}
-function heightToNormal(src, strength) {
-  const w = src.width, h = src.height;
-  const s = src.getContext('2d').getImageData(0, 0, w, h).data;
-  const c = document.createElement('canvas');
-  c.width = w; c.height = h;
-  const g = c.getContext('2d');
-  const o = g.createImageData(w, h);
-  const H = (x, y) => s[(((y + h) % h) * w + ((x + w) % w)) * 4] / 255;
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const dx = (H(x - 1, y) - H(x + 1, y)) * strength;
-    const dy = (H(x, y - 1) - H(x, y + 1)) * strength;
-    const l = Math.hypot(dx, dy, 1);
-    const i = (y * w + x) * 4;
-    o.data[i] = (dx / l * 0.5 + 0.5) * 255;
-    o.data[i + 1] = (dy / l * 0.5 + 0.5) * 255;
-    o.data[i + 2] = (1 / l * 0.5 + 0.5) * 255;
-    o.data[i + 3] = 255;
+  c.width = image.width;
+  c.height = image.height;
+  const g = c.getContext('2d', { willReadFrequently: true });
+  g.drawImage(image, 0, 0);
+  const img = g.getImageData(0, 0, c.width, c.height);
+  const d = img.data;
+  const shirt = palette.cloth;
+  const shorts = palette.clothDark;
+  const sr = (shirt >> 16) & 255, sg = (shirt >> 8) & 255, sb = shirt & 255;
+  const tr = (shorts >> 16) & 255, tg = (shorts >> 8) & 255, tb = shorts & 255;
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], gc = d[i + 1], b = d[i + 2];
+    const lum = (r + gc + b) / 3;
+    const sat = Math.max(r, gc, b) - Math.min(r, gc, b);
+    const skin = sat > 22 && r > gc + 14 && r > b + 28 && r > 130 && gc > 80 && lum > 100 && lum < 225;
+    const hair = !skin && r > b + 12 && gc + 6 > b && r < 170 && b < 115 && lum < 150 && lum > 20 && sat > 12;
+    const rust = r > 120 && r > gc + 35 && r > b + 45 && lum < 160;
+    if (skin || hair || rust) continue;
+    const light = lum > 105;
+    const cr = light ? sr : tr, cg = light ? sg : tg, cb = light ? sb : tb;
+    const shade = light ? 0.78 + 0.35 * (lum / 255) : 0.5 + 0.65 * (lum / 150);
+    d[i] = Math.min(255, cr * shade);
+    d[i + 1] = Math.min(255, cg * shade);
+    d[i + 2] = Math.min(255, cb * shade);
   }
-  g.putImageData(o, 0, 0);
-  return c;
+  g.putImageData(img, 0, 0);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.flipY = false;
+  tex.anisotropy = 8;
+  tex.needsUpdate = true;
+  return tex;
 }
-function textureMaps() {
-  if (MAPS || typeof document === 'undefined') return MAPS;
-  const skinH = canvasTex(256, 256, (g, w, h) => {
-    g.fillStyle = '#808080'; g.fillRect(0, 0, w, h);
-    for (let i = 0; i < 6000; i++) {
-      g.fillStyle = `rgba(0,0,0,${0.15 + Math.random() * 0.35})`;
-      g.fillRect(Math.random() * w, Math.random() * h, 1, 1 + Math.random() * 2);
-    }
-    for (let i = 0; i < 80; i++) {
-      g.strokeStyle = `rgba(255,255,255,${0.05 + Math.random() * 0.08})`;
-      g.beginPath();
-      g.moveTo(Math.random() * w, 0);
-      g.lineTo(Math.random() * w, h);
-      g.stroke();
-    }
+
+function teamMaterial(source, palette) {
+  const key = palette.cloth;
+  if (!MAPS[key]) MAPS[key] = recolorMap(source.map.image, palette);
+  return new THREE.MeshPhysicalMaterial({
+    map: MAPS[key],
+    normalMap: source.normalMap || null,
+    normalScale: source.normalScale ? source.normalScale.clone() : new THREE.Vector2(1, 1),
+    roughnessMap: source.roughnessMap || null,
+    metalnessMap: source.metalnessMap || null,
+    roughness: 0.62,
+    metalness: 0.02,
+    sheen: 0.28,
+    sheenColor: new THREE.Color(0xffd8c8),
+    sheenRoughness: 0.55,
+    clearcoat: 0.06,
+    clearcoatRoughness: 0.55,
   });
-  const clothH = canvasTex(256, 256, (g, w, h) => {
-    g.fillStyle = '#808080'; g.fillRect(0, 0, w, h);
-    g.strokeStyle = 'rgba(40,40,40,.55)';
-    for (let x = 0; x < w; x += 3) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); }
-    g.strokeStyle = 'rgba(220,220,220,.35)';
-    for (let y = 0; y < h; y += 3) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
-  });
-  const skinN = new THREE.CanvasTexture(heightToNormal(skinH.image, 2.2));
-  const clothN = new THREE.CanvasTexture(heightToNormal(clothH.image, 3.2));
-  for (const t of [skinN, clothN]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; }
-  const skinR = canvasTex(256, 256, (g, w, h) => {
-    g.fillStyle = '#9a9a9a'; g.fillRect(0, 0, w, h);
-    for (let i = 0; i < 4000; i++) {
-      g.fillStyle = Math.random() < 0.5 ? '#b8b8b8' : '#6e6e6e';
-      g.fillRect(Math.random() * w, Math.random() * h, 2, 2);
+}
+
+function buildProbes(mesh) {
+  const pos = mesh.geometry.attributes.position;
+  const pick = (pred, cap) => {
+    const out = [];
+    for (let i = 0; i < pos.count; i++) {
+      const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
+      if (pred(x, y, z)) out.push(i);
+      if (out.length >= cap) break;
     }
-  });
-  MAPS = { skinN, clothN, skinR };
-  return MAPS;
+    return out;
+  };
+  const probes = {
+    soleL: pick((x, y) => x > 0.04 && y < 0.045, 80),
+    soleR: pick((x, y) => x < -0.04 && y < 0.045, 80),
+    kneelL: pick((x, y, z) => x > 0.06 && y > 0.42 && y < 0.58 && z > 0.04, 60),
+    kneelR: pick((x, y, z) => x < -0.06 && y > 0.42 && y < 0.58 && z > 0.04, 60),
+    palmL: pick((x, y, z) => x > 0.42 && y > 0.9 && y < 1.15 && z > -0.02 && z < 0.12, 50),
+    palmR: pick((x, y, z) => x < -0.42 && y > 0.9 && y < 1.15 && z > -0.02 && z < 0.12, 50),
+    seat: pick((x, y, z) => Math.abs(x) < 0.14 && y > 0.88 && y < 1.08 && z < -0.04, 60),
+    headBack: pick((x, y, z) => Math.abs(x) < 0.1 && y > 1.62 && z < -0.02, 40),
+    scapL: pick((x, y, z) => x > 0.05 && x < 0.22 && y > 1.35 && y < 1.55 && z < -0.02, 30),
+    scapR: pick((x, y, z) => x < -0.05 && x > -0.22 && y > 1.35 && y < 1.55 && z < -0.02, 30),
+    hull: pick((x, y) => y < 1.7 && (Math.abs(x) + y) % 0.17 < 0.012, 220),
+  };
+  return probes;
+}
+
+export async function preloadFigure() {
+  if (TEMPLATE) return TEMPLATE;
+  const gltf = await new GLTFLoader().loadAsync(new URL('./athlete.glb', import.meta.url).href);
+  const arm = gltf.scene;
+  const armature = arm.getObjectByName('Armature') || arm;
+  armature.scale.set(1, 1, 1);
+  arm.traverse((o) => { if (o.isBone) o.position.multiplyScalar(0.01); });
+  arm.updateMatrixWorld(true);
+  let mesh = null;
+  arm.traverse((o) => { if (o.isSkinnedMesh && !mesh) mesh = o; });
+  mesh.skeleton.calculateInverses();
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  mesh.frustumCulled = false;
+  const rests = {};
+  arm.traverse((o) => { if (o.isBone) rests[o.name] = o.quaternion.clone(); });
+  TEMPLATE = { arm, mesh, rests, probes: buildProbes(mesh), sourceMat: mesh.material };
+  return TEMPLATE;
+}
+
+const _q = new THREE.Quaternion();
+const _q2 = new THREE.Quaternion();
+const _e = new THREE.Euler(0, 0, 0, 'YXZ');
+const _v = new THREE.Vector3();
+const _axis = new THREE.Vector3();
+
+function limbDir(side, flexDeg, abdDeg) {
+  const f = flexDeg * DEG;
+  const a = abdDeg * DEG * side;
+  const y = -Math.cos(f);
+  const z = Math.sin(f);
+  const c = Math.cos(a);
+  const s = Math.sin(a);
+  return new THREE.Vector3(-y * s, y * c, z).normalize();
+}
+
+function channel(body, id, part, sink) {
+  return clampChannel(id, part, body.joints?.[id]?.[part] || 0, sink);
 }
 
 /**
  * @param {{ id: string, palette: keyof PALETTES }} opts
  */
 export function createAvatar(opts) {
+  if (!TEMPLATE) throw new Error('preloadFigure() before createAvatar');
   const palette = PALETTES[opts.palette];
-  const maps = textureMaps() || {};
-  const template = getFigureTemplate();
-  const skinMat = new THREE.MeshPhysicalMaterial({
-    color: palette.skin,
-    roughness: 0.42,
-    metalness: 0,
-    roughnessMap: maps.skinR || null,
-    normalMap: maps.skinN || null,
-    normalScale: new THREE.Vector2(0.55, 0.55),
-    sheen: 0.5,
-    sheenColor: new THREE.Color(0xffb394),
-    sheenRoughness: 0.48,
-    clearcoat: 0.14,
-    clearcoatRoughness: 0.48,
-    specularIntensity: 0.42,
-    specularColor: new THREE.Color(0xffe0d0),
-  });
-  const headMat = skinMat.clone();
-  headMat.vertexColors = true;
-  const clothMat = new THREE.MeshPhysicalMaterial({
-    color: palette.cloth,
-    roughness: 0.72,
-    metalness: 0,
-    roughnessMap: maps.skinR || null,
-    normalMap: maps.clothN || null,
-    normalScale: new THREE.Vector2(0.85, 0.85),
-    sheen: 0.42,
-    sheenColor: new THREE.Color(0xffffff),
-    sheenRoughness: 0.62,
-    clearcoat: 0.06,
-    clearcoatRoughness: 0.7,
-    vertexColors: true,
-    polygonOffset: true,
-    polygonOffsetFactor: -1,
-    polygonOffsetUnits: -1,
-  });
-  const hairMat = new THREE.MeshPhysicalMaterial({
-    color: palette.hair,
-    roughness: 0.48,
-    metalness: 0.02,
-    sheen: 0.55,
-    sheenColor: new THREE.Color(0xc8b8a4),
-    sheenRoughness: 0.35,
-    clearcoat: 0.18,
-    clearcoatRoughness: 0.4,
-  });
-  const sclera = new THREE.MeshPhysicalMaterial({ color: 0xf3efe8, roughness: 0.28, clearcoat: 0.4, clearcoatRoughness: 0.2, sheen: 0.15, sheenColor: new THREE.Color(0xffffff) });
-  const iris = new THREE.MeshPhysicalMaterial({ color: opts.palette === 'blue' ? 0x3d4f38 : 0x4a3428, roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.15 });
-  const pupil = new THREE.MeshPhysicalMaterial({ color: 0x0c0b0a, roughness: 0.4 });
-  const cornea = new THREE.MeshPhysicalMaterial({
-    color: 0xffffff, roughness: 0.02, transmission: 0.85, thickness: 0.15,
-    transparent: true, opacity: 1, clearcoat: 1, clearcoatRoughness: 0.02, ior: 1.38,
-  });
-
-  const root = new THREE.Group();
-  root.name = opts.id;
-  root.rotation.order = 'YXZ';
-
-  const bones = {};
-  const boneList = [];
-  let pelvis = null;
-  for (const [name, par, x, y, z] of template.hierarchy) {
-    const b = new THREE.Bone();
-    b.name = name;
-    b.position.set(x, y, z);
-    b.rotation.order = 'YXZ';
-    if (par) bones[par].add(b);
-    else pelvis = b;
-    bones[name] = b;
-    boneList.push(b);
-  }
-
-  const skinMesh = new THREE.SkinnedMesh(template.skinGeo, skinMat);
-  const clothMesh = new THREE.SkinnedMesh(template.clothGeo, clothMat);
-  const headMesh = new THREE.SkinnedMesh(template.headGeo, headMat);
-  const hairMesh = template.hairGeo ? new THREE.SkinnedMesh(template.hairGeo, hairMat) : null;
-  for (const m of [skinMesh, clothMesh, headMesh, hairMesh]) {
-    if (!m) continue;
-    m.castShadow = true;
-    m.receiveShadow = true;
-    m.frustumCulled = false;
-    root.add(m);
-  }
-  skinMesh.add(pelvis);
-  // Match the sculpted A-pose before the bind inverses are captured.
-  bones.shoulderL.rotation.z = -BIND_ABD * DEG;
-  bones.shoulderR.rotation.z = BIND_ABD * DEG;
-  const skeleton = new THREE.Skeleton(boneList);
-  root.updateMatrixWorld(true);
-  skinMesh.bind(skeleton);
-  for (const m of [clothMesh, headMesh, hairMesh]) {
-    if (!m) continue;
-    m.skeleton = skeleton;
-    m.bindMatrix.copy(skinMesh.bindMatrix);
-    m.bindMatrixInverse.copy(skinMesh.bindMatrixInverse);
-  }
-
-  const eyeGeo = new THREE.SphereGeometry(0.0125, 16, 12);
-  const irisGeo = new THREE.SphereGeometry(0.0062, 12, 10);
-  const pupilGeo = new THREE.SphereGeometry(0.003, 10, 8);
-  const corneaGeo = new THREE.SphereGeometry(0.0132, 16, 12);
-  for (const e of template.eyeLocal) {
-    const g = new THREE.Group();
-    g.position.set(e[0], e[1], e[2]);
-    const sc = new THREE.Mesh(eyeGeo, sclera);
-    const ir = new THREE.Mesh(irisGeo, iris); ir.position.z = 0.008;
-    const pu = new THREE.Mesh(pupilGeo, pupil); pu.position.z = 0.01;
-    const co = new THREE.Mesh(corneaGeo, cornea); co.position.z = 0.001;
-    for (const m of [sc, ir, pu, co]) { m.castShadow = false; m.receiveShadow = false; g.add(m); }
-    bones.head.add(g);
-  }
-  const browMat = new THREE.MeshPhysicalMaterial({ color: palette.hair, roughness: 0.7 });
-  for (const s of [-1, 1]) {
-    const brow = new THREE.Mesh(new THREE.BoxGeometry(0.028, 0.005, 0.008), browMat);
-    brow.position.set(s * 0.032, template.eyeLocal[0][1] + 0.018, template.eyeLocal[0][2] + 0.006);
-    brow.rotation.z = s * -0.25;
-    bones.head.add(brow);
-  }
-
+  const root = cloneSkeleton(TEMPLATE.arm);
+  root.traverse((o) => { o.castShadow = true; o.receiveShadow = true; if (o.isSkinnedMesh) o.frustumCulled = false; });
+  let mesh = null;
+  root.traverse((o) => { if (o.isSkinnedMesh && !mesh) mesh = o; });
+  mesh.material = teamMaterial(TEMPLATE.sourceMat, palette);
+  const byName = {};
+  root.traverse((o) => { if (o.isBone) byName[o.name] = o; });
   const poseBones = {};
-  for (const name of Object.keys(SIGN)) poseBones[name] = bones[name];
+  for (const row of [...SPINE, ...BALLS, ...HINGES]) {
+    if (row.id && LIMITS[row.id]) poseBones[row.id] = byName[row.bone];
+  }
+  const rests = TEMPLATE.rests;
 
-  const glows = {};
-  const meshes = [skinMesh, clothMesh, headMesh, hairMesh].filter(Boolean);
+  function aimTo(bone, desiredWorld, twistRad) {
+    const parentQ = bone.parent.getWorldQuaternion(_q);
+    const localDesired = desiredWorld.clone().normalize().applyQuaternion(_q2.copy(parentQ).invert());
+    const rest = rests[bone.name];
+    const restY = new THREE.Vector3(0, 1, 0).applyQuaternion(rest);
+    if (restY.lengthSq() < 1e-8 || localDesired.lengthSq() < 1e-8) return;
+    const swing = new THREE.Quaternion().setFromUnitVectors(restY.normalize(), localDesired.normalize());
+    bone.quaternion.copy(swing).multiply(rest);
+    if (twistRad) bone.quaternion.multiply(_q2.setFromAxisAngle(new THREE.Vector3(0, 1, 0), twistRad));
+  }
+
+  function bendSpine(bone, flex, abd, twist) {
+    _e.set(flex * DEG, twist * DEG, abd * DEG);
+    bone.quaternion.copy(rests[bone.name]).multiply(_q.setFromEuler(_e));
+  }
+
+  function hinge(bone, flexDeg, sign) {
+    const parentQ = bone.parent.getWorldQuaternion(_q);
+    _axis.set(1, 0, 0).applyQuaternion(parentQ).normalize();
+    _v.set(0, 1, 0).applyQuaternion(parentQ).normalize();
+    _v.applyAxisAngle(_axis, flexDeg * DEG * sign);
+    aimTo(bone, _v, 0);
+  }
 
   const clamps = [];
-  const v = new THREE.Vector3();
-  function curlFingers(body) {
-    for (const side of ['L', 'R']) {
-      const flex = (body.joints?.['hand' + side]?.flex || 0) * DEG;
-      for (let i = 0; i < 4; i++) bones[`f${side}${i}`].rotation.x = -flex * 0.85;
-      const thumb = bones['thumb' + side];
-      const sign = side === 'L' ? 1 : -1;
-      thumb.rotation.z = sign * flex * 0.35;
-      thumb.rotation.x = -flex * 0.45;
-    }
-  }
+  const probeV = new THREE.Vector3();
 
   function probeMin(id) {
-    const head = id === 'headBack';
-    const indices = template.probes[id];
-    const mesh = head ? headMesh : skinMesh;
-    if (!indices || !indices.length || !mesh) return null;
+    const indices = TEMPLATE.probes[id];
+    if (!indices || !indices.length) return null;
     let min = Infinity;
-    const step = indices.length > 400 ? 3 : 1;
+    const step = indices.length > 120 ? 2 : 1;
     for (let n = 0; n < indices.length; n += step) {
-      mesh.getVertexPosition(indices[n], v);
-      mesh.localToWorld(v);
-      if (v.y < min) min = v.y;
+      mesh.getVertexPosition(indices[n], probeV);
+      mesh.localToWorld(probeV);
+      if (probeV.y < min) min = probeV.y;
     }
     return min;
-  }
-
-  function syncSkeleton() {
-    root.updateMatrixWorld(true);
   }
 
   function apply(body) {
     clamps.length = 0;
     root.position.set(body.x || 0, 0, body.z || 0);
     root.rotation.set(0, (body.yaw || 0) * DEG, 0);
-    for (const name of Object.keys(poseBones)) {
-      const src = body.joints?.[name] || {};
-      const sign = SIGN[name];
-      const flex = clampChannel(name, 'flex', src.flex || 0, clamps);
-      const abd = clampChannel(name, 'abd', src.abd || 0, clamps);
-      const twist = clampChannel(name, 'twist', src.twist || 0, clamps);
-      const b = poseBones[name];
-      b.rotation.order = 'YXZ';
-      b.rotation.y = twist * sign.t * DEG;
-      b.rotation.x = flex * sign.f * DEG;
-      b.rotation.z = abd * sign.a * DEG;
+    for (const name of Object.keys(rests)) {
+      const b = byName[name];
+      if (b) b.quaternion.copy(rests[name]);
     }
-    curlFingers(body);
+    root.updateMatrixWorld(true);
+
+    const posed = {};
+    for (const row of SPINE) {
+      const src = row.drive || row.id;
+      const scale = row.scale || 1;
+      const flex = channel(body, src, 'flex', row.drive ? null : clamps) * scale;
+      const abd = channel(body, src, 'abd', row.drive ? null : clamps) * scale;
+      const twist = channel(body, src, 'twist', row.drive ? null : clamps) * scale;
+      posed[row.bone] = { flex, abd, twist };
+      bendSpine(byName[row.bone], flex, abd, twist);
+    }
+    root.updateMatrixWorld(true);
+
+    const pel = posed.Hips;
+    const chestFlex = pel.flex + posed.Spine02.flex + (posed.Spine01?.flex || 0) + posed.Spine.flex;
+    const chestTwist = pel.twist + posed.Spine02.twist + posed.Spine.twist;
+    const frames = {
+      pelvis: new THREE.Quaternion().setFromEuler(new THREE.Euler(pel.flex * DEG, pel.twist * DEG, pel.abd * DEG, 'YXZ')),
+      chest: new THREE.Quaternion().setFromEuler(new THREE.Euler(chestFlex * DEG, chestTwist * DEG, 0, 'YXZ')),
+    };
+    const yawQ = root.getWorldQuaternion(new THREE.Quaternion());
+    frames.pelvis.premultiply(yawQ);
+    frames.chest.premultiply(yawQ);
+
+    for (const row of BALLS) {
+      const flex = channel(body, row.id, 'flex', clamps);
+      const abd = channel(body, row.id, 'abd', clamps);
+      const twist = channel(body, row.id, 'twist', clamps);
+      const dir = limbDir(row.side, flex, abd).applyQuaternion(frames[row.frame]);
+      aimTo(byName[row.bone], dir, twist * DEG * row.side);
+      root.updateMatrixWorld(true);
+    }
+    for (const row of HINGES) {
+      const flex = channel(body, row.id, 'flex', clamps);
+      hinge(byName[row.bone], flex, row.sign);
+      root.updateMatrixWorld(true);
+    }
+
     root.position.y = 0;
-    syncSkeleton();
+    root.updateMatrixWorld(true);
     let shift = -Infinity;
     const contacts = body.contacts?.length ? body.contacts : [{ id: 'soleL', y: 0.02 }, { id: 'soleR', y: 0.02 }];
     for (const c of contacts) {
-      const y = probeMin(c.id);
+      const id = typeof c === 'string' ? c : c.id;
+      const y = probeMin(id);
       if (y == null || !Number.isFinite(y)) continue;
-      const need = (c.y ?? 0.02) - y;
+      const need = ((typeof c === 'string' ? 0.02 : c.y) ?? 0.02) - y;
       if (need > shift) shift = need;
     }
     if (shift === -Infinity) shift = 0;
     root.position.y = shift;
-    syncSkeleton();
+    root.updateMatrixWorld(true);
     let low = Infinity;
     for (const id of ['hull', 'soleL', 'soleR', 'palmL', 'palmR', 'kneelL', 'kneelR']) {
       const y = probeMin(id);
@@ -362,35 +333,35 @@ export function createAvatar(opts) {
     }
     if (low < 0.006) {
       root.position.y += 0.006 - low;
-      syncSkeleton();
+      root.updateMatrixWorld(true);
     }
     return clamps;
   }
 
   function bounds() {
     const box = new THREE.Box3();
-    for (const id of ['hull', 'soleL', 'soleR', 'headBack']) {
-      const indices = template.probes[id];
-      const mesh = id === 'headBack' ? headMesh : skinMesh;
-      if (!indices || !mesh) continue;
-      const step = Math.max(1, Math.floor(indices.length / 80));
+    for (const id of ['hull', 'soleL', 'headBack']) {
+      const indices = TEMPLATE.probes[id];
+      if (!indices) continue;
+      const step = Math.max(1, Math.floor(indices.length / 40));
       for (let n = 0; n < indices.length; n += step) {
-        mesh.getVertexPosition(indices[n], v);
-        mesh.localToWorld(v);
-        box.expandByPoint(v);
+        mesh.getVertexPosition(indices[n], probeV);
+        mesh.localToWorld(probeV);
+        box.expandByPoint(probeV);
       }
     }
     return box;
   }
 
+  const glows = {};
   function setHighlight(boneName, hex) {
-    const bone = bones[boneName];
+    const bone = poseBones[boneName];
     if (!bone) return;
     let g = glows[boneName];
     if (!g) {
       g = new THREE.Mesh(
-        new THREE.TorusGeometry(0.055, 0.008, 8, 16),
-        new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85, depthTest: false }),
+        new THREE.TorusGeometry(0.06, 0.008, 8, 18),
+        new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.9, depthTest: false }),
       );
       g.renderOrder = 2;
       bone.add(g);
@@ -404,7 +375,7 @@ export function createAvatar(opts) {
   }
 
   return {
-    id: opts.id, root, bones: poseBones, markers: {}, meshes, apply, bounds,
+    id: opts.id, root, bones: poseBones, markers: {}, meshes: [mesh], apply, bounds,
     setHighlight, clearHighlights, clamps,
     markerWorld: () => null,
   };

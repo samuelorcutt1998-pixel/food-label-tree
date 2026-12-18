@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { createAvatar } from './rig.js';
+import { preloadFigure, createAvatar } from './rig.js';
 import { OPEN_ROLES, materializeWho, colorize, pairWho } from './poses.js';
 import {
   FAMILIES, POSITIONS, MOVES, STEP_T, STEP_NAMES,
@@ -32,6 +32,7 @@ const state = {
   rolesAtFocus: { ...OPEN_ROLES },
 };
 
+await preloadFigure();
 const avatars = {
   blue: createAvatar({ id: 'blue', palette: 'blue' }),
   red: createAvatar({ id: 'red', palette: 'red' }),
