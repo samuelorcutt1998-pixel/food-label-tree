@@ -6,7 +6,7 @@
 
 import * as THREE from 'three';
 import RAPIER from './rapier/rapier.es.js';
-import { fittedVolumes } from './collide.js';
+import { fittedVolumes, measureOverlap } from './collide.js';
 
 const GROUP_MAT = 0x0001;
 const GROUP_BLUE = 0x0002;
@@ -70,6 +70,8 @@ export async function initPhysics() {
   ready = RAPIER.init().then(() => {
     world = new RAPIER.World({ x: 0, y: -9.81, z: 0 });
     world.timestep = 1 / 60;
+    world.numSolverIterations = 16;
+    world.numInternalPgsIterations = 2;
     const mat = RAPIER.ColliderDesc.cuboid(6, 0.04, 6)
       .setTranslation(0, -0.04, 0)
       .setFriction(0.9)
@@ -103,8 +105,8 @@ function capsuleCollider(avatar, spec, fit) {
   const b = avatar.skeleton[spec.b].getWorldPosition(new THREE.Vector3());
   const bone = avatar.skeleton[spec.a];
   const len = Math.max(0.04, a.distanceTo(b));
-  const radius = Math.max(0.03, fit * 0.92);
-  const half = Math.max(0.015, len * 0.5 - radius * 0.35);
+  const radius = Math.max(0.03, fit);
+  const half = Math.max(0.015, len * 0.5 - radius * 0.15);
   const mid = a.clone().add(b).multiplyScalar(0.5);
   const localMid = bone.worldToLocal(mid.clone());
   const dir = b.clone().sub(a).normalize();
@@ -133,20 +135,34 @@ function makeAthlete(avatar, membership) {
       .setCanSleep(false)
       .enabledRotations(true, true, true);
     const body = world.createRigidBody(desc);
-    body.enableCcd(false);
+    body.enableCcd(true);
     bodies[seg.name] = body;
 
     if (BOX_OF[seg.name]) {
       const box = fit.boxes[BOX_OF[seg.name]];
-      const c = RAPIER.ColliderDesc.cuboid(box.half[0] * 0.96, box.half[1] * 0.96, box.half[2] * 0.96);
+      const c = RAPIER.ColliderDesc.cuboid(box.half[0], box.half[1], box.half[2]);
       c.setTranslation(box.center[0], box.center[1], box.center[2]);
       addCollider(body, c, membership);
+      if (seg.name === 'head') {
+        addCollider(body, capsuleCollider(avatar, { a: 'Head', b: 'neck' }, fit.capsules.neck), membership);
+      }
     } else if (CAPSULE_OF[seg.name]) {
       const spec = CAPSULE_OF[seg.name];
       addCollider(body, capsuleCollider(avatar, spec, fit.capsules[spec.fit]), membership);
+      if (seg.name === 'footL' || seg.name === 'footR') {
+        const toe = seg.name === 'footL' ? 'toeL' : 'toeR';
+        const sph = fit.spheres[toe];
+        const c = RAPIER.ColliderDesc.ball(Math.max(0.025, sph.r));
+        const toeBone = avatar.skeleton[toe === 'toeL' ? 'LeftToeBase' : 'RightToeBase'];
+        const local = new THREE.Vector3(sph.local[0], sph.local[1], sph.local[2]);
+        toeBone.localToWorld(local);
+        avatar.skeleton[seg.bone].worldToLocal(local);
+        c.setTranslation(local.x, local.y, local.z);
+        addCollider(body, c, membership);
+      }
     } else if (seg.name === 'handL' || seg.name === 'handR') {
       const sph = fit.spheres[seg.name];
-      const c = RAPIER.ColliderDesc.ball(Math.max(0.03, sph.r * 0.85));
+      const c = RAPIER.ColliderDesc.ball(Math.max(0.03, sph.r));
       c.setTranslation(sph.local[0], sph.local[1], sph.local[2]);
       addCollider(body, c, membership);
     }
@@ -203,7 +219,7 @@ function teleport(athlete) {
   }
 }
 
-function applyDrives(athlete) {
+function applyDrives(athlete, scale = 1) {
   for (const seg of SEGMENTS) {
     const body = athlete.bodies[seg.name];
     body.resetForces(false);
@@ -219,39 +235,38 @@ function applyDrives(athlete) {
     const s = Math.sqrt(Math.max(0, 1 - w * w));
     if (s > 1e-5 && angle > 1e-4) _axis.set(_qe.x / s, _qe.y / s, _qe.z / s);
     else _axis.set(0, 0, 0);
-    const spin = Math.min(5, angle * 7);
+    // Velocity targets stay capped so a contact impulse can still stop a limb
+    // instead of the drive forcing the authored pose through the other body.
+    const spin = Math.min(5, angle * 7) * scale;
     body.setAngvel({ x: _axis.x * spin, y: _axis.y * spin, z: _axis.z * spin }, true);
     const p = body.translation();
     const maxV = 2.2;
     body.setLinvel({
-      x: Math.max(-maxV, Math.min(maxV, (t.px - p.x) * 7)),
-      y: Math.max(-maxV, Math.min(maxV, (t.py - p.y) * 7)),
-      z: Math.max(-maxV, Math.min(maxV, (t.pz - p.z) * 7)),
+      x: Math.max(-maxV, Math.min(maxV, (t.px - p.x) * 7)) * scale,
+      y: Math.max(-maxV, Math.min(maxV, (t.py - p.y) * 7)) * scale,
+      z: Math.max(-maxV, Math.min(maxV, (t.pz - p.z) * 7)) * scale,
     }, true);
   }
 }
 
-function setBoneWorldQuaternion(bone, worldQ) {
+function setBoneWorld(bone, worldPos, worldQ) {
   bone.parent.updateWorldMatrix(true, false);
   bone.parent.getWorldQuaternion(_qa);
   bone.quaternion.copy(_qa.invert()).multiply(worldQ);
+  _va.copy(worldPos);
+  bone.parent.worldToLocal(_va);
+  bone.position.copy(_va);
 }
 
 function syncSkeleton(athlete) {
   const avatar = athlete.avatar;
-  const pelvis = athlete.bodies.pelvis;
-  const p = pelvis.translation();
-  avatar.skeleton.Hips.updateWorldMatrix(true, false);
-  avatar.skeleton.Hips.getWorldPosition(_va);
-  avatar.root.position.x += p.x - _va.x;
-  avatar.root.position.y += p.y - _va.y;
-  avatar.root.position.z += p.z - _va.z;
-  avatar.root.updateMatrixWorld(true);
-
   for (const seg of SEGMENTS) {
-    const r = athlete.bodies[seg.name].rotation();
+    const body = athlete.bodies[seg.name];
+    const p = body.translation();
+    const r = body.rotation();
+    _vb.set(p.x, p.y, p.z);
     _qb.set(r.x, r.y, r.z, r.w);
-    setBoneWorldQuaternion(avatar.skeleton[seg.bone], _qb);
+    setBoneWorld(avatar.skeleton[seg.bone], _vb, _qb);
     avatar.skeleton[seg.bone].updateWorldMatrix(false, true);
   }
   avatar.root.updateMatrixWorld(true);
@@ -271,6 +286,12 @@ export function drivePair(pair, { reset = false, steps = 8 } = {}) {
   if (reset) {
     teleport(pair.blue);
     teleport(pair.red);
+    // Clear contact warm-start from the previous pose before driving this one.
+    for (let i = 0; i < 3; i++) {
+      applyDrives(pair.blue, 0);
+      applyDrives(pair.red, 0);
+      world.step();
+    }
   }
   const n = Math.max(0, steps);
   for (let i = 0; i < n; i++) {
@@ -278,8 +299,103 @@ export function drivePair(pair, { reset = false, steps = 8 } = {}) {
     applyDrives(pair.red);
     world.step();
   }
+  // Contact settle: keep solving after the pose drive so residual
+  // penetration is pushed out instead of held by the target velocity.
+  for (let i = 0; i < 6; i++) {
+    applyDrives(pair.blue);
+    applyDrives(pair.red);
+    world.step();
+  }
+  for (let i = 0; i < 48; i++) {
+    syncSkeleton(pair.blue);
+    syncSkeleton(pair.red);
+    if (measureOverlap(pair.blue.avatar, pair.red.avatar).maxPen <= 0.006) break;
+    // Drop the pose drive so contact impulses can finish the separation.
+    applyDrives(pair.blue, 0);
+    applyDrives(pair.red, 0);
+    world.step();
+  }
+  for (let i = 0; i < 12; i++) {
+    syncSkeleton(pair.blue);
+    syncSkeleton(pair.red);
+    const before = measureOverlap(pair.blue.avatar, pair.red.avatar).maxPen;
+    if (before <= 0.006) break;
+    const saved = snapshot(pair);
+    let best = before;
+    let bestSnap = null;
+    for (const mode of ['apart', 'together', 'lift-blue', 'lift-red']) {
+      restore(pair, saved);
+      separateBodies(pair, before + 0.008, mode);
+      applyDrives(pair.blue, 0);
+      applyDrives(pair.red, 0);
+      world.step();
+      syncSkeleton(pair.blue);
+      syncSkeleton(pair.red);
+      const after = measureOverlap(pair.blue.avatar, pair.red.avatar).maxPen;
+      if (after < best) {
+        best = after;
+        bestSnap = snapshot(pair);
+      }
+    }
+    if (!bestSnap) {
+      restore(pair, saved);
+      break;
+    }
+    restore(pair, bestSnap);
+  }
   syncSkeleton(pair.blue);
   syncSkeleton(pair.red);
+}
+
+function snapshot(pair) {
+  const out = [];
+  for (const athlete of [pair.blue, pair.red]) {
+    for (const seg of SEGMENTS) {
+      const body = athlete.bodies[seg.name];
+      const p = body.translation();
+      const r = body.rotation();
+      out.push({ body, p: { x: p.x, y: p.y, z: p.z }, r: { x: r.x, y: r.y, z: r.z, w: r.w } });
+    }
+  }
+  return out;
+}
+
+function restore(pair, saved) {
+  for (const item of saved) {
+    item.body.setTranslation(item.p, true);
+    item.body.setRotation(item.r, true);
+    item.body.setLinvel({ x: 0, y: 0, z: 0 }, true);
+    item.body.setAngvel({ x: 0, y: 0, z: 0 }, true);
+  }
+}
+
+function separateBodies(pair, distance, mode = 'apart') {
+  const a = pair.blue.bodies.pelvis.translation();
+  const b = pair.red.bodies.pelvis.translation();
+  let dx = b.x - a.x;
+  let dz = b.z - a.z;
+  const len = Math.hypot(dx, dz);
+  const shift = (athlete, sx, sy, sz) => {
+    for (const seg of SEGMENTS) {
+      const body = athlete.bodies[seg.name];
+      const p = body.translation();
+      body.setTranslation({ x: p.x + sx, y: p.y + sy, z: p.z + sz }, true);
+    }
+  };
+  // Stacked pins have almost no horizontal hip separation. Pushing along a
+  // tiny xz vector throws the top athlete through the bottom one.
+  if (mode === 'lift-blue') { shift(pair.blue, 0, distance, 0); return; }
+  if (mode === 'lift-red') { shift(pair.red, 0, distance, 0); return; }
+  if (len < 0.18) {
+    const top = a.y >= b.y ? pair.blue : pair.red;
+    shift(top, 0, distance, 0);
+    return;
+  }
+  dx /= len;
+  dz /= len;
+  const sign = mode === 'together' ? -1 : 1;
+  shift(pair.blue, -dx * distance * 0.5 * sign, 0, -dz * distance * 0.5 * sign);
+  shift(pair.red, dx * distance * 0.5 * sign, 0, dz * distance * 0.5 * sign);
 }
 
 export function physicsReady() {

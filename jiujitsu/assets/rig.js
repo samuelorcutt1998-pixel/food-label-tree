@@ -317,7 +317,12 @@ export async function preloadFigure() {
   mesh.receiveShadow = true;
   mesh.frustumCulled = false;
   const rests = {};
-  arm.traverse((o) => { if (o.isBone) rests[o.name] = o.quaternion.clone(); });
+  const restPos = {};
+  arm.traverse((o) => {
+    if (!o.isBone) return;
+    rests[o.name] = o.quaternion.clone();
+    restPos[o.name] = o.position.clone();
+  });
   const probes = buildProbes(mesh);
   const pos = mesh.geometry.attributes.position;
   const splitSole = (indices) => {
@@ -329,7 +334,7 @@ export async function preloadFigure() {
     };
   };
   TEMPLATE = {
-    arm, mesh, rests, probes, sourceMat: mesh.material,
+    arm, mesh, rests, restPos, probes, sourceMat: mesh.material,
     soleSplit: { soleL: splitSole(probes.soleL), soleR: splitSole(probes.soleR) },
     clothMask: buildClothMask(mesh),
   };
@@ -553,7 +558,9 @@ export function createAvatar(opts) {
     root.rotation.set(0, (body.yaw || 0) * DEG, 0);
     for (const name of Object.keys(rests)) {
       const b = byName[name];
-      if (b) b.quaternion.copy(rests[name]);
+      if (!b) continue;
+      b.quaternion.copy(rests[name]);
+      if (TEMPLATE.restPos[name]) b.position.copy(TEMPLATE.restPos[name]);
     }
     root.updateMatrixWorld(true);
 

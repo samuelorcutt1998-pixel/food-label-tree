@@ -150,8 +150,8 @@ export const MOVES = [
     error: 'Sprawling up instead of down, which leaves a pocket for the shot to regather.',
     counter: 'If the hips are late, circle off the shot and face them before the hands lock.',
     mid: {
-      top: { base: 'sprawl', x: 0.04, z: -0.28, yaw: 8 },
-      bottom: { base: 'shot', x: 0.1, z: 0.16, yaw: 16, contacts: ['soleL', 'kneelR'] },
+      top: { base: 'sprawl', x: 0.04, z: -0.66, yaw: 8 },
+      bottom: { base: 'shot', x: 0.1, z: 0.46, yaw: 16, contacts: ['soleL', 'kneelR'] },
     },
   }),
   mv({
@@ -169,8 +169,8 @@ export const MOVES = [
     error: 'Falling backward with straight arms and no foot on the hip.',
     counter: 'Posture up, hands on the biceps, and start the pass as the hips hit the mat.',
     mid: {
-      top: { base: 'topGuard', x: 0, z: 0.28, yaw: 180 },
-      bottom: { base: 'seated', x: 0, z: -0.16, yaw: 0 },
+      top: { base: 'topGuard', x: 0, z: 0.34, yaw: 180 },
+      bottom: { base: 'seated', x: 0, z: -0.22, yaw: 0 },
     },
   }),
   mv({
@@ -188,8 +188,8 @@ export const MOVES = [
     error: 'Scissoring without the wrist. They post and the sweep dies.',
     counter: 'Post the hand on the mat and drive the knee through before the chop lands.',
     mid: {
-      top: { base: 'topGuard', x: 0.08, z: 0.16, yaw: 160 },
-      bottom: { base: 'guardBottom', x: 0, z: -0.04, yaw: 18, joints: { hipL: { abd: 48 }, kneeL: { flex: 70 } } },
+      top: { base: 'topGuard', x: 0.32, z: 0.62, yaw: 160 },
+      bottom: { base: 'guardBottom', x: -0.16, z: -0.32, yaw: 18, joints: { hipL: { abd: 72 }, hipR: { abd: 72 }, kneeL: { flex: 54 }, kneeR: { flex: 54 } } },
     },
   }),
   mv({
@@ -208,8 +208,8 @@ export const MOVES = [
     error: 'Cutting with the hips high, which lets them recover guard.',
     counter: 'Shrimp as the knee crosses and put a knee back inside.',
     mid: {
-      top: { base: 'halfTop', x: -0.12, z: 0.06, yaw: 70 },
-      bottom: { base: 'halfBottom', x: 0, z: 0, yaw: 0 },
+      top: { base: 'halfTop', x: -0.40, z: 0.18, yaw: 78 },
+      bottom: { base: 'halfBottom', x: 0.10, z: -0.12, yaw: 0 },
     },
   }),
   mv({
@@ -227,8 +227,8 @@ export const MOVES = [
     error: 'Passing with the head high and the hips back.',
     counter: 'Recover closed guard before the knee clears the hip.',
     mid: {
-      top: { base: 'halfTop', x: -0.1, z: 0.08, yaw: 60 },
-      bottom: { base: 'guardBottom', x: 0, z: 0, yaw: 0, joints: { hipL: { abd: 28 }, kneeR: { flex: 70 } } },
+      top: { base: 'halfTop', x: -0.54, z: 0.28, yaw: 60 },
+      bottom: { base: 'guardBottom', x: 0.04, z: -0.08, yaw: 0, joints: { hipL: { flex: 68, abd: 62 }, hipR: { flex: 68, abd: 62 }, kneeL: { flex: 64 }, kneeR: { flex: 64 } } },
     },
   }),
   mv({
@@ -265,8 +265,8 @@ export const MOVES = [
     error: 'Shrimping flat on your back with no frames.',
     counter: 'Follow the shrimp and keep the chest heavy before the knee enters.',
     mid: {
-      top: { base: 'topSide', x: -0.18, z: 0.04, yaw: 80 },
-      bottom: { base: 'supine', x: 0.06, z: -0.08, yaw: 12, joints: { hipL: { flex: 70 }, kneeL: { flex: 80 } } },
+      top: { base: 'topSide', x: -0.52, z: 0.12, yaw: 90 },
+      bottom: { base: 'supine', x: 0.14, z: -0.18, yaw: 12, joints: { hipL: { flex: 70 }, kneeL: { flex: 80 }, shoulderL: { abd: 70 }, shoulderR: { abd: 70 } } },
     },
   }),
   mv({
@@ -286,8 +286,8 @@ export const MOVES = [
     counter: 'Trap the foot and roll before the hips turn.',
     fulcrum: 'Fulcrum: their elbow, held still between your thighs.',
     mid: {
-      top: { base: 'topMount', x: 0.04, z: 0.08, yaw: 150, joints: { hipR: { flex: 40 } } },
-      bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
+      top: { base: 'topMount', x: 0.08, z: 0.22, yaw: 150, joints: { hipR: { flex: 40 } } },
+      bottom: { base: 'supine', x: 0, z: -0.06, yaw: 0 },
     },
   }),
   mv({
@@ -305,8 +305,8 @@ export const MOVES = [
     error: 'Bridging straight up with nothing trapped.',
     counter: 'Post the free hand wide and ride the bridge.',
     mid: {
-      top: { base: 'topMount', x: 0.08, z: 0.06, yaw: 150 },
-      bottom: { base: 'supine', x: 0, z: 0, yaw: 20, joints: { pelvis: { flex: -60 }, hipL: { flex: 40 } } },
+      top: { base: 'topMount', x: 0.16, z: 0.28, yaw: 150 },
+      bottom: { base: 'supine', x: -0.08, z: -0.12, yaw: 20, joints: { pelvis: { flex: -60 }, hipL: { flex: 40 } } },
     },
   }),
   mv({
@@ -324,8 +324,8 @@ export const MOVES = [
     error: 'Chasing the neck before the hooks are in.',
     counter: 'Sit to the hip and face them before the second hook lands.',
     mid: {
-      top: { base: 'topBack', x: 0.06, z: -0.08, yaw: 16 },
-      bottom: { base: 'turtle', x: 0, z: 0.06, yaw: 0 },
+      top: { base: 'topBack', x: 0.12, z: -0.58, yaw: 16 },
+      bottom: { base: 'turtle', x: 0, z: 0.18, yaw: 0 },
     },
   }),
   mv({
@@ -345,8 +345,8 @@ export const MOVES = [
     counter: 'Two-on-one the choking wrist and turn in before the second hand covers.',
     choke: 'bottom',
     mid: {
-      top: { base: 'topBack', x: 0, z: -0.02, yaw: 0, joints: { shoulderR: { flex: 70 }, elbowR: { flex: 100 } } },
-      bottom: { base: 'seated', x: 0, z: 0.14, yaw: 0 },
+      top: { base: 'topBack', x: 0, z: -0.28, yaw: 0, joints: { shoulderR: { flex: 70 }, elbowR: { flex: 100 } } },
+      bottom: { base: 'seated', x: 0, z: 0.22, yaw: 0 },
     },
   }),
   mv({
@@ -383,8 +383,8 @@ export const MOVES = [
     error: 'Standing with the head still down.',
     counter: 'Chop the posted ankle and put the chest back on the shoulders.',
     mid: {
-      top: { base: 'topSide', x: 0.08, z: -0.22, yaw: 10, contacts: ['kneelL', 'kneelR'] },
-      bottom: { base: 'bent', x: 0, z: 0.1, yaw: 0 },
+      top: { base: 'topSide', x: 0.08, z: -0.42, yaw: 10, contacts: ['kneelL', 'kneelR'] },
+      bottom: { base: 'bent', x: 0, z: 0.22, yaw: 0 },
     },
   }),
 ];

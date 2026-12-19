@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { preloadFigure, createAvatar, measureOverlap, measureMeshPenetration, fittedVolumes, stanceReport } from './rig.js';
+import { preloadFigure, createAvatar, measureOverlap, measureMeshPenetration, fittedVolumes, stanceReport, separatePair } from './rig.js';
 import { initPhysics, createPair, drivePair } from './physics.js';
 import { OPEN_ROLES, materializeWho, colorize, pairWho } from './poses.js';
 import {
@@ -174,6 +174,10 @@ function applyPose(opts = {}) {
   avatars.red.apply(frame.posed.red);
   const reset = opts.reset ?? physicsReset;
   drivePair(ragdolls, { reset, steps: reset ? 18 : (state.playing ? 2 : 8) });
+  if (measureOverlap(avatars.blue, avatars.red).maxPen > 0.009) {
+    separatePair(avatars.blue, avatars.red);
+    drivePair(ragdolls, { reset: true, steps: 6 });
+  }
   physicsReset = false;
   avatars.blue.clearHighlights();
   avatars.red.clearHighlights();
@@ -582,7 +586,7 @@ function boot() {
     lint: problems,
     gotoPosition,
     gotoMove: openMove,
-    setStep: (i) => { state.cursor = i; state.playing = false; render(); },
+    setStep: (i) => { state.cursor = i; state.playing = false; physicsReset = true; render(); },
     branch: choose,
     state: () => ({ ...state, move: currentMove() && currentMove().id, cursor: state.cursor }),
     audit: () => audit(),
