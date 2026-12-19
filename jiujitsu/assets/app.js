@@ -5,7 +5,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { preloadFigure, createAvatar, separatePair, measureOverlap, measureMeshPenetration, fittedVolumes, stanceReport } from './rig.js';
+import { preloadFigure, createAvatar, measureOverlap, measureMeshPenetration, fittedVolumes, stanceReport } from './rig.js';
+import { initPhysics, createPair, drivePair } from './physics.js';
 import { OPEN_ROLES, materializeWho, colorize, pairWho } from './poses.js';
 import {
   FAMILIES, POSITIONS, MOVES, STEP_T, STEP_NAMES,
@@ -33,10 +34,13 @@ const state = {
 };
 
 await preloadFigure();
+await initPhysics();
 const avatars = {
   blue: createAvatar({ id: 'blue', palette: 'blue' }),
   red: createAvatar({ id: 'red', palette: 'red' }),
 };
+const ragdolls = createPair(avatars.blue, avatars.red);
+let physicsReset = true;
 
 const viewEl = $('canvas-host');
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
@@ -164,11 +168,13 @@ function nearestStep(t) {
   return best;
 }
 
-function applyPose() {
+function applyPose(opts = {}) {
   const frame = poseNow();
   avatars.blue.apply(frame.posed.blue);
   avatars.red.apply(frame.posed.red);
-  separatePair(avatars.blue, avatars.red);
+  const reset = opts.reset ?? physicsReset;
+  drivePair(ragdolls, { reset, steps: reset ? 18 : (state.playing ? 2 : 8) });
+  physicsReset = false;
   avatars.blue.clearHighlights();
   avatars.red.clearHighlights();
   updateOverlay(frame);
@@ -295,6 +301,7 @@ function choose(id) {
   state.view = 'move';
   state.cursor = 0;
   state.playing = true;
+  physicsReset = true;
   render();
 }
 
@@ -304,6 +311,7 @@ function gotoPosition(id, roles) {
   state.view = 'rest';
   state.cursor = 0;
   state.playing = false;
+  physicsReset = true;
   render();
 }
 
@@ -483,7 +491,7 @@ function tick(now) {
       if (state.loop) state.cursor = 0;
       else { state.cursor = STEP_T.length - 1; state.playing = false; }
     }
-    applyPose();
+    applyPose({ reset: false });
     const frame = poseNow();
     renderNotes(frame);
     if (Math.floor(state.cursor) !== tick.step) { tick.step = Math.floor(state.cursor); renderLists(); }
@@ -514,7 +522,7 @@ function bind() {
   };
   $('back').onclick = () => { state.playing = false; state.cursor = Math.max(0, Math.ceil(state.cursor - 1.001)); render(); };
   $('fwd').onclick = () => { state.playing = false; state.cursor = Math.min(STEP_T.length - 1, Math.floor(state.cursor) + 1); render(); };
-  $('scrub').oninput = (e) => { state.playing = false; state.cursor = Number(e.target.value); render(); };
+  $('scrub').oninput = (e) => { state.playing = false; state.cursor = Number(e.target.value); physicsReset = true; render(); };
   $('loop').onclick = () => { state.loop = !state.loop; $('loop').classList.toggle('on', state.loop); };
   document.querySelectorAll('[data-speed]').forEach((b) => {
     b.onclick = () => {
@@ -582,6 +590,7 @@ function boot() {
     scene,
     camera,
     overlap: () => measureOverlap(avatars.blue, avatars.red),
+    settle: () => { physicsReset = true; return applyPose({ reset: true }); },
     meshPen: () => measureMeshPenetration(avatars.blue, avatars.red),
     volumes: () => fittedVolumes(),
     stance: () => ({ blue: stanceReport(avatars.blue), red: stanceReport(avatars.red) }),

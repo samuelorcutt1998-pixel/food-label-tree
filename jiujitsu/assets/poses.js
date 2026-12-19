@@ -266,11 +266,11 @@ export const PAIRS = {
     b: { base: 'stand', x: 0, z: 0.78, yaw: 180 },
   },
   'side-control': {
-    top: { base: 'topSide', x: -0.22, z: 0.02, yaw: 90 },
+    top: { base: 'topSide', x: -0.34, z: 0.02, yaw: 90 },
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   mount: {
-    top: { base: 'topMount', x: 0, z: 0.10, yaw: 180 },
+    top: { base: 'topMount', x: 0, z: 0.08, yaw: 180 },
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   's-mount': {
@@ -282,8 +282,8 @@ export const PAIRS = {
     bottom: { base: 'supine', x: 0, z: 0, yaw: 0 },
   },
   'closed-guard': {
-    top: { base: 'topGuard', x: 0, z: 0.08, yaw: 180 },
-    bottom: { base: 'guardBottom', x: 0, z: -0.02, yaw: 0 },
+    top: { base: 'topGuard', x: 0, z: 0.24, yaw: 180 },
+    bottom: { base: 'guardBottom', x: 0, z: -0.04, yaw: 0 },
   },
   butterfly: {
     top: { base: 'topGuard', x: 0, z: 0.22, yaw: 180 },
@@ -321,12 +321,12 @@ export const PAIRS = {
     bottom: { base: 'frontHeadBottom', x: 0, z: 0.22, yaw: 0 },
   },
   'back-control': {
-    top: { base: 'topBack', x: 0, z: -0.04, yaw: 0 },
-    bottom: { base: 'seated', x: 0, z: 0.16, yaw: 0, joints: { thoracic: { flex: 10 }, lumbar: { flex: 8 } } },
+    top: { base: 'topBack', x: 0, z: -0.26, yaw: 0 },
+    bottom: { base: 'seated', x: 0, z: 0.10, yaw: 0, joints: { thoracic: { flex: 8 }, lumbar: { flex: 6 } } },
   },
   turtle: {
-    top: { base: 'topSide', x: 0, z: -0.32, yaw: 0, contacts: ['kneelL', 'kneelR'] },
-    bottom: { base: 'turtle', x: 0, z: 0.05, yaw: 0 },
+    top: { base: 'frontHeadTop', x: 0.02, z: -0.28, yaw: 6 },
+    bottom: { base: 'turtle', x: 0, z: 0.08, yaw: 0 },
   },
   crucifix: {
     top: { base: 'crucifixTop', x: 0.05, z: -0.2, yaw: 20 },
