@@ -18123,5 +18123,385 @@
         }
       ]
     }
+  },
+  {
+    "slug": "lutfullahoglu-2026-mtdna-translation-ageing",
+    "group": "latest",
+    "title": "Mitochondrial protein synthesis aberrations drive metabolic rewiring and stress signalling in ageing and disease",
+    "authors": [
+      "Güleycan Lutfullahoglu",
+      "Kah Ying Ng",
+      "Seyedehshima Naddafi",
+      "Eli Berzell",
+      "Ani Akpinar",
+      "Alex E. Ekvik",
+      "Lidiia Koludarova",
+      "Clemens Raths",
+      "Tania Vane-Tempest",
+      "Jordyn J. VanPortfliet",
+      "Sarah O'Keefe",
+      "Arafath K. Najumudeen",
+      "Tuula A. Nyman",
+      "James B. Stewart",
+      "A. Phillip West",
+      "Brendan J. Battersby"
+    ],
+    "authorsShort": "Lutfullahoglu et al.",
+    "firstAuthor": "Güleycan Lutfullahoglu",
+    "journal": "Nature Communications",
+    "pubDate": "2026-12-18",
+    "doi": "10.1038/s41467-026-81304-y",
+    "url": "https://doi.org/10.1038/s41467-026-81304-y",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "gold open access",
+      "isOpen": true,
+      "url": "https://www.nature.com/articles/s41467-026-81304-y",
+      "source": "Nature Communications open-access article (full text accessed 2026-12-20)"
+    },
+    "whyItMatters": "In mtDNA-mutator mouse cells, faulty protein assembly on mitochondrial ribosomes—not just lost ATP production—drives metabolic rewiring, stress signaling, and inflammatory cytokine release.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-20 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1.5
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Mitochondrial DNA (mtDNA) accumulates mutations with age, and defects in expressing those genes cause both rare inherited mitochondrial diseases and age-related declines in cellular fitness. Because mtDNA encodes 13 core proteins of the oxidative phosphorylation (OXPHOS) complexes that generate cellular energy, damage has long been viewed mainly as a bioenergetic energy shortfall. Yet energy loss alone cannot explain why mitochondrial disorders and mtDNA-driven aging produce such varied cellular stress and inflammatory phenotypes. This study asks whether errors occurring directly during protein synthesis on mitochondrial ribosomes act as an independent molecular trigger of aging-related cellular decline.",
+      "did": "The authors used mouse embryonic fibroblasts (MEFs) from the Polg D257A mitochondrial DNA mutator mouse—a classic premature-aging model that carries a proofreading defect in the mtDNA polymerase and accumulates random mtDNA mutations across cell divisions. Cells were cultured with uridine to bypass respiratory-chain requirements for pyrimidine synthesis, allowing the team to separate energy-production loss from protein-synthesis errors. They combined proteomics, metabolomics, mtDNA and RNA sequencing, radioisotope labeling of nascent mitochondrial proteins, and ELISA cytokine measurements. Crucially, they treated mutant cells with chloramphenicol to halt mitochondrial translation elongation, and then washed the drug out to watch errors re-emerge in real time. They also tested siRNA knockdown of inner- and outer-membrane quality-control complexes (AFG3L2 and ATAD1) in HEK293 cells and extended their experiments to inherited human pathogenic variants that impair mitochondrial protein synthesis.",
+      "found": "As Polg D257A cells accumulated mtDNA mutations over extended culture, errors during nascent polypeptide synthesis caused mitochondrial ribosomes to stall and newly made proteins to misfold co-translationally. Those translation aberrations—rather than OXPHOS bioenergetic loss alone—disrupted inner mitochondrial membrane homeostasis, reduced mitochondrial ribosomal subunit abundance (such as uL11m), rewired the tricarboxylic acid (TCA) cycle and cellular metabolism, and triggered intracellular stress responses and proinflammatory cytokine secretion. Strikingly, blocking mitochondrial translation elongation with chloramphenicol reversed these stress, metabolic, and proteomic phenotypes back to wild-type levels even though oxidative phosphorylation remained inhibited. When chloramphenicol was washed out after 12 weeks, accumulated mtDNA mutations impaired nascent chain synthesis within minutes and progressively altered uL11m, CD90, and STAT1 levels over the following three weeks. Similar stress-signaling mechanisms extended to inherited human pathogenic variants affecting mitochondrial protein synthesis.",
+      "limits": "The core mechanistic experiments rely on cultured proliferating mouse fibroblasts (supplemented with uridine and relying largely on glycolysis) and HEK293 cells rather than post-mitotic adult human tissues such as neurons or muscle. The authors also note that chloramphenicol's specific binding mode on the mitochondrial ribosome was essential for the rescue; other mitochondrial translation inhibitors have different binding sites and can produce distinct effects on cell fitness, so chloramphenicol is a mechanistic probe here rather than an anti-aging therapy.",
+      "terms": [
+        {
+          "term": "Polg D257A mutator mouse",
+          "definition": "A mouse model with a proofreading-deficient mitochondrial DNA polymerase that rapidly accumulates random mtDNA mutations and displays premature aging."
+        },
+        {
+          "term": "Co-translational misfolding",
+          "definition": "Improper folding of a newly forming protein chain while it is still being synthesized on the ribosome."
+        },
+        {
+          "term": "Oxidative phosphorylation (OXPHOS)",
+          "definition": "The mitochondrial process that uses oxygen and electron transport complexes to generate ATP, the cell's main energy currency."
+        },
+        {
+          "term": "TCA cycle",
+          "definition": "The tricarboxylic acid (citric acid) cycle inside mitochondria that oxidizes fuel molecules and supplies intermediates for cellular metabolism."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wu-2026-adp-ribosylation-brain-aging",
+    "group": "latest",
+    "title": "ADP-ribosylation as a rheostat of brain aging and age-related neurodegeneration",
+    "authors": [
+      "Hao Wu",
+      "Qiao Li",
+      "Zhuxi Wang",
+      "Yuying Zheng",
+      "Ruiqi Zhang",
+      "Yang Yu",
+      "Chongning Lv",
+      "Yue Hao",
+      "Jincai Lu"
+    ],
+    "authorsShort": "Wu et al.",
+    "firstAuthor": "Hao Wu",
+    "journal": "Ageing Research Reviews",
+    "pubDate": "2026-12-19",
+    "doi": "10.1016/j.arr.2026.103483",
+    "url": "https://doi.org/10.1016/j.arr.2026.103483",
+    "pmid": "43216719",
+    "pmcid": null,
+    "type": "review",
+    "preprint": false,
+    "openAccess": {
+      "status": "paywalled",
+      "isOpen": false,
+      "url": null,
+      "source": "Ageing Research Reviews (closed access; checked 2026-12-20; only the PubMed abstract was available)"
+    },
+    "whyItMatters": "A new review reframes ADP-ribosylation—best known for PARP-driven nuclear DNA repair—as a brain-aging rheostat whose dysregulation differs across Alzheimer's, Parkinson's, and Huntington's diseases.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-20 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "ADP-ribosylation—the enzymatic tagging of proteins with single (MARylation) or polymeric (PARylation) ADP-ribose units derived from NAD+—has traditionally been studied as a rapid alarm system for nuclear DNA damage repair. Because neurons are long-lived, metabolically demanding, and vulnerable to accumulating genotoxic stress, DNA repair signaling directly intersects with cellular energy balance and brain aging. This review argues that viewing ADP-ribosylation solely as a DNA repair switch misses its broader role as a tunable signaling network connecting metabolism, DNA damage, and neuronal function across the aging brain.",
+      "did": "This is a narrative review article rather than a new experimental study; because the full text is paywalled, this synopsis is based solely on the published PubMed abstract. The authors synthesize evidence on the enzymes that add ('writers' such as PARPs), remove ('erasers' or hydrolases), and interpret ('readers') ADP-ribose marks in the central nervous system. They map this network onto established hallmarks of aging, separate associations backed by human tissue or cerebrospinal fluid data from findings limited to preclinical model systems, and evaluate current and emerging pharmacological strategies.",
+      "found": "The authors propose that writers, erasers, and readers act as an integrated physiological rheostat: at baseline levels, ADP-ribosylation supports neurodevelopment, sleep homeostasis, and memory consolidation. When dysregulated during aging, however, it promotes neuroinflammation, pathological protein phase separation, and parthanatos (a PAR-driven form of cell death) through three converging routes: depletion of cellular NAD+, PAR-driven protein aggregation, and context-dependent imbalances among PARylation, MARylation, and de-ADP-ribosylation across enzymes, substrates, and cell types. Crucially, the review emphasizes disease-specific divergence: elevated PAR has been reported in human Alzheimer's disease (AD) and Parkinson's disease (PD) brain tissue or cerebrospinal fluid—where PARP1 inhibition shows benefit in preclinical models—whereas reduced cerebrospinal fluid PAR has been reported in Huntington's disease (HD). That contrast argues against one-size-fits-all PARP inhibition. The authors also review central nervous system pharmacology of PARP inhibitors in glioblastoma and highlight next-generation approaches targeting MARylation-selective pathways, hydrolases, and reader domains.",
+      "limits": "Only the abstract was accessible for this synopsis, so detailed citations, effect sizes, and trial specifics from the review body could not be verified. Within the abstract itself, the authors caution that human evidence in Alzheimer's and Parkinson's diseases remains largely observational, that clinical efficacy of PARP1 inhibition in neurodegenerative disorders has not been established, and that even in glioblastoma early-phase studies of intratumoral drug exposure and target engagement have not yet settled clinical benefit.",
+      "terms": [
+        {
+          "term": "ADP-ribosylation (PARylation / MARylation)",
+          "definition": "A reversible chemical modification in which enzymes attach chains (poly-ADP-ribose, PAR) or single units (mono-ADP-ribose, MAR) of ADP-ribose from NAD+ onto target proteins."
+        },
+        {
+          "term": "PARP1",
+          "definition": "Poly(ADP-ribose) polymerase 1, a major nuclear sensor of DNA breaks that synthesizes PAR chains to recruit DNA repair machinery while consuming NAD+."
+        },
+        {
+          "term": "Parthanatos",
+          "definition": "A regulated form of cell death triggered by excessive PARP1 activation and accumulation of poly(ADP-ribose) polymers."
+        },
+        {
+          "term": "NAD+",
+          "definition": "Nicotinamide adenine dinucleotide, an essential coenzyme for cellular energy metabolism that is also consumed as a substrate by PARP DNA-repair enzymes."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "shakhmarova-2026-chip-mloy-kazakhstan",
+    "group": "latest",
+    "title": "Clonal Hematopoiesis and Mosaic Loss of Chromosome Y in Kazakhstani Patients Across Cardiovascular Risk Categories: A Retrospective Whole-Genome Sequencing Study",
+    "authors": [
+      "Tomiris Shakhmarova",
+      "Zhanel Z. Mirmanova",
+      "Nazerke Satvaldina",
+      "Saule Rakhimova",
+      "Madina R. Zhalbinova",
+      "Ayaulym E. Chamoieva",
+      "Asset Z. Daniyarov",
+      "Ulykbek Kairov",
+      "Kenes R. Akilzhanov",
+      "Nurlan K. Shaimardanov",
+      "Makhabbat S. Bekbossynova",
+      "Ainur R. Akilzhanova"
+    ],
+    "authorsShort": "Shakhmarova et al.",
+    "firstAuthor": "Tomiris Shakhmarova",
+    "journal": "International Journal of Molecular Sciences",
+    "pubDate": "2026-12-18",
+    "doi": "10.3390/ijms272411498",
+    "url": "https://doi.org/10.3390/ijms272411498",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "gold open access",
+      "isOpen": true,
+      "url": "https://www.mdpi.com/1422-0067/27/24/11498",
+      "source": "MDPI International Journal of Molecular Sciences open-access article (full text accessed 2026-12-20)"
+    },
+    "whyItMatters": "A 402-patient whole-genome study from Kazakhstan detects large DNMT3A/GNB1 clonal hematopoiesis clones and mosaic Y-chromosome loss, while showing why somatic calling—not germline filtering—is essential in underrepresented populations.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-20 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "As people age, blood-forming stem cells accumulate somatic DNA mutations and large structural changes. Two prominent forms—clonal hematopoiesis of indeterminate potential (CHIP) and mosaic loss of chromosome Y (mLOY) in men—have been linked in large European-ancestry cohorts to higher cardiovascular risk and mortality. Yet data from Central Asian populations remain scarce. This study tests what can—and cannot—be learned about CHIP and mLOY by reanalyzing standard whole-genome sequencing (WGS) data from Kazakhstani patients across cardiovascular risk categories.",
+      "did": "The authors retrospectively analyzed blood WGS data (median depth 31.2× across 78 clonal hematopoiesis driver genes) from 402 Kazakhstani patients aged 23–65 years, stratified into low-to-moderate (n=74), high (n=136), and very high (n=192) cardiovascular risk groups under 2019 ESC/EAS guidelines. Somatic variants were called in tumor-only mode, requiring at least three alternate reads supported on both DNA strands, and curated using published CHIP criteria. They also compared this somatic pipeline against an earlier annotation-based germline-callset filtering approach on the same cohort, and estimated mLOY in the 225 male participants from chromosome Y sequencing read depth.",
+      "found": "Putative CHIP was identified in 7 of 402 participants (1.74%; 95% CI 0.85–3.55%), including 3 carriers (0.75%) with large clones at variant allele fraction (VAF) ≥10%. Six variants occurred in DNMT3A—including the canonical R882H hotspot, a stop-gain mutation (E240*), a splice-donor deletion, and catalytic-domain missense variants (M801T and W860R in two unrelated individuals)—and one was the GNB1 K57E hotspot (VAF 17.1%). Power calculations showed that 31× WGS detects mostly large clones: estimated sensitivity was just 2% at VAF 2%, 17% at VAF 5%, 52% at VAF 10%, and 88% at VAF 20%. Among the 225 men, 3 (1.3%; aged 59, 63, and 63, all current smokers) had mLOY affecting ≥10% of blood cells, and no participant carried both CHIP and mLOY. Crucially, the earlier annotation-based filtering strategy flagged 18 candidates of which 17 were most likely germline variants, demonstrating that population-underrepresented cohorts require dedicated somatic calling rather than simple database filtering.",
+      "limits": "The authors are explicit about major limitations. Because 31× WGS misses small clones and none of the seven CHIP calls or three mLOY calls underwent orthogonal validation or matched non-blood DNA testing, the 1.74% figure is a detection-limited observation rather than true population prevalence. Complete blood counts (hemoglobin and leukocyte counts) were unavailable, so cytopenias could not be ruled out. Finally, the cross-sectional specialist-center design, batch sequencing by risk category, and small carrier count provide no statistical power to test whether CHIP or mLOY drives cardiovascular risk in this cohort.",
+      "terms": [
+        {
+          "term": "Clonal hematopoiesis (CHIP)",
+          "definition": "Age-related expansion of blood cells derived from a single stem cell carrying a somatic driver mutation (often in genes like DNMT3A) without overt blood cancer."
+        },
+        {
+          "term": "Mosaic loss of chromosome Y (mLOY)",
+          "definition": "An acquired somatic loss of the Y chromosome in a fraction of a man's circulating blood cells that becomes more common with aging and smoking."
+        },
+        {
+          "term": "Variant allele fraction (VAF)",
+          "definition": "The proportion of sequencing reads at a genomic position carrying a mutant allele, reflecting the relative size of a mutated cell clone."
+        },
+        {
+          "term": "Tumor-only somatic calling",
+          "definition": "Identifying acquired mutations from a single blood sample without a paired non-blood tissue control, which requires careful filtering to exclude inherited germline variants."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ceppi-2026-wrn-brca1-dna-pk-hr",
+    "group": "latest",
+    "title": "MRN and the BRCA1-WRN-exonuclease axis remove DNA-PK from DNA ends to promote homologous recombination",
+    "authors": [
+      "Ilaria Ceppi",
+      "Szymon A. Barwacz",
+      "Rafael Cazorla",
+      "Marie-Jeanne Pillaire",
+      "Pradeep Sathyanarayana",
+      "Silvia Hormeño",
+      "Julien Karazi",
+      "Sayma Zahid",
+      "Akshay Jayachandran",
+      "Roshan Singh Thakur",
+      "Clara Aicart-Ramos",
+      "Ángel Rivera-Calzada",
+      "Mauro Modesti",
+      "Jean-Baptiste Charbonnier",
+      "Virginie Ropars",
+      "Joseph J. Loparo",
+      "Patrick Calsou",
+      "Sébastien Britton",
+      "Fernando Moreno-Herrero",
+      "Raphaël Guérois",
+      "Ying Liu",
+      "Petr Ćejka"
+    ],
+    "authorsShort": "Ceppi et al.",
+    "firstAuthor": "Ilaria Ceppi",
+    "journal": "bioRxiv (preprint)",
+    "pubDate": "2026-12-19",
+    "doi": "10.64898/2026.12.18.775102",
+    "url": "https://doi.org/10.64898/2026.12.18.775102",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775102",
+      "source": "bioRxiv preprint (checked 2026-12-20); bioRxiv full text returned HTTP 429 (rate limited), so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "This bioRxiv preprint reconstitutes how BRCA1 and the Werner syndrome protein WRN clear DNA-PK from broken DNA ends to enable accurate homologous recombination repair—showing how WRN exonuclease mutations fuel genomic instability and premature aging.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-20 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "DNA double-strand breaks (DSBs) are among the most dangerous lesions a genome can suffer. Cells repair them mainly via error-prone non-homologous end-joining (NHEJ) or high-fidelity homologous recombination (HR), which requires chewing back ('resecting') the broken DNA ends. Before resection can start, the NHEJ protein complex DNA-PK (which includes KU bound to the broken end) must be cleared out of the way. Mutations in WRN—a DNA helicase and exonuclease—cause Werner syndrome, a classic human progeroid disorder marked by genome instability and accelerated aging. Understanding how WRN helps switch breaks from NHEJ to accurate HR links a fundamental DNA repair checkpoint directly to aging biology.",
+      "did": "Because bioRxiv rate-limited full-text retrieval, this synopsis is based solely on the published abstract. The authors combined biochemical reconstitution of the human DNA-end processing pathway with single-molecule biochemistry to measure how long KU stays bound to DNA, alongside cellular assays examining replication-associated DSBs and homologous recombination-mediated mitotic DNA synthesis (MiDAS). They also tested Werner syndrome-associated mutations in the WRN exonuclease domain to see how disease variants affect DNA-PK displacement.",
+      "found": "The team reconstituted a coordinated mechanism that strips DNA-PK from broken DNA ends to initiate homologous recombination. Following an initial DNA incision by the MRN-CtIP complex, the 3'-to-5' exonuclease activity of WRN efficiently removes DNA-PK from DSB ends. This clearing step is stimulated by the tumor suppressor BRCA1 and requires direct physical interaction between WRN and KU. Single-molecule experiments confirmed that WRN shortens the lifetime of KU-DNA complexes. In cells, WRN promoted KU removal at replication-associated breaks, and WRN-KU interactions were required for HR-mediated mitotic DNA synthesis. Critically, Werner syndrome-associated mutations in WRN's exonuclease domain impaired DNA-PK displacement from DNA ends. The authors propose a two-stage model in which MRN-CtIP licensing plus BRCA1-stimulated WRN exonuclease clears DNA-PK to start HR, after which WRN's helicase activity acts later during long-range end resection.",
+      "limits": "This work is a bioRxiv preprint and has not yet undergone peer review. In addition, only the abstract was accessible for this synopsis, so quantitative kinetics, specific cell lines, exact Werner syndrome missense variants tested, and statistical details from the full manuscript could not be inspected. The model also focuses on biochemical reconstitution and cellular replication-stress assays rather than in vivo aging tissues.",
+      "terms": [
+        {
+          "term": "DNA double-strand break (DSB)",
+          "definition": "A severe form of DNA damage in which both strands of the double helix are severed, risking mutations or chromosomal rearrangements if misrepaired."
+        },
+        {
+          "term": "Homologous recombination (HR)",
+          "definition": "A high-fidelity DNA repair pathway that uses an intact sister DNA sequence as a template after resecting the broken DNA ends."
+        },
+        {
+          "term": "DNA-PK / KU complex",
+          "definition": "A protein complex that rapidly binds broken DNA ends to initiate non-homologous end-joining (NHEJ) and must be displaced for HR resection to proceed."
+        },
+        {
+          "term": "WRN (Werner syndrome protein)",
+          "definition": "A RecQ-family enzyme with both helicase and 3'-5' exonuclease activities whose loss causes Werner syndrome, a premature-aging disorder."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "wolf-2026-microbiome-epigenetic-aging-wood-mouse",
+    "group": "latest",
+    "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+    "authors": [
+      "Sarah E. Wolf",
+      "Rowan E. Bancroft",
+      "Josh Richards",
+      "Tom J. Little",
+      "Amy B. Pedersen",
+      "Amy R. Sweeny"
+    ],
+    "authorsShort": "Wolf et al.",
+    "firstAuthor": "Sarah E. Wolf",
+    "journal": "bioRxiv (preprint)",
+    "pubDate": "2026-12-18",
+    "doi": "10.64898/2026.12.18.775118",
+    "url": "https://doi.org/10.64898/2026.12.18.775118",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775118",
+      "source": "bioRxiv preprint (checked 2026-12-20); bioRxiv full text returned HTTP 429 (rate limited), so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "In wood mice raised with wild-like versus lab-like gut microbiomes, average epigenetic aging rates stayed similar—but wild-like colonies showed nearly twice the variability in individual aging slopes and 14% greater genome-wide CpG methylation change.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-20 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Epigenetic clocks track biological aging by measuring predictable age-related shifts in DNA methylation across CpG sites in the genome. While gut microbiomes are increasingly linked to host immunity and metabolism, it remains unclear whether early-life microbial history actually alters the pace or variability of host epigenetic aging over time. Comparing closely related mammals that differ primarily in their ancestral and early-life gut communities offers a way to test how microbial ecology interacts with genome-wide DNA methylation trajectories.",
+      "did": "Because bioRxiv rate-limited full-text access, this synopsis relies solely on the published abstract. The authors studied 45 wood mice (Apodemus sylvaticus) from two closely related captive colonies with contrasting microbial histories: 'Wild-like' mice retaining wild-associated gut communities in captivity, and 'Lab-like' mice established via caesarean rederivation and fostering by conventional laboratory mice (Mus musculus domesticus). They profiled gut microbiomes, genome-wide DNA methylation, and epigenetic aging longitudinally in the same animals at two life stages—weaning and older adulthood (11 months).",
+      "found": "Although the two colonies' core gut microbiomes overlapped more with age, their overall community compositions remained distinct; Shannon diversity rose over time in Wild-like mice, while phylogenetic diversity increased in both colonies. On the host epigenetic side, average epigenetic-aging rates were comparable between colonies, showing that a wild-like microbial history did not uniformly speed up or slow down mean clock ticking. However, individual epigenetic trajectories diverged sharply: Wild-like mice exhibited nearly twice the variability in individual epigenetic-aging slopes and 14% greater genome-wide CpG methylation change, skewed toward methylation gains. Mean methylation and methylation entropy also followed distinct developmental trajectories between the two colonies. Longitudinal shifts in microbiome composition were not significantly associated with methylation reorganization overall, yet adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration even after accounting for initial epigenetic age.",
+      "limits": "This is a bioRxiv preprint that has not yet been peer reviewed, and only the abstract was available for this synopsis, so sample breakdowns per colony, tissue type sampled for DNA methylation, exact clock algorithms, and p-values could not be verified. The study sample is modest (45 mice across two timepoints), and as the authors note, the associations do not yet identify which specific microbial functions—or early-life fostering differences—mechanistically drive host epigenetic variation.",
+      "terms": [
+        {
+          "term": "DNA methylation (CpG)",
+          "definition": "The addition of methyl chemical groups to cytosine bases next to guanine (CpG sites) on DNA, which regulates gene expression and shifts predictably with age."
+        },
+        {
+          "term": "Epigenetic age acceleration",
+          "definition": "When an individual's DNA-methylation-predicted biological age runs ahead of (or behind) its chronological age."
+        },
+        {
+          "term": "Methylation entropy",
+          "definition": "A measure of disorder or heterogeneity in DNA methylation patterns across cells or genomic sites, which tends to increase as epigenetic regulation drifts with age."
+        },
+        {
+          "term": "Bray-Curtis gradient",
+          "definition": "An ecological metric summarizing how dissimilar microbial community compositions are between individuals."
+        }
+      ]
+    }
   }
 ]
