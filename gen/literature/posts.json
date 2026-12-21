@@ -1414,7 +1414,7 @@
     "slug": "caloric-restriction-somatic-mutation",
     "group": "landmark",
     "impactRank": 15,
-    "impactScore": 8.0,
+    "impactScore": 8,
     "title": "Caloric restriction modulates genome-wide somatic mutation in mice",
     "authors": [
       "Marta Grońska-Pęski",
@@ -1513,7 +1513,7 @@
     "slug": "dogs-epigenetic-aging-transposons",
     "group": "landmark",
     "impactRank": 16,
-    "impactScore": 7.0,
+    "impactScore": 7,
     "title": "Epigenetic aging and transposon dysregulation reflect size-related lifespan compression in dogs",
     "authors": [
       "Blaise L Mariner",
@@ -1646,7 +1646,7 @@
     "slug": "myotis-bat-genomes-longevity",
     "group": "landmark",
     "impactRank": 17,
-    "impactScore": 5.0,
+    "impactScore": 5,
     "title": "Insights into longevity and virus-driven adaptation from Myotis bat genomes",
     "authors": [
       "Juan M Vazquez",
@@ -18500,6 +18500,366 @@
         {
           "term": "Bray-Curtis gradient",
           "definition": "An ecological metric summarizing how dissimilar microbial community compositions are between individuals."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hong-2026-cross-omic-genetic-architecture-aging-clocks",
+    "group": "latest",
+    "title": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
+    "authors": [
+      "Xuanming Hong",
+      "Ke Miao",
+      "Zhiyu Wu",
+      "Han Xiao",
+      "Wenjing Gao"
+    ],
+    "authorsShort": "Hong et al.",
+    "firstAuthor": "Xuanming Hong",
+    "journal": "npj Aging",
+    "pubDate": "2026-12-20",
+    "doi": "10.1038/s41514-026-00625-w",
+    "url": "https://doi.org/10.1038/s41514-026-00625-w",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://www.nature.com/articles/s41514-026-00625-w",
+      "source": "OpenAlex (checked 2026-12-21); nature.com blocked automated full-text download and no PMCID was available, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "Across 23 pairs of epigenetic, proteomic, and metabolomic aging clocks, only four showed nominally significant genome-wide genetic correlation—showing that different molecular clocks mostly track distinct genetic dimensions of aging, with TERT shared between DNA methylation and metabolomic clocks.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-21 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Biological aging clocks built from DNA methylation, blood proteins, or blood metabolites all estimate how fast a person appears to be aging compared with their chronological age. Because these clocks are often discussed as if they measure the same underlying process, a central question in longevity research is whether they share the same genetic drivers and gene-regulation pathways. Knowing where epigenetic clocks overlap with proteomic and metabolomic clocks—and where they diverge—helps clarify what each clock actually measures and why two clocks can give different readings for the same person.",
+      "did": "The authors integrated genome-wide association study (GWAS) summary statistics covering nine biological aging measures across three molecular layers: three DNA methylation (epigenetic) clocks, one proteomic aging clock, and five metabolome-based biological age gaps. Across 23 cross-omic clock pairs, they estimated genome-wide genetic correlations and ran pleiotropy and colocalization analyses to test whether shared statistical signals point to the same causal genetic loci. To connect those loci to gene expression, they also performed whole-blood cis-eQTL Mendelian randomization with colocalization and transcriptome-wide association studies (TWAS) across 19 human tissues.",
+      "found": "Genome-wide genetic sharing across omic layers was modest: only 4 of the 23 cross-omic clock pairs showed nominally significant genetic correlations. Although pleiotropy tests detected signals for every pair, stricter colocalization narrowed those hits to a small number of shared loci, mostly between the proteomic and metabolomic clocks, including TET2, FTO, RORA, and CELSR2. Between DNA methylation clocks and metabolomic clocks, the TERT locus—best known for telomerase reverse transcriptase—was shared. Expression-based analyses with colocalization further linked PSRC1 and SYTL1 to both proteomic and metabolomic clocks, and SMC4 and TRIM59 to both DNA methylation and metabolomic clocks. Across the 19-tissue TWAS, just two gene-tissue pairs were shared across all three omics categories: GRB7 in thyroid tissue and GSDMA in skeletal muscle.",
+      "limits": "Only the published abstract was available for this synopsis (automated full-text retrieval from nature.com was blocked and no PubMed Central full text was indexed yet). As a result, the exact GWAS sample sizes, which specific DNA methylation clocks were analyzed, effect directions, and sensitivity checks are not detailed here. In addition, the analyses rely on statistical genetics (GWAS summary statistics, colocalization, Mendelian randomization, and TWAS), which nominate shared loci and gene-expression links rather than proving biological mechanisms in cells or clinical outcomes.",
+      "terms": [
+        {
+          "term": "DNA methylation clock",
+          "definition": "An algorithm that estimates biological age from chemical methyl tags attached to specific CpG sites across DNA."
+        },
+        {
+          "term": "Colocalization",
+          "definition": "A statistical test asking whether genetic associations for two traits at the same genomic region are driven by the same underlying causal variant rather than nearby linked variants."
+        },
+        {
+          "term": "cis-eQTL",
+          "definition": "A genetic variant located near a gene that is associated with changes in that gene's expression level."
+        },
+        {
+          "term": "TWAS (transcriptome-wide association study)",
+          "definition": "A method that combines genetic data with tissue-specific gene-expression models to test whether predicted gene expression is linked to a trait."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "stok-2026-exo1-ape2-ssb-embedded-ribonucleotides",
+    "group": "latest",
+    "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+    "authors": [
+      "Colin Stok",
+      "Diana Rios-Szwed",
+      "Hồ Mỹ Phúc Võ",
+      "Olga Murina",
+      "Paula L. Carroll",
+      "Andrea Leitch",
+      "Sirli Anniko",
+      "David A.D. Parry",
+      "Simone Pelliciari",
+      "Tom D Deegan",
+      "Andrew P. Jackson",
+      "Sylvie M. Noordermeer",
+      "Martin A.M. Reijns"
+    ],
+    "authorsShort": "Stok et al.",
+    "firstAuthor": "Colin Stok",
+    "journal": "Nature Communications",
+    "pubDate": "2026-12-20",
+    "doi": "10.1038/s41467-026-80546-0",
+    "url": "https://doi.org/10.1038/s41467-026-80546-0",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://www.nature.com/articles/s41467-026-80546-0",
+      "source": "OpenAlex (checked 2026-12-21); nature.com blocked automated full-text download and no PMCID was available, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "A genome-wide CRISPR screen uncovers a backup DNA repair partnership in which EXO1 creates a single-stranded gap so APE2 can clear blocked single-strand breaks left by Topoisomerase 1 at misplaced ribonucleotides—protecting against genome instability and mutational signature ID4.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-21 (newly published); Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1.5
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "During routine DNA replication, cells frequently insert RNA building blocks (ribonucleotides) into DNA by mistake. These genome-embedded ribonucleotides are a major internal source of DNA damage and are linked to a recurring pattern of small DNA deletions in human cancers known as mutational signature ID4. Normally, the enzyme complex RNase H2 removes them through ribonucleotide excision repair (RER). When RER fails, Topoisomerase 1 (TOP1) can cut at the misplaced ribonucleotide and leave behind a chemically blocked single-strand break that cannot be simply sealed back together—and that can escalate into a far more dangerous double-strand break if left unrepaired.",
+      "did": "To identify backup pathways that help human cells survive embedded ribonucleotides when RNase H2-mediated RER is missing, the researchers performed a genome-wide CRISPR genetic screen in RER-deficient cells. They then focused on the strongest synthetic-lethal hits—genes whose loss kills RER-deficient cells—and tested how those factors act on TOP1-induced single-strand breaks compared with their known roles in double-strand break repair.",
+      "found": "Two nucleases stood out among the top hits in the CRISPR screen: APEX2 (also called APE2) and EXO1. Importantly, the authors report that the synthetic lethality between losing EXO1 and lacking RER does not depend on EXO1's well-established role in repairing double-strand breaks. Instead, the team proposes a sequential two-step model at TOP1-induced single-strand breaks: EXO1 acts first to widen the break into a single-strand DNA (ssDNA) gap, and that exposed ssDNA gap enables APE2—using its Zf-GRF ssDNA-binding domain—to process and clear the blocked 3' DNA ends so repair can proceed. Overall, the study establishes EXO1 as a key player in repairing endogenous single-strand breaks arising at genome-embedded ribonucleotides.",
+      "limits": "Only the published abstract was available for this synopsis (automated full-text retrieval from nature.com was blocked and no PubMed Central full text was indexed yet). The abstract does not report the specific human cell lines used, exact viability or biochemical assay measurements, or whether the sequential EXO1-APE2 mechanism was directly tested in aging tissues in vivo. Because the screen was conducted in RER-deficient cells, how strongly this pathway contributes under normal RNase H2 levels in aging human organs remains to be seen from the full paper and follow-up work.",
+      "terms": [
+        {
+          "term": "Ribonucleotide excision repair (RER)",
+          "definition": "The primary RNase H2-dependent repair pathway that removes misplaced RNA nucleotides from genomic DNA."
+        },
+        {
+          "term": "Single-strand break (SSB)",
+          "definition": "A break in one of the two strands of the DNA double helix; blocked SSBs cannot be directly resealed and can turn into double-strand breaks."
+        },
+        {
+          "term": "Synthetic lethality",
+          "definition": "A genetic interaction in which losing either of two genes alone is tolerated by a cell, but losing both together is fatal."
+        },
+        {
+          "term": "Mutational signature ID4",
+          "definition": "A characteristic pattern of small DNA insertions and deletions observed in cancer genomes and linked to TOP1 cleavage at embedded ribonucleotides."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "zhou-2026-long-read-telomere-inheritance-human-trios",
+    "group": "latest",
+    "title": "Long-read sequencing reveals telomere inheritance patterns from human trios",
+    "authors": [
+      "Y. Zhou",
+      "David R. Lougheed",
+      "Warren A. Cheung",
+      "Isabelle Thiffault",
+      "Tomi M. Pastinen",
+      "Guillaume Bourque"
+    ],
+    "authorsShort": "Zhou et al.",
+    "firstAuthor": "Y. Zhou",
+    "journal": "Nature Communications",
+    "pubDate": "2026-10-28",
+    "doi": "10.1038/s41467-026-78944-5",
+    "url": "https://doi.org/10.1038/s41467-026-78944-5",
+    "pmid": "43218586",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://www.nature.com/articles/s41467-026-78944-5",
+      "source": "OpenAlex (checked 2026-12-21); nature.com blocked automated full-text download and no PMCID was available, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "Using PacBio HiFi long-read sequencing across 75 human parent-offspring trios, researchers traced individual telomeres by parent of origin and found that paternally inherited telomeres average 448 bp longer than age-matched maternal ones—widening to 732 bp with older parents.",
+    "signals": {
+      "citations": {
+        "openalex": 1,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-21; Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1.5
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Telomeres are protective DNA caps at the ends of chromosomes that shorten with cell division and are closely tied to cellular aging and age-related disease risk. Because traditional short-read sequencing struggles with repetitive telomeric DNA, most earlier studies only measured an average telomere length across all chromosomes combined. Measuring individual chromosome ends—and tracking which ones came from the mother versus the father—reveals how much of a person's starting telomere length is inherited and how parental age shapes that starting point.",
+      "did": "The authors applied PacBio HiFi long-read sequencing to 75 human parent-offspring trios (225 individuals in total) from the Genomic Answers for Kids program. This allowed them to measure individual telomere lengths across specific chromosome arms in both parents and children. To determine parental origin at the single-telomere level, they built a computational tool that uses telomeric variant repeats as natural sequence barcodes to trace individual alleles from mothers and fathers to their children.",
+      "found": "Individual chromosome arms showed characteristic telomere lengths that were consistent between parents and offspring, with average lengths ranging from 5,000 to 8,000 base pairs. Taken together, maternal and paternal telomere lengths strongly predicted a child's telomere length (R² = 0.623). Using their variant-repeat tracing tool, the team assigned parental origin to 53.3% of maternally inherited telomeres and 49.9% of paternally inherited telomeres. In children, paternally transmitted telomere alleles were significantly longer than age-matched maternal alleles, by an average of 448 base pairs (p = 0.048). That paternal advantage was larger when children had older parents (mean difference 732 bp, p = 0.041) and at chromosome arms that normally carry shorter telomeres (mean difference 754 bp, p = 0.0012).",
+      "limits": "Only the published abstract was available for this synopsis (automated full-text retrieval from nature.com was blocked and no PubMed Central full text was indexed yet). The sample size is 75 trios from a pediatric genomics program (Genomic Answers for Kids), and roughly half of maternal and paternal telomeres could not be allelically traced with variant repeats. The abstract does not specify parental age ranges, tissue types sequenced, or whether any children in the cohort had rare genetic conditions that could affect telomere biology.",
+      "terms": [
+        {
+          "term": "PacBio HiFi long-read sequencing",
+          "definition": "A DNA sequencing technology that reads long, highly accurate stretches of single DNA molecules, allowing repetitive telomeres to be measured end to end."
+        },
+        {
+          "term": "Telomeric variant repeats",
+          "definition": "Slight sequence variations within the proximal region of telomeric repeats that differ between individuals and can be used to trace inheritance."
+        },
+        {
+          "term": "Parent-of-origin effect",
+          "definition": "A pattern in which the biological characteristic of an inherited DNA segment depends on whether it came from the mother or the father."
+        },
+        {
+          "term": "R² (coefficient of determination)",
+          "definition": "The proportion of variation in an outcome—here, child telomere length—explained by the predictors in a statistical model."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "lau-2026-tissue-specific-telomere-coregulators-ihd",
+    "group": "latest",
+    "title": "Tissue-specific genomics uncovers coregulators in telomere biology that affect risk of ischemic heart disease",
+    "authors": [
+      "Zhi Chng Lau",
+      "Kar Seng Sim",
+      "Xuling Chang",
+      "Hao Wu",
+      "Arshia Naaz",
+      "Umamaheswari Muniasamy",
+      "Chiea Chuen Khor",
+      "Woon-Puay Koh",
+      "Vitaly A. Sorokin",
+      "Rajkumar Dorajoo"
+    ],
+    "authorsShort": "Lau et al.",
+    "firstAuthor": "Zhi Chng Lau",
+    "journal": "npj Aging",
+    "pubDate": "2026-09-11",
+    "doi": "10.1038/s41514-026-00504-4",
+    "url": "https://doi.org/10.1038/s41514-026-00504-4",
+    "pmid": "43218560",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://www.nature.com/articles/s41514-026-00504-4",
+      "source": "OpenAlex (checked 2026-12-21); nature.com blocked automated full-text download and no PMCID was available, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "Combining telomere-length genetics from 23,622 Singapore Chinese Health Study participants with gene expression across eight heart-relevant tissues pinpoints NKX2-3, MPHOSPH6, and RTEL1 as tissue-specific telomere regulators linked to ischemic heart disease mortality.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-21; Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Shortening of leukocyte telomere length is a recognized hallmark of cardiovascular aging and an established risk factor for ischemic heart disease (IHD). Even so, it has remained unclear which specific genes and organs link telomere maintenance to heart disease risk, because blood telomere measurements alone do not reveal how genetic variants alter gene activity inside arteries, fat depots, or the liver.",
+      "did": "The researchers conducted a transcriptome-wide association study (TWAS) integrating gene-expression reference data from eight tissue types relevant to ischemic heart disease—including arteries, adipose tissues, and liver—with genome-wide association study (GWAS) data on leukocyte telomere length from 23,622 participants in the Singapore Chinese Health Study. To separate likely causal genes from neighboring statistical bystanders, they applied multiple follow-up filters: colocalization, conditional analysis, and statistical fine-mapping, and then tested whether the regulatory genetic variants for the top candidate genes were also linked to mortality from ischemic heart disease.",
+      "found": "The initial TWAS identified 51 statistically significant associations with telomere length (P < 2.74 × 10^-6). Convergent evidence across colocalization, conditional, and fine-mapping analyses narrowed those 51 signals down to three high-confidence candidate genes with distinct tissue profiles: NKX2-3 in visceral adipose tissue, MPHOSPH6 across arteries, adipose tissue, and liver, and RTEL1—a known telomere-maintenance helicase—primarily in arterial tissues. Genetic variants regulating these three genes were associated both with telomere length in their respective tissues and with ischemic heart disease mortality (P values ranging from 6.35 × 10^-3 to 0.037).",
+      "limits": "Only the published abstract was available for this synopsis (automated full-text retrieval from nature.com was blocked and no PubMed Central full text was indexed yet). The findings are statistical genetics nominations rather than experimental proof; as the authors note, functional validation in laboratory models is needed to confirm how NKX2-3, MPHOSPH6, and RTEL1 act on telomeres and cardiovascular aging. Because the telomere GWAS comes from the Singapore Chinese Health Study, replication in other ancestries and details on effect sizes and all eight tissues cannot be verified from the abstract alone.",
+      "terms": [
+        {
+          "term": "Leukocyte telomere length (TL)",
+          "definition": "The average length of chromosome-end caps measured in white blood cells, commonly used as a systemic marker of cellular aging."
+        },
+        {
+          "term": "RTEL1",
+          "definition": "Regulator of Telomere Elongation Helicase 1, an enzyme involved in maintaining telomere stability and resolving DNA structures during replication."
+        },
+        {
+          "term": "Fine-mapping",
+          "definition": "Statistical modeling used to narrow a broad genetic association peak down to the specific variants or genes most likely to be causal."
+        },
+        {
+          "term": "Ischemic heart disease (IHD)",
+          "definition": "Heart disease caused by narrowed coronary arteries reducing blood flow and oxygen to the heart muscle."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "klimek-2026-parental-aces-offspring-telomere-length",
+    "group": "latest",
+    "title": "Parental adverse childhood experiences and offspring telomere length at birth and at 5.5 years: Findings from The FinnBrain Birth Cohort Study",
+    "authors": [
+      "Magdalena Klimek",
+      "Hasse Karlsson",
+      "Linnea Karlsson",
+      "Laura Perasto",
+      "Emma I. K. Vitikainen",
+      "Niloofar Hashempour",
+      "Minna M. Lukkarinen",
+      "Riikka Lund",
+      "Jetro J. Tuulari",
+      "Tiina Paunio",
+      "Eeva-Leena Kataja"
+    ],
+    "authorsShort": "Klimek et al.",
+    "firstAuthor": "Magdalena Klimek",
+    "journal": "Psychoneuroendocrinology",
+    "pubDate": "2026-12-10",
+    "doi": "10.1016/j.psyneuen.2026.108126",
+    "url": "https://doi.org/10.1016/j.psyneuen.2026.108126",
+    "pmid": "43216396",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1016/j.psyneuen.2026.108126",
+      "source": "OpenAlex (checked 2026-12-21); Elsevier full text was not retrievable via automated HTTP and no PMCID was available, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "In 1,134 mother-father-child triads from the FinnBrain cohort, mothers' early-childhood adversity—but not fathers'—was modestly linked to shorter telomere length in offspring, most consistently in boys at age 5.5.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex queried 2026-12-21; Semantic Scholar not fetched"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Early-life adversity is linked to faster biological aging in the people who experience it, and researchers have asked whether those biological effects can carry across generations into a child's cellular aging markers. Telomere length in early life provides one window into that question. While prior work has focused mainly on mothers, little has been known about whether a father's childhood adversity is also associated with offspring telomere length.",
+      "did": "The researchers analyzed 1,134 mother-father-child triads from the FinnBrain Birth Cohort Study in Finland. Both mothers and fathers completed the Trauma and Distress Scale (TADS) to quantify adverse childhood experiences (ACEs), scored both overall and across three developmental windows: ages 0–6, 7–12, and 13–18. Offspring blood samples were collected at birth (cord blood) and again at 5.5 years of age to measure telomere length. Using general linear models and mixed-effects linear models adjusted for potential confounders, the team tested associations in the full sample and separately in boys and girls.",
+      "found": "At birth, higher maternal adversity between ages 0 and 6 was negatively associated with cord-blood telomere length in boys (β = -0.14, p = 0.048), with no other statistically significant associations for maternal or paternal ACEs in newborns overall or by sex. At the 5.5-year follow-up, maternal ACEs during ages 0–6 (β = -0.13, p = 0.033) and ages 7–12 (β = -0.12, p = 0.036) were negatively associated with offspring telomere length in the full sample. In sex-stratified analyses at age 5.5, maternal TADS scores were negatively associated with telomere length specifically in boys (all p ≤ 0.025). Across all models, the authors note that effect sizes were relatively small, and no statistically significant associations were observed between paternal ACEs and offspring telomere length.",
+      "limits": "Only the published abstract was available for this synopsis (automated full-text retrieval from Elsevier was not available and no PubMed Central full text was indexed yet). This is an observational cohort study, so it cannot separate prenatal biological programming from postnatal family environment, stress, or shared genetics. The reported effect sizes are modest, some p-values sit near the 0.05 threshold across multiple subgroup tests, and the abstract does not detail the telomere assay method or specific confounders controlled.",
+      "terms": [
+        {
+          "term": "Adverse childhood experiences (ACEs)",
+          "definition": "Potentially traumatic or distressing events occurring during childhood and adolescence, here measured with the Trauma and Distress Scale (TADS)."
+        },
+        {
+          "term": "Cord blood telomere length",
+          "definition": "Telomere length measured in blood collected from the umbilical cord at birth, reflecting a newborn's baseline cellular aging marker."
+        },
+        {
+          "term": "Mixed-effects linear model",
+          "definition": "A statistical model that handles repeated measurements on the same individuals over time while accounting for confounders."
+        },
+        {
+          "term": "Sex-stratified analysis",
+          "definition": "Running statistical models separately for male and female participants to test whether an association differs by biological sex."
         }
       ]
     }
