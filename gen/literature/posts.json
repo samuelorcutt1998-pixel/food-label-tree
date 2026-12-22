@@ -18963,5 +18963,73 @@
         }
       ]
     }
+  },
+  {
+    "slug": "pechmann-2026-mutation-prevalence-ageing-human-proteome",
+    "group": "latest",
+    "title": "Estimating the mutation prevalence in the ageing human proteome",
+    "authors": [
+      "Sebastian Pechmann"
+    ],
+    "authorsShort": "Sebastian Pechmann",
+    "firstAuthor": "Sebastian Pechmann",
+    "journal": "Bioinformatics Advances",
+    "pubDate": "2026-12-21",
+    "doi": "10.1093/bioadv/vbag381",
+    "url": "https://doi.org/10.1093/bioadv/vbag381",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1093/bioadv/vbag381",
+      "source": "OpenAlex oa_status=gold (checked 2026-12-22); CC BY; publisher page returned HTTP 403 and PMC/Europe PMC had not yet indexed the full text, so only the published abstract was used for this synopsis."
+    },
+    "whyItMatters": "Combines human mutation rates with AI missense variant effect predictions to model damaging-mutation risk across the ageing human proteome and identify cellular buffering strategies linked to disease.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-22 (newly published); Semantic Scholar returned 404 (not yet indexed)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "As humans age, cells gradually accumulate DNA mutations, including missense mutations that swap one amino acid for another in a protein. Many of these changes are harmless, while others disrupt protein folding or function and contribute to age-related disease. Knowing how likely different human proteins are to acquire damaging mutations over a lifetime is central to understanding why specific tissues and pathways break down with age. Until recently, however, predicting which of the millions of possible amino acid changes are truly harmful across the entire human proteome was out of reach. New artificial intelligence models that predict variant effects at genome scale now make it possible to ask how mutation burden plays out across the ageing proteome as a whole.",
+      "did": "In this single-author computational study published in Bioinformatics Advances, Sebastian Pechmann evaluated both the utility and the current limits of genome-wide AI variant effect predictions for building a systems-level view of ageing. To quantify how vulnerable proteins are to harmful changes, he defined a metric called mutation risk—the probability of incurring a damaging mutation—by combining human mutation rates with genome-wide missense variant effect predictions. Using this framework, he modelled mutation risk across the ageing human proteome, examined how genotypic DNA mutations interact with phenotypic protein errors, checked for links to known phenotype and disease annotations, and released the implementation publicly on GitHub (pechmannlab/MissSense).",
+      "found": "According to the published abstract, modelling mutation risk across the human proteome uncovered intrinsic determinants that make certain genes or proteins more or less prone to accumulating damaging mutations during ageing. The systems-level analysis also illuminated the interplay between genotypic mutations (changes encoded in DNA) and phenotypic mutations (errors in protein production that arise without a DNA change) as organisms age. In addition, the mutation-risk framework identified several cellular buffering strategies operating across different biological scales that help mitigate the threat of damaging mutations, and it showed a direct connection between predicted mutation risk and established human phenotype and disease annotations.",
+      "limits": "Only the published abstract was available for this synopsis (the Oxford University Press article page returned HTTP 403 to automated retrieval and Europe PMC/PubMed Central had not yet indexed the full text as of December 22, 2026), so specific datasets, AI models compared, quantitative effect sizes, and named buffering mechanisms from the full paper are not reported here. In the abstract itself, the author also notes that current variant effect predictors still have important limitations that must be overcome before genome-wide models can fully trace how mutation consequences propagate through ageing and age-related disease.",
+      "terms": [
+        {
+          "term": "Missense mutation",
+          "definition": "A single-letter DNA change inside a gene that causes a different amino acid to be placed into the resulting protein."
+        },
+        {
+          "term": "Proteome",
+          "definition": "The complete set of proteins expressed by a cell, tissue, or organism."
+        },
+        {
+          "term": "Variant effect prediction",
+          "definition": "Computational or AI modelling that estimates whether a given genetic change will be benign or damaging to protein function."
+        },
+        {
+          "term": "Genotypic vs. phenotypic mutation",
+          "definition": "Genotypic mutations are permanent changes in the DNA sequence, whereas phenotypic mutations are transient errors during transcription or translation that alter a protein without changing the underlying DNA."
+        },
+        {
+          "term": "Cellular buffering",
+          "definition": "Biological mechanisms—such as chaperones, quality-control pathways, or network redundancy—that absorb or reduce the harmful impact of mutations."
+        }
+      ]
+    }
   }
 ]
