@@ -18863,5 +18863,105 @@
         }
       ]
     }
+  },
+  {
+    "slug": "baranes-2026-chromatin-organisation-neuronal-ageing",
+    "group": "latest",
+    "title": "Disruption of Chromatin Organisation Elicits Ageing-Associated Phenotypes in a Scalable Human iPSC-Derived Neuron Model",
+    "authors": [
+      "Koby Baranes",
+      "Eleni Patili",
+      "Joana M Tavares",
+      "Noah Poulin",
+      "Fabio M D'Orazio",
+      "Krisztián Papp",
+      "Endre Sebestyén",
+      "Berfin Barlas",
+      "Anatoly Vasilyev",
+      "Daniel Ives",
+      "Brendan Swain",
+      "Dumitra Bors",
+      "Saifur Rahman",
+      "T Grant Belgard",
+      "Tilmann Buerckstuemmer",
+      "Steve Horvath",
+      "Mark R N Kotter"
+    ],
+    "authorsShort": "Baranes et al.",
+    "firstAuthor": "Koby Baranes",
+    "journal": "Aging Cell",
+    "pubDate": "2026-12-21",
+    "doi": "10.1111/acel.70895",
+    "url": "https://doi.org/10.1111/acel.70895",
+    "pmid": "43221809",
+    "pmcid": "PMC13892741",
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13892741/",
+      "source": "OpenAlex oa_status=gold (checked 2026-12-22); CC BY 4.0; full text retrieved from Europe PMC fullTextXML (PMC13892741), so the abstract and full text were used for this synopsis."
+    },
+    "whyItMatters": "Controlled progerin expression in human iPSC-derived neurons triggered ageing-associated chromatin reorganisation, DNA methylation clock shifts, higher methylation entropy and DNA-damage signalling, while distributed CRISPRi chromatin perturbation reproduced some cellular features without consistently changing methylation clocks.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": 0,
+        "source": "OpenAlex cited_by_count and Semantic Scholar citationCount queried 2026-12-22 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "As the brain ages, its epigenetic marks, gene activity and function gradually decline, but it is unclear how much of this is driven by a breakdown in chromatin organisation—the way DNA is packaged and folded inside the nucleus. Some theories propose that cells age largely because they lose the epigenetic information that keeps their genes correctly controlled and preserves their identity. This study built a scalable human neuron model in which chromatin can be deliberately disturbed, and asked whether that disturbance produces features associated with neuronal ageing.",
+      "did": "The researchers converted human induced pluripotent stem cells into cortical neurons, then made two matched versions that produce progerin, the faulty Lamin A protein behind the premature-ageing disease Hutchinson–Gilford progeria syndrome, which disrupts the nuclear lamina and how chromatin is anchored to it. In one version progerin was switched on for 7 days after the cells became neurons and then withdrawn; in the other, low levels were produced continuously. Both were compared with control neurons, mainly at day 21, looking at nuclear shape, neurites, network activity, mitochondria, 3D genome folding (Hi-C), histone marks, DNA damage, DNA methylation clocks and entropy, gene expression, and proteins. As a progerin-free test, they used CRISPR interference with guide RNAs that each bind roughly 100 to 1,100 sites across the genome. Finally, they treated the continuously expressing neurons with rapamycin, resveratrol or lonafarnib.",
+      "found": "Progerin-expressing neurons developed misshapen nuclei, shorter and thinner neurites, and weaker calcium responses; in long-term recordings, the inducibly exposed neurons later showed weaker network activity. Mitochondrial respiration and ATP production fell. Chromatin folding changed over time, histone marks H3K9me3 and H3K27ac dropped, and more cells carried heavy DNA-damage signalling. Several DNA methylation clocks showed ageing-associated shifts, though inconsistently across clocks, and methylation entropy, a measure of epigenetic disorder, rose. Gene expression changed widely: 2,347 genes differed in the inducible model and 1,504 in the continuous one, with 1,218 shared. Single-cell data showed reduced mature neuronal identity and more developmental, DNA-damage and senescence-related gene activity, and a transcriptomic ageing clock shifted towards an older age. Protein data pointed to DNA-damage response kinases such as ATM and ATR. The CRISPR interference experiments reproduced some features, including altered nuclei, reduced dendrite complexity and increased DNA-damage signalling, but effects varied between guides and did not consistently change methylation clocks or entropy. All three drugs partly improved dendrites and gene-expression patterns and partly reduced DNA-damage foci, but none fully restored the control profile.",
+      "limits": "This synopsis is based on the abstract and the open-access full text in PubMed Central. The authors note that progerin is an artificial stress rather than normal ageing, and progerin protein remained detectable after withdrawal, so it is unknown whether the changes persist without it. There was no control overexpressing normal Lamin A, so some effects could reflect extra lamina protein. All three drugs lowered the progerin signal, which may partly explain their benefits. The Hi-C analysis used a single biological replicate and cannot show cause and effect. The CRISPR interference experiments cannot separate the repressor's effects from the protein simply binding many sites, and the authors conclude they do not show chromatin disruption alone causes neuronal ageing. The work focused mainly on glutamatergic cortical neurons.",
+      "terms": [
+        {
+          "term": "Chromatin",
+          "definition": "DNA packaged with proteins such as histones; how it is folded helps decide which genes are switched on or off."
+        },
+        {
+          "term": "Progerin",
+          "definition": "An abnormal form of the nuclear protein Lamin A that causes Hutchinson–Gilford progeria syndrome, a premature-ageing disease, and disrupts the nuclear lamina."
+        },
+        {
+          "term": "Nuclear lamina",
+          "definition": "A mesh of lamin proteins lining the inside of the nucleus that supports its shape and anchors parts of the genome."
+        },
+        {
+          "term": "DNA methylation clock",
+          "definition": "A formula that estimates biological or chronological age from methylation levels at selected sites in the genome."
+        },
+        {
+          "term": "Methylation entropy",
+          "definition": "A measure of how variable or disordered DNA methylation is; higher entropy is linked to epigenetic drift with age."
+        },
+        {
+          "term": "Hi-C",
+          "definition": "A method that maps which parts of the genome are physically close to each other in 3D inside the nucleus."
+        },
+        {
+          "term": "γH2AX foci",
+          "definition": "Spots of a modified histone that form at DNA breaks; counting them is a common way to measure DNA damage."
+        },
+        {
+          "term": "CRISPR interference (CRISPRi)",
+          "definition": "A technique that uses a disabled Cas9 protein fused to a repressor to switch down genes or alter chromatin at chosen DNA sites."
+        },
+        {
+          "term": "Induced pluripotent stem cells (iPSCs)",
+          "definition": "Adult cells reprogrammed to a stem-cell state so they can be turned into other cell types, such as neurons."
+        }
+      ]
+    }
   }
 ]
