@@ -19378,5 +19378,90 @@
         }
       ]
     }
+  },
+  {
+    "slug": "huergo-2026-epigenetic-clocks-dna-methylation-cirrhosis-decompensation",
+    "group": "latest",
+    "title": "Epigenetic Signatures of Acute Decompensation in Cirrhosis: DNA Methylation and Disease Progression",
+    "authors": [
+      "Estefania Huergo",
+      "Ana R López-Pérez",
+      "Costanza L Vallerga",
+      "Sara Palomino-Echeverria",
+      "Vincenzo Lagani",
+      "Eva M Uson-Raposo",
+      "Ferrán Aguilar",
+      "Cristina Lopez-Vicario",
+      "Paolo Caraceni",
+      "Alberto Q Farias",
+      "Narsis A Kiani",
+      "Sabine Klein",
+      "Frank E Uschner",
+      "Robert Schierwagen",
+      "Richard Moreau",
+      "Cristina Sánchez-Garrido",
+      "Jonel Trebicka",
+      "Joyce B J van Meurs",
+      "Joan Clària",
+      "Núria Planell",
+      "Pierre-Emmanuel Rautou",
+      "David Gómez-Cabrero"
+    ],
+    "authorsShort": "Estefania Huergo et al.",
+    "firstAuthor": "Estefania Huergo",
+    "journal": "JHEP Reports",
+    "pubDate": "2026-12-21",
+    "doi": "10.1016/j.jhepr.2026.102143",
+    "url": "https://doi.org/10.1016/j.jhepr.2026.102143",
+    "pmid": "43223396",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access",
+      "isOpen": true,
+      "url": "https://doi.org/10.1016/j.jhepr.2026.102143",
+      "source": "Gold open access (CC-BY-NC-ND 4.0) via OpenAlex & Crossref (checked 2026-12-23); not yet deposited in PubMed Central, so synopsis is based on the PubMed abstract only."
+    },
+    "whyItMatters": "Across 812 hospitalized cirrhosis patients in Europe and Latin America, blood epigenetic age acceleration modestly improved 90-day mortality prediction beyond clinical scores (p = 0.009) alongside 78 replicated nominal CpG sites.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": 0,
+        "source": "OpenAlex cited_by_count=0 and Semantic Scholar citationCount=0 queried 2026-12-23 (published 2026-12-21)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Epigenetic clocks estimate biological age from chemical tags called methyl groups attached to DNA, and accelerated epigenetic aging has been linked to higher mortality in general populations. Whether blood-based DNA methylation and epigenetic age acceleration also help stratify short-term survival in acute, high-mortality organ failure remains an open question. Acute decompensation of cirrhosis and its progression to acute-on-chronic liver failure carry high short-term mortality, yet clinical risk scores still leave wide variation in patient outcomes unexplained. Testing genome-wide DNA methylation and epigenetic clocks across two international patient cohorts helps clarify how tightly blood epigenetic aging tracks acute physiological collapse.",
+      "did": "Because this newly published Gold open-access paper was not yet deposited in PubMed Central and its publisher page could not be retrieved directly via API, this synopsis is based strictly on the structured PubMed abstract. Huergo and colleagues profiled genome-wide DNA methylation using Illumina Infinium MethylationEPIC arrays on admission buffy coat blood samples from patients hospitalized with acute decompensation of cirrhosis. They used the European PREDICT cohort (n = 623) for discovery and an ancestry-selected subset of the Latin American ACLARA cohort (n = 189) for independent assessment. The team evaluated four epigenetic clocks, median global methylation levels, and individual CpG sites for associations with 28-day progression to acute-on-chronic liver failure, 90-day mortality, and liver transplantation, and integrated selected CpG sites with paired blood transcriptomics.",
+      "found": "In the European PREDICT cohort, DNA methylation-derived age acceleration modestly improved prediction of 90-day mortality beyond standard clinical features, reaching nominal statistical significance (p = 0.009). Across the epigenome, patients who experienced adverse outcomes showed modestly higher global DNA methylation levels. Site-by-site analyses flagged nominal transition-specific CpG markers of disease progression (p < 0.005), which were predominantly hypermethylated and enriched in CpG islands and gene promoters, though none remained statistically significant after false discovery rate correction. Seventy-eight unique CpG sites met the nominal selection threshold in both the PREDICT and ACLARA cohorts. Genomic annotation and paired blood transcriptomic integration linked these loci to genes and pathways involved in inflammation, immune responses including natural killer T cells, metabolism, liver function, and lifestyle-associated processes.",
+      "limits": "Only the PubMed abstract was available for this summary, so exact effect sizes, model performance gains, and the names of the four specific epigenetic clocks tested are not reported here and require consulting the full text. Statistically, no individual CpG site survived false discovery rate multiple-testing correction, and the added predictive value of epigenetic age acceleration for 90-day mortality was modest (nominal p = 0.009), making the findings exploratory rather than clinically actionable today. Finally, methylation was measured in mixed blood cells at hospital admission rather than liver tissue in an observational design, so these patterns may reflect acute systemic inflammation and immune-cell shifts rather than causal drivers of liver failure.",
+      "terms": [
+        {
+          "term": "DNA methylation (DNAm)",
+          "definition": "The attachment of small methyl chemical groups to DNA, typically at CpG sites, which helps regulate gene activity without altering the underlying DNA sequence."
+        },
+        {
+          "term": "Epigenetic age acceleration",
+          "definition": "The difference between a person's biological age estimated by a DNA methylation clock and their chronological age; positive values indicate faster epigenetic aging."
+        },
+        {
+          "term": "CpG island",
+          "definition": "A short region of DNA rich in cytosine-guanine pairs, often located near gene promoters, where changes in methylation can switch nearby genes up or down."
+        },
+        {
+          "term": "False discovery rate (FDR)",
+          "definition": "A statistical correction used when testing hundreds of thousands of genomic sites at once to control the expected proportion of false-positive hits."
+        }
+      ]
+    }
   }
 ]
