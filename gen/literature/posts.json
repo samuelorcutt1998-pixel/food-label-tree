@@ -19031,5 +19031,352 @@
         }
       ]
     }
+  },
+  {
+    "slug": "hu-2026-mtdna-copy-number-cardiometabolic-multimorbidity",
+    "group": "latest",
+    "title": "Mitochondrial DNA Copy Number Is Associated With Incident Cardiometabolic Multimorbidity: Evidence From the European and Chinese Cohorts",
+    "authors": [
+      "Qi Hu",
+      "Peng Wu",
+      "Ying Pan",
+      "Zijian Tian",
+      "Xinhao Huang",
+      "Shiteng Gao",
+      "Yao Cheng",
+      "Jia Zhang",
+      "Kaixin Zhou",
+      "Jinxiang Ma",
+      "Qi Pan",
+      "Jian Shao"
+    ],
+    "authorsShort": "Qi Hu et al.",
+    "firstAuthor": "Qi Hu",
+    "journal": "Diabetes, Obesity & Metabolism",
+    "pubDate": "2026-12-22",
+    "doi": "10.1111/dom.71700",
+    "url": "https://doi.org/10.1111/dom.71700",
+    "pmid": "43229457",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "paywalled",
+      "isOpen": false,
+      "url": "https://doi.org/10.1111/dom.71700",
+      "source": "Crossref license indicates Wiley subscription/paywalled terms (checked 2026-12-23); not yet indexed in OpenAlex or PMC; only the PubMed abstract was available for this synopsis."
+    },
+    "whyItMatters": "Across two large European and Chinese cohorts, higher blood mitochondrial DNA copy number predicted a 12% to 14% lower risk of developing multiple cardiometabolic diseases with age.",
+    "signals": {
+      "citations": {
+        "openalex": null,
+        "semanticScholar": null,
+        "source": "Newly published 2026-12-22; not yet indexed in OpenAlex (checked 2026-12-23)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Every cell holds hundreds to thousands of copies of mitochondrial DNA (mtDNA), the small circular genome inside mitochondria that encodes key proteins for cellular energy production. Because mtDNA lacks the full suite of nuclear DNA repair systems and sits close to reactive metabolic byproducts, its abundance in blood—known as mitochondrial DNA copy number (mtDNA-CN)—tends to decline with biological aging and cellular stress. Earlier studies linked lower blood mtDNA-CN to individual age-related conditions such as type 2 diabetes or heart disease, but far less was known about whether this genome-level marker predicts cardiometabolic multimorbidity, the compounding accumulation of two or more major cardiometabolic diseases in the same person.",
+      "did": "Using prospective data from two large population cohorts—the European UK Biobank (UKB) and the Chinese Kunshan Aging Research with E-health (KARE) cohort—Qi Hu and colleagues investigated whether baseline blood mtDNA-CN predicts future cardiometabolic multimorbidity. Only the published PubMed abstract was available because the full article is behind a publisher paywall. The authors estimated mtDNA-CN from genotyping array data using standardized cohort-specific pipelines and defined cardiometabolic multimorbidity as developing at least two distinct diseases among type 2 diabetes, coronary heart disease, and ischaemic stroke. Participants who already had any of those three conditions at baseline were excluded. The team then used Cox proportional hazards regression models to compare risk across quartiles of baseline mtDNA-CN, adjusting for demographic, lifestyle, and cardiometabolic risk factors.",
+      "found": "During follow-up, researchers recorded 2,478 incident cases of cardiometabolic multimorbidity in the UK Biobank and 2,915 incident cases in the KARE cohort. In both independent populations, higher baseline blood mtDNA-CN was consistently associated with a lower risk of developing cardiometabolic multimorbidity. Compared with the lowest quartile, participants in the highest quartile of blood mtDNA-CN had a 14% lower risk in the UK Biobank (hazard ratio 0.86, 95% confidence interval 0.77 to 0.96) and a 12% lower risk in the KARE cohort (hazard ratio 0.88, 95% confidence interval 0.79 to 0.98). The replication across distinct European and East Asian populations strengthens the evidence that higher peripheral mtDNA copy number tracks resilience against multi-organ cardiometabolic aging.",
+      "limits": "Because this synopsis is based solely on the PubMed abstract, total cohort sample sizes, follow-up durations, cell-count adjustment details, and subgroup analyses could not be verified from the full text. As an observational cohort study, it cannot prove that preserving mtDNA copy number directly prevents multimorbidity; lower blood mtDNA-CN may reflect upstream systemic inflammation, shifts in blood cell composition, or subclinical metabolic dysfunction. Moreover, mtDNA-CN estimated from genotyping arrays is an indirect proxy rather than a direct assay of mitochondrial function in heart, vascular, or pancreatic tissue.",
+      "terms": [
+        {
+          "term": "Mitochondrial DNA copy number (mtDNA-CN)",
+          "definition": "The relative number of mitochondrial genome copies per nuclear genome in a blood or tissue sample, widely used as a biomarker of mitochondrial abundance and biological aging."
+        },
+        {
+          "term": "Cardiometabolic multimorbidity (CMM)",
+          "definition": "The co-occurrence of two or more major cardiometabolic diseases—here defined as type 2 diabetes, coronary heart disease, and ischaemic stroke—in the same individual."
+        },
+        {
+          "term": "Hazard ratio (HR)",
+          "definition": "A measure of relative event rate over time; an HR of 0.86 indicates a 14% lower rate of new disease during follow-up compared with the reference group."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bielemann-2026-obesity-phenotypes-epigenetic-clocks-inspire-t",
+    "group": "latest",
+    "title": "Metabolic obesity phenotypes and their association with biomarkers of aging: The INStitute for Prevention healthy agIng and medicine REjuvenative - INSPIRE-T cohort",
+    "authors": [
+      "Renata M Bielemann",
+      "Yves Rolland",
+      "Sophie Guyonnet",
+      "Jean-Marc Lemaitre",
+      "Paul Bensadoun",
+      "David Furman",
+      "Hicham El Costa",
+      "Laurent O Martinez",
+      "Pedro L Valenzuela",
+      "Juan Luis Sanchez Sanchez",
+      "Wan-Hsuan Lu",
+      "Bruno Vellas",
+      "Philipe de Souto Barreto",
+      "IHU HealthAge INSPIRE/Open Science study group"
+    ],
+    "authorsShort": "Renata M Bielemann et al.",
+    "firstAuthor": "Renata M Bielemann",
+    "journal": "Clinical Nutrition",
+    "pubDate": "2026-12-16",
+    "doi": "10.1016/j.clnu.2026.106880",
+    "url": "https://doi.org/10.1016/j.clnu.2026.106880",
+    "pmid": "43227818",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1016/j.clnu.2026.106880",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-23); full text not yet indexed in PMC/Europe PMC, so only the PubMed abstract was used for this synopsis."
+    },
+    "whyItMatters": "In 1,120 adults spanning ages 20 to 102, both metabolically healthy and metabolically unhealthy obesity tracked with faster DNA methylation aging on second-generation epigenetic clocks like GrimAge.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-23 (newly indexed)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "DNA methylation-based epigenetic clocks read chemical tags along the genome to estimate biological age—how quickly a person's cells and tissues appear to be aging relative to chronological years. While obesity is linked to shorter healthspan, researchers have debated whether excess body fat accelerates molecular aging on its own, or only when paired with overt cardiometabolic abnormalities such as high blood sugar, dyslipidemia, or hypertension. Testing how distinct metabolic obesity phenotypes map onto epigenetic clocks alongside inflammatory and mitochondrial markers helps clarify whether 'metabolically healthy' obesity truly spares the epigenome.",
+      "did": "Renata Bielemann and colleagues analyzed cross-sectional data from 1,120 community-dwelling adults aged 20 to 102 years enrolled in the French INSPIRE-T healthy-aging cohort. Because the full text was not yet indexed in PMC or Europe PMC, this synopsis relies strictly on the published PubMed abstract. Rather than relying solely on body mass index, the authors defined obesity directly by dual-energy X-ray absorptiometry (DXA) fat mass percentage (at least 25% in men and 35% in women), while examining BMI-defined obesity (30 kg/m² or higher) exploratorily. Metabolically unhealthy status was defined as having at least one cardiometabolic abnormality. Using linear regression models adjusted for age, sex, education, and physical activity, the team tested associations with four DNA methylation epigenetic clocks (Horvath, Hannum, PhenoAge, and GrimAge), inflammatory age (iAge), and plasma ATPase inhibitory factor 1 (IF1), a mitochondrial-related marker.",
+      "found": "Overall, 56.0% of participants met the DXA fat-mass threshold for obesity, comprising 47.6% with metabolically unhealthy obesity and 7.8% with metabolically healthy obesity. Compared with non-obese participants, individuals with obesity showed greater epigenetic age acceleration on the second-generation GrimAge and PhenoAge clocks. Specifically, metabolically unhealthy obesity was associated with nearly one year of higher GrimAge acceleration compared with metabolically healthy non-obesity (beta = 0.968, 95% confidence interval 0.282 to 1.654). Notably, similar accelerated epigenetic aging patterns appeared in both metabolically healthy obesity and metabolically unhealthy non-obesity, suggesting that excess adiposity and metabolic dysfunction each leave measurable marks on the DNA methylome. In contrast, plasma IF1 levels were lower in metabolically unhealthy individuals regardless of obesity status, no associations were seen for inflammatory age (iAge), and GrimAge associations showed sex-specific differences.",
+      "limits": "Only the PubMed abstract was available for review, so exact effect sizes for Horvath, Hannum, PhenoAge, sex-stratified analyses, and BMI comparisons could not be inspected. Because the study design is cross-sectional, it captures a single snapshot in time and cannot establish whether obesity or metabolic impairment drives epigenetic clock acceleration, or whether shared genetic or lifestyle factors influence both. Longitudinal follow-up is needed to see how shifts in body composition alter epigenetic aging trajectories over time.",
+      "terms": [
+        {
+          "term": "Epigenetic age acceleration",
+          "definition": "The difference between a person's DNA methylation-predicted biological age and their chronological age; positive values indicate faster-than-expected molecular aging."
+        },
+        {
+          "term": "GrimAge and PhenoAge",
+          "definition": "Second-generation DNA methylation clocks trained to predict physiological decline, disease risk, and mortality rather than chronological age alone."
+        },
+        {
+          "term": "DXA (dual-energy X-ray absorptiometry)",
+          "definition": "An imaging scan that directly measures body fat percentage and lean mass, offering a more accurate adiposity measure than body mass index alone."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "iribarren-lopez-2026-ms-exacerbated-aging-mtdna-decline",
+    "group": "latest",
+    "title": "Multiple Sclerosis Is Associated with an Exacerbated Aging-Related Decline in Mitochondrial DNA and Function",
+    "authors": [
+      "Andrea Iribarren-López",
+      "Aitor Zabala",
+      "Hirune Crespillo-Velasco",
+      "Tamara Castillo-Triviño",
+      "Ainhoa Alberro",
+      "David Otaegui"
+    ],
+    "authorsShort": "Andrea Iribarren-López et al.",
+    "firstAuthor": "Andrea Iribarren-López",
+    "journal": "Aging and Disease",
+    "pubDate": "2026-12-16",
+    "doi": "10.14336/ad.2026.0680",
+    "url": "https://doi.org/10.14336/ad.2026.0680",
+    "pmid": "43226791",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://www.aginganddisease.org/EN/PDF/10.14336/AD.2026.0680",
+      "source": "OpenAlex oa_status=gold (checked 2026-12-23); full PDF downloaded and reviewed alongside the PubMed abstract."
+    },
+    "whyItMatters": "Immune cells from people with multiple sclerosis show lower mitochondrial DNA copy number and an age-linked decline in mtDNA and ATP output not seen in healthy controls, pointing to accelerated mitochondrial genome aging.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-23 (early access Dec 16, 2026)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Mitochondrial dysfunction and loss of mitochondrial DNA (mtDNA) integrity are classic hallmarks of biological aging, and they also play a prominent role in multiple sclerosis (MS), a chronic inflammatory neurodegenerative disease. As modern therapies help people with MS live longer, clinicians increasingly see disability progress with age even when overt inflammatory relapses subside. Understanding whether chronological aging and MS interact to accelerate mitochondrial genome depletion and bioenergetic decline in peripheral immune cells could explain why age is such a strong driver of MS progression.",
+      "did": "Using two cross-sectional human cohorts spanning ages 15 to 89 years, Andrea Iribarren-López and colleagues examined how aging affects mitochondrial DNA and bioenergetic function in peripheral immune cells of people with MS compared with healthy controls. Based on the open-access full text and abstract, the team analyzed a DNA cohort of 264 donors and a peripheral blood mononuclear cell (PBMC) cohort of 60 donors. They measured three complementary markers: mitochondrial DNA copy number (mtDNA-CN) by quantitative PCR, cellular ATP production via luminescence assays both at baseline and under chemical inhibition of mitochondrial respiratory Complexes I and III, and mitochondrial membrane potential using TMRM staining with flow cytometry.",
+      "found": "People with MS had significantly lower blood mtDNA copy number than healthy controls overall, and importantly, a negative correlation between mtDNA-CN and chronological age appeared only in the MS group—not in healthy controls. A parallel pattern emerged for cellular energy output: basal ATP levels were comparable between groups on average, but declined significantly with age exclusively in people with MS. When researchers stressed the cells by blocking mitochondrial Complexes I and III, immune cells from people with MS—especially donors under age 50—were less able to maintain ATP production than cells from healthy peers, hinting at reduced bioenergetic reserve early in the disease course. Mitochondrial membrane potential remained largely preserved across groups, though it likewise showed an age-related downward trend restricted to people with MS.",
+      "limits": "As the authors note in the full text, measuring bulk PBMCs provides a clinically accessible snapshot of peripheral immune aging, but results can be shifted by age- or disease-related changes in the proportions of specific immune cell subtypes rather than purely cell-intrinsic mitochondrial loss. In addition, the MS cohort included patients across varied disability scores, disease subtypes, disease durations, and treatments, and the study did not run sensitivity analyses adjusting for relapse status, corticosteroid use, or specific disease-modifying therapies. Because the design is cross-sectional, longitudinal tracking of individual patients will be required to confirm whether steeper mtDNA decline predicts faster clinical disability.",
+      "terms": [
+        {
+          "term": "Peripheral blood mononuclear cells (PBMCs)",
+          "definition": "Immune cells isolated from blood—mainly lymphocytes and monocytes—commonly used to study systemic immune aging and metabolism."
+        },
+        {
+          "term": "Mitochondrial Complexes I and III",
+          "definition": "Key enzyme complexes in the mitochondrial electron transport chain that generate the electrochemical gradient needed to produce ATP."
+        },
+        {
+          "term": "Mitochondrial membrane potential (ΔΨm)",
+          "definition": "The electrical charge difference across the inner mitochondrial membrane that powers ATP synthesis and serves as an indicator of mitochondrial health."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "xu-2026-colibactin-mutational-imprints-early-onset-crc",
+    "group": "latest",
+    "title": "Colibactin mutational imprints in early-onset colorectal cancer: Evidence for a subset model of accelerated initiation",
+    "authors": [
+      "Guo-Shuai Xu",
+      "Ying Cui",
+      "Nan Yao",
+      "Jun Qu",
+      "Wen-Qiang Li"
+    ],
+    "authorsShort": "Guo-Shuai Xu et al.",
+    "firstAuthor": "Guo-Shuai Xu",
+    "journal": "World Journal of Gastrointestinal Oncology",
+    "pubDate": "2026-12-21",
+    "doi": "10.4251/wjgo.128309",
+    "url": "https://doi.org/10.4251/wjgo.128309",
+    "pmid": null,
+    "pmcid": null,
+    "type": "review",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (diamond)",
+      "isOpen": true,
+      "url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=128309&filepath=8E31D0401EB18CD6271A9142AB7E05E30D5C5F8C7936C2A286C06A4E3CD0F3EEA30E9F2385E65B5B",
+      "source": "OpenAlex oa_status=diamond (checked 2026-12-23); full open-access PDF downloaded and reviewed alongside the abstract."
+    },
+    "whyItMatters": "Critically evaluates how DNA cross-linking by the gut bacterial toxin colibactin leaves permanent somatic mutational signatures (SBS88 and ID18) that may accelerate colorectal tumor initiation in a defined subset of younger patients.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-23 (published 2026-12-21)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Every somatic mutation left behind in a tissue's DNA acts like a fossil record of the damaging agents that cell encountered earlier in life. As rates of early-onset colorectal cancer rise globally without a full explanation from inherited genetics or known lifestyle factors, attention has turned to colibactin—a genotoxin produced by gut bacteria carrying the polyketide synthase (pks) gene island. Colibactin chemically alkylates and cross-links host DNA, imprinting distinctive mutational signatures known as single-base substitution signature 88 (SBS88) and insertion-and-deletion signature 18 (ID18). Determining whether these bacterial DNA scars actually accelerate cancer initiation—or merely mark past exposure—is a central question in somatic mutagenesis.",
+      "did": "In this open-access minireview (reviewed from both abstract and full text), Guo-Shuai Xu and colleagues systematically evaluate the entire causal chain linking pks-positive gut bacteria to early-onset colorectal cancer. They synthesize evidence across four layers: chemical and cellular infection experiments defining how colibactin induces DNA double-strand breaks and interstrand cross-links; organoid and animal models testing mutagenesis; large tumor-genome sequencing studies mapping SBS88 and ID18 across normal colonic crypts, precancerous adenomas, and cancers; and epidemiological analyses examining age at diagnosis, birth cohorts, and geographic variation.",
+      "found": "The authors conclude that colibactin is one of the most mechanistically grounded microbial mutagens linked to human colorectal carcinogenesis, but argue for a cautious 'subset model' rather than a universal explanation for early-onset disease. Experimental models clearly prove that pks-positive bacteria generate DNA interstrand cross-links and reproducible SBS88/ID18 mutation patterns, and sequencing studies find these same imprints in normal colonic crypts, adenomas, and colorectal tumors—often occurring as early clonal events, enriched in younger patients, and occasionally contributing directly to driver mutations in genes such as APC. Taken together, the evidence supports a model in which colibactin-induced DNA injury can shorten the path to tumor initiation in a molecularly definable subset of colorectal cancers.",
+      "limits": "The review emphasizes major evidentiary gaps that prevent treating colibactin signatures as proven clinical risk predictors today. Detecting pks-positive bacteria in an adult's gut does not prove when—or whether—genotoxic exposure actually reached the colonic epithelium earlier in life, and calling SBS88/ID18 signatures from sequencing data is sensitive to analytical methods. Furthermore, carrying a mutational scar does not automatically mean that mutation drove tumor growth, age at diagnosis does not reveal when initiation began, and no prospective human cohort has yet followed childhood colonization to early-onset cancer decades later. Longitudinal, spatial, and functional studies remain necessary to separate passive exposure markers from true causal drivers.",
+      "terms": [
+        {
+          "term": "Mutational signature (SBS88 / ID18)",
+          "definition": "Characteristic patterns of single-base DNA substitutions (SBS88) and small insertions or deletions (ID18) left behind by colibactin-induced DNA damage."
+        },
+        {
+          "term": "DNA interstrand cross-link",
+          "definition": "A severe form of DNA damage in which two opposite strands of the double helix become covalently linked, blocking replication and triggering repair errors or breaks."
+        },
+        {
+          "term": "Polyketide synthase (pks) island",
+          "definition": "A cluster of bacterial genes—most notably in certain E. coli strains—that encodes the enzymes required to synthesize the genotoxin colibactin."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hayashi-2026-clonal-hematopoiesis-anthracycline-cardiac-survivors",
+    "group": "latest",
+    "title": "Early Cardiac Disease in Anthracycline Exposed Childhood Cancer Survivors: Reversibility and Clonal Hematopoiesis Prevalence",
+    "authors": [
+      "Robert James Hayashi",
+      "Jie Zheng",
+      "Joshua D. Mitchell",
+      "Aecha Ybarra",
+      "Janet N. Scheel",
+      "Debra Spoljaric",
+      "Manish Aggarwal",
+      "Kara Felts",
+      "Emily LaFentres",
+      "Liza Overton",
+      "Randi E. Foraker",
+      "Gaël Genet",
+      "Chritopher Xie",
+      "Kenneth X. Walsh",
+      "Pam Woodard"
+    ],
+    "authorsShort": "Robert James Hayashi et al.",
+    "firstAuthor": "Robert James Hayashi",
+    "journal": "Research Square (preprint)",
+    "pubDate": "2026-12-21",
+    "doi": "10.21203/rs.3.rs-11946244/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-11946244/v1",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://www.researchsquare.com/article/rs-11946244/v1.pdf",
+      "source": "Research Square open-access preprint (checked 2026-12-23); NOT peer reviewed; full preprint PDF downloaded and reviewed alongside the abstract."
+    },
+    "whyItMatters": "Ultra-deep error-corrected DNA sequencing detected somatic clonal hematopoiesis mutations in 44% of anthracycline-exposed childhood cancer survivors—and in 4 of 5 with early cardiac MRI abnormalities.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-23 (preprint posted 2026-12-21)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Clonal hematopoiesis (CH)—the expansion of blood stem cell clones carrying acquired somatic DNA mutations in genes such as DNMT3A, TET2, TP53, and PPM1D—is a classic genomic hallmark of aging that increases cardiovascular risk in older adults. DNA-damaging chemotherapies like anthracyclines can select for mutant blood clones much earlier in life, potentially accelerating biological aging of the blood and heart in childhood cancer survivors. Understanding whether early, subclinical heart injury after anthracycline therapy coincides with somatic CH mutations could open new avenues for monitoring and early intervention. Note: this is a Research Square preprint and has not yet undergone peer review.",
+      "did": "Robert James Hayashi and colleagues enrolled 30 childhood cancer survivors with prior anthracycline exposure (averaging 6.8 years after completing therapy, range 1.5 to 21.5 years) in a prospective pilot study reviewed here from the open-access preprint PDF and abstract. Participants underwent two cardiac magnetic resonance imaging (cMRI) scans spaced one year apart alongside 2-D echocardiography, and those with cardiac abnormalities received cardiologist counseling on modifiable cardiovascular risk factors. To detect low-frequency somatic blood mutations, the authors collected blood samples from 27 of the 30 participants and performed ultra-deep, error-corrected DNA sequencing (anchored multiplex PCR with molecular barcoding, targeting 25.5 million reads per sample down to a 0.1% variant allele frequency) across a 17-gene clonal hematopoiesis panel including ASXL1, ATM, CHEK2, DNMT3A, JAK2, PPM1D, TET2, and TP53.",
+      "found": "Five of the 30 survivors (17%) showed early cardiac abnormalities on baseline cMRI, including two who also had abnormal 2-D echocardiograms with reduced strain. On repeat cMRI one year later, abnormalities had resolved in three of those five patients. None of the participants had poor modifiable cardiovascular risk profiles; all scored in the ideal or average range. Strikingly, error-corrected DNA sequencing detected clonal hematopoiesis-associated somatic mutations in 44% of tested survivors (12 of 27), despite their young age. Among the five patients with early cardiac MRI abnormalities, 80% (4 of 5) carried detectable CH mutations, suggesting a notable enrichment of somatic blood clones in survivors showing early subclinical heart changes.",
+      "limits": "This work is a non-peer-reviewed preprint from a small pilot cohort of 30 survivors (with 27 sequenced), which limits statistical power and prevents firm causal conclusions. Participants had diverse primary cancer diagnoses and varied treatment regimens, making subgroup risk quantification infeasible. Counseling to improve cardiovascular risk factors was not delivered through a uniform structured rehabilitation program, and lifestyle changes were self-reported. Crucially, blood was sequenced at only a single time point, so the authors could not determine when somatic CH clones emerged relative to chemotherapy or whether clonal expansion preceded or followed the cMRI changes.",
+      "terms": [
+        {
+          "term": "Clonal hematopoiesis (CH)",
+          "definition": "The expansion of a population of blood cells descended from a single hematopoietic stem cell carrying an acquired somatic DNA mutation, without overt blood cancer."
+        },
+        {
+          "term": "Error-corrected DNA sequencing",
+          "definition": "High-depth sequencing using unique molecular barcodes to distinguish genuine ultra-rare somatic mutations (down to 0.1% frequency) from sequencing errors."
+        },
+        {
+          "term": "Variant allele frequency (VAF)",
+          "definition": "The fraction of DNA sequencing reads at a given genomic position carrying a specific mutation, reflecting the size of a mutant cell clone."
+        }
+      ]
+    }
   }
 ]
