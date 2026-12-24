@@ -19463,5 +19463,532 @@
         }
       ]
     }
+  },
+  {
+    "slug": "kowald-2026-mtdna-deletion-accumulation-times-tabula-muris-senis",
+    "group": "latest",
+    "title": "Inferring accumulation times of mitochondrial DNA deletion mutants from cross-sectional single-cell data: Application to Tabula Muris Senis",
+    "authors": [
+      "Axel Kowald",
+      "Thomas B L Kirkwood"
+    ],
+    "authorsShort": "Axel Kowald, Thomas B L Kirkwood",
+    "firstAuthor": "Axel Kowald",
+    "journal": "npj Aging",
+    "pubDate": "2026-12-23",
+    "doi": "10.1038/s41514-026-00601-4",
+    "url": "https://doi.org/10.1038/s41514-026-00601-4",
+    "pmid": "43234900",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (journal)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1038/s41514-026-00601-4",
+      "source": "npj Aging is a fully open-access journal and PubMed lists author copyright (checked 2026-12-24); OpenAlex had no record yet. nature.com returned HTTP 503, so only the PubMed abstract was used."
+    },
+    "whyItMatters": "Estimates that a mitochondrial DNA deletion can go from first appearance to near-total takeover of a mouse muscle cell in about three months.",
+    "signals": {
+      "citations": {
+        "openalex": null,
+        "semanticScholar": 1,
+        "source": "OpenAlex returned 404 (not yet indexed) 2026-12-24; Semantic Scholar citationCount=1 queried 2026-12-24"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Mitochondria carry their own small DNA, and each cell holds many copies of it. With age, some muscle and other non-dividing cells fill up with copies that are missing a chunk. When these deletion mutants reach a high share of a cell's copies, the cell struggles to make energy. What has been hard to pin down is speed: does one bad copy creep upward over most of a lifetime, or does it take over quickly once it appears? The answer matters because it separates two pictures of aging, one of slow steady decay and one of rare accidents followed by rapid spread.",
+      "did": "The authors had already built a mathematical model, described in a companion study, that treats mitochondrial DNA copies as a population in which copies are born and die at random. That earlier work showed the model can recover three hidden quantities from snapshots of single cells: how often deletions arise, how large an advantage they have, and what fraction of them have an advantage at all. Here they applied it to real data. They used single-cell RNA sequencing from Tabula Muris Senis, a public atlas of mouse tissues sampled across the lifespan, and identified and counted mitochondrial DNA deletions in limb muscle cells at several ages.",
+      "found": "Deletions were not spread evenly. There were clear hotspots, and deletions at two genes, ND5 and ND6, went along with a higher share of mutant copies in the cell. That fits the idea that losing these genes disrupts a feedback signal and gives the shortened DNA a copying advantage. Deletions affecting another gene, ATP6, went along with a lower mutant share, which the authors call unexpected and read as a sign that ATP6 helps mitochondrial DNA propagate. Most cells carried very few different kinds of deletion, which limits which explanations are plausible. Fitting the model gave an average time of about three months from a deletion's first appearance to near-complete dominance of the cell. Together the results support a model of rare mutation events followed by fast expansion of a single mutant line.",
+      "limits": "Only the abstract could be read for this synopsis, so details such as the number of cells and the uncertainty around the three-month figure are not given here. The time is inferred by fitting a model to snapshots of different cells; nobody watched a single cell over three months, so it depends on the model's assumptions. The deletions were identified from RNA data, not by sequencing the DNA itself. The data come from mouse limb muscle, and the abstract does not test whether the same timing holds in other tissues or in people.",
+      "terms": [
+        {
+          "term": "Mitochondrial DNA (mtDNA)",
+          "definition": "A small circular genome inside mitochondria, separate from the DNA in the cell nucleus and present in many copies per cell."
+        },
+        {
+          "term": "Deletion mutant",
+          "definition": "A copy of the DNA that is missing a stretch of its sequence."
+        },
+        {
+          "term": "Heteroplasmy",
+          "definition": "A mix of normal and mutant mitochondrial DNA in one cell, often given as the mutant share."
+        },
+        {
+          "term": "Clonal expansion",
+          "definition": "The spread of copies that all descend from one original mutant."
+        },
+        {
+          "term": "Moran process",
+          "definition": "A mathematical model of a fixed-size population in which one member is copied and one is removed at each step."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "barros-2026-dna-methylation-clocks-gerotherapeutic-trials-review",
+    "group": "latest",
+    "title": "DNA methylation clocks as endpoints in gerotherapeutic clinical trials: A systematic review",
+    "authors": [
+      "Duarte Barros",
+      "Arian Daneshpour",
+      "Jian Hua Tay",
+      "Pratham Sharma",
+      "Rizana Riyaz",
+      "Ruimin Ma",
+      "Brendon Stubbs",
+      "Weilan Wang",
+      "Andrea Britta Maier"
+    ],
+    "authorsShort": "Duarte Barros, Arian Daneshpour, Jian Hua Tay … Andrea Britta Maier",
+    "firstAuthor": "Duarte Barros",
+    "journal": "Research Square (preprint)",
+    "pubDate": "2026-12-22",
+    "doi": "10.21203/rs.3.rs-12102722/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-12102722/v1",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://www.researchsquare.com/article/rs-12102722/v1.pdf",
+      "source": "Research Square open-access preprint, CC BY 4.0 (checked 2026-12-24); NOT peer reviewed; full preprint PDF downloaded and read alongside the abstract."
+    },
+    "whyItMatters": "Pulls together 54 papers testing whether treatments can turn back DNA methylation clocks, and finds the answer depends on which clock, which treatment and who is treated.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-24 (preprint posted 2026-12-22); Semantic Scholar returned 404 (not yet indexed)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "DNA methylation clocks read chemical tags on DNA and turn them into an estimate of biological age. Trials of possible anti-aging treatments increasingly use them, because waiting decades to see who lives longer is not practical. That only works if the clocks respond to treatment in a consistent way. This review asks how they have behaved in human trials so far.",
+      "did": "The team searched six databases and screened 42,023 records, ending with 54 articles. These covered 29 randomised controlled trials with 4,221 participants and 27 uncontrolled trials with 909 participants. They sorted results by type of treatment, by whether participants were healthy or had a health condition, and by clock generation. Early clocks were trained to guess calendar age; later ones aim at health risk, the pace of aging, or possible causes. Two reviewers also rated each study's risk of bias. A treatment arm counted as a benefit for a clock generation if at least one clock in that generation moved significantly in the good direction.",
+      "found": "Results were mixed. Among randomised drug trials, three of six studies in people with a health condition showed beneficial changes, including HIV treatment in people new to it, semaglutide in people with HIV, and bezisterim in Alzheimer's disease. Plasma exchange lowered clock age partway through one trial, but the difference was gone by the end. Supplements helped in three of four studies of healthy people and one of five in people with health conditions; higher-dose vitamin D, nucleotides and multivitamin-minerals did better than B vitamins. Lifestyle programmes showed benefits in two of three studies of healthy people and one of five in people with health conditions. The first-generation clocks were used most often, but second-generation, pace-of-aging and noise-reduced versions responded more often.",
+      "limits": "This is a preprint and has not been peer reviewed. The authors stress that the trials differed widely in participants, length, clocks used and reporting, so treatments cannot be ranked against each other. Many trials were small and short. All of the uncontrolled studies were judged to have a serious risk of bias. Counting a benefit when any one clock improves is a generous rule, because testing many clocks raises the odds of a chance hit. A lower clock reading has also not been shown here to mean a longer or healthier life. One author discloses co-founding a longevity medicine clinic.",
+      "terms": [
+        {
+          "term": "DNA methylation",
+          "definition": "Small chemical tags on DNA that help control gene activity and shift with age."
+        },
+        {
+          "term": "Epigenetic clock",
+          "definition": "A formula that estimates age or health risk from methylation at selected DNA sites."
+        },
+        {
+          "term": "Surrogate endpoint",
+          "definition": "A stand-in measurement used in a trial in place of the outcome that really matters, such as illness or death."
+        },
+        {
+          "term": "Randomised controlled trial",
+          "definition": "A study that assigns people by chance to a treatment or a comparison group."
+        },
+        {
+          "term": "DunedinPACE",
+          "definition": "A methylation measure designed to estimate how fast a person is aging right now."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "rius-bonet-2026-measuring-biological-aging-tools-challenges",
+    "group": "latest",
+    "title": "Measuring biological aging: current tools and challenges",
+    "authors": [
+      "Julia Rius-Bonet",
+      "Eloy Santos-Pujol",
+      "Ainhoa Pérez-López",
+      "Yao Xu",
+      "Marta Massip-Salcedo",
+      "Manel Esteller",
+      "Salvador Macip"
+    ],
+    "authorsShort": "Julia Rius-Bonet, Eloy Santos-Pujol, Ainhoa Pérez-López … Salvador Macip",
+    "firstAuthor": "Julia Rius-Bonet",
+    "journal": "npj Aging",
+    "pubDate": "2026-12-22",
+    "doi": "10.1038/s41514-026-00627-8",
+    "url": "https://doi.org/10.1038/s41514-026-00627-8",
+    "pmid": null,
+    "pmcid": null,
+    "type": "review",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1038/s41514-026-00627-8",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-24); CC BY 4.0. nature.com returned HTTP 503, so the full text could not be read; the abstract and short public search excerpts of the article were used."
+    },
+    "whyItMatters": "A peer-reviewed review of biological-age tools, including epigenetic clocks, that advises caution with the whole idea until better clocks exist.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-24 (newly published); Semantic Scholar returned 404 (not yet indexed)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Two people born on the same day can age very differently, and so can two organs, or even two cells, in the same body. Calendar age misses this. Biological age is meant to capture it: a hidden state of aging-related change that tracks more closely with disease and general health. A trustworthy way to measure it would help spot unhealthy aging early and show whether a treatment or habit is really helping. Tests that claim to report a biological age, many of them based on chemical tags on DNA, are the subject of this review.",
+      "did": "This is a review article, so the authors did not run a new experiment. They went through the main tools currently used to estimate biological age and set out the challenges that still need solving. Public excerpts of the article show that its scope includes epigenetic clocks, which read methylation tags on DNA, as well as newer multimodal clocks that combine several kinds of measurement, such as physical measures, lab samples and imaging.",
+      "found": "The main message is a caution. The authors propose that, until better clocks are defined, biological age should be used with care as a concept. The excerpts point to two groups of problems. The first is reproducibility: the same clock should give the same answer when repeated, and similar clocks should agree with each other. The second is variability: readings differ widely between individuals and between tissues, which the authors say would favour building clocks for specific organs. They also note that multimodal clocks, although promising, can be fitted too closely to a small training group, and that it is hard to know whether an added layer brings new information or repeats what one clock already captured. They urge scientific papers to describe clock results realistically, to avoid lending support to clinical misuse.",
+      "limits": "The full article could not be retrieved for this synopsis. It rests on the published abstract and a few short public excerpts, so it leaves out the review's detailed comparison of individual tools. A review reflects its authors' choice of studies and their judgement, and the abstract does not say that a systematic search was used. It offers no new data on whether any particular clock is accurate. The call for caution is the authors' proposal and is not a measured result.",
+      "terms": [
+        {
+          "term": "Chronological age",
+          "definition": "Time since birth."
+        },
+        {
+          "term": "Biological age",
+          "definition": "An estimate of how far aging-related change has progressed in a body, tissue or cell."
+        },
+        {
+          "term": "Epigenetic clock",
+          "definition": "A formula that estimates age from methylation tags at chosen DNA sites."
+        },
+        {
+          "term": "Multimodal clock",
+          "definition": "An age estimate that combines different kinds of data, such as blood markers, imaging and DNA tags."
+        },
+        {
+          "term": "Overfitting",
+          "definition": "When a model learns the quirks of its training data and then performs poorly on new people."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "huang-2026-granulosa-chromatin-aging-menopause-genome-maintenance",
+    "group": "latest",
+    "title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
+    "authors": [
+      "Lianqing Huang"
+    ],
+    "authorsShort": "Lianqing Huang",
+    "firstAuthor": "Lianqing Huang",
+    "journal": "Research Square (preprint)",
+    "pubDate": "2026-12-22",
+    "doi": "10.21203/rs.3.rs-12186995/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://www.researchsquare.com/article/rs-12186995/v1.pdf",
+      "source": "Research Square open-access preprint, CC BY 4.0 (checked 2026-12-24); NOT peer reviewed; full preprint PDF downloaded and read alongside the abstract."
+    },
+    "whyItMatters": "Links the genetics of menopause timing to DNA repair and copying, and names four candidate genes, though key parts are provisional.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-24 (preprint posted 2026-12-22); Semantic Scholar returned 404 (not yet indexed)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "The ovaries age earlier than most of the body, and an earlier menopause is linked to osteoporosis, heart disease and earlier death. Large genetic studies have already tied menopause timing to how well cells respond to DNA damage. What is less clear is which ovarian cells carry that inherited risk, and which genes near the signals are doing the work.",
+      "did": "This is a computer-based study that reanalyses existing datasets. It used maps of open DNA from single cells across 22 mouse tissues at 1, 5 and 21 months of age, and human gene-activity data from the GTEx project. These were combined with a genetic study of age at natural menopause covering 173,424 people. To move from a DNA region to a specific gene, the author required agreement across several statistical methods and set the ranking rules in advance. Testis data and male infertility served as a comparison that should show nothing.",
+      "found": "In the mouse ovary, granulosa cells, which surround and support the egg, showed by far the most age-related change in DNA packaging, with about 55,000 altered regions. Inherited differences in menopause timing were concentrated in DNA that is open in these cells. At the pathway level, the menopause signals clustered in DNA repair, tolerance of DNA damage and accurate DNA copying. Two genes met the strictest standard: POLG, which copies mitochondrial DNA, and NBR1, involved in cellular recycling. UIMC1, a partner of the BRCA1 repair system, and PRIM1, which helps start DNA copying, had weaker support. The male comparison was negative. Several well-known menopause genes, including MCM8, HELB and DNA2, did not appear to act through changes in gene activity in the tissues tested.",
+      "limits": "This is a preprint by a single author, has not been peer reviewed, and includes no new laboratory experiments. The headline idea that age-related changes in granulosa cells concentrate the genetic risk is labelled provisional: it did not hold in a stricter recalculation. The broader enrichment was also not significant after accounting for general features of the genome. The oldest granulosa group rested on only 569 cell nuclei. The human ovary dataset was small, at 167 samples, and the evidence for POLG and NBR1 came mainly from thyroid tissue. The author notes that a link between the granulosa changes and the four genes has not been demonstrated.",
+      "terms": [
+        {
+          "term": "Granulosa cells",
+          "definition": "Cells that surround a developing egg, support it and make hormones."
+        },
+        {
+          "term": "Open chromatin",
+          "definition": "Stretches of DNA that are loosely packed, so the cell's machinery can reach and use them."
+        },
+        {
+          "term": "Heritability enrichment",
+          "definition": "When a set of DNA regions carries more of a trait's inherited variation than its size would predict."
+        },
+        {
+          "term": "Colocalization",
+          "definition": "A statistical test of whether two traits share the same underlying DNA variant."
+        },
+        {
+          "term": "POLG",
+          "definition": "The gene for the enzyme that copies and proofreads mitochondrial DNA."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mertz-2026-clonal-hematopoiesis-familial-mediterranean-fever",
+    "group": "latest",
+    "title": "Clonal hematopoiesis is associated with cardiac involvement in adult Familial Mediterranean Fever with atypical manifestations",
+    "authors": [
+      "Philippe Mertz",
+      "Olivier Kosmider",
+      "Julien Rossignol",
+      "Léa Savey",
+      "Marion Delplanque",
+      "Rim Bourguiba",
+      "Samuel Ardois",
+      "Zahir Amoura",
+      "Julien Haroche",
+      "Philippe Seksik",
+      "Chloé Mellaza",
+      "Sabryne Berkani",
+      "Delphine Lariviere",
+      "Robin Dhote",
+      "Selim Trad",
+      "Gaelle Leroux",
+      "Tali-Anne Schwab",
+      "Jean-Emmanuel Kahn",
+      "Jérémie Sellam",
+      "François Chasset",
+      "Raphael Itzykson",
+      "Olivier Hermine",
+      "Pierre Hirsch",
+      "Sophie Georgin-Lavialle"
+    ],
+    "authorsShort": "Philippe Mertz, Olivier Kosmider, Julien Rossignol … Sophie Georgin-Lavialle",
+    "firstAuthor": "Philippe Mertz",
+    "journal": "Rheumatology",
+    "pubDate": "2026-12-22",
+    "doi": "10.1093/rheumatology/keag682",
+    "url": "https://doi.org/10.1093/rheumatology/keag682",
+    "pmid": "43226766",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "closed",
+      "isOpen": false,
+      "url": null,
+      "source": "OpenAlex oa_status=closed (checked 2026-12-24); only the abstract was available."
+    },
+    "whyItMatters": "Somatic mutations in blood stem cells tracked with heart complications in adults whose inherited inflammatory disease had become unstable.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": 0,
+        "source": "OpenAlex cited_by_count=0 and Semantic Scholar citationCount=0 queried 2026-12-24 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Blood stem cells pick up DNA mutations over a lifetime. Sometimes one mutated cell gains an edge and its descendants make up a noticeable share of the blood. This is called clonal hematopoiesis. It becomes more common with age, and the mutated immune cells can be more inflammatory. That raises a question for people who already have an inflammatory disease: could these acquired mutations make it worse? Familial Mediterranean fever, an inherited condition that causes repeated bouts of inflammation, is a useful place to look.",
+      "did": "The researchers ran a prospective study of 51 adults with familial Mediterranean fever. All had new inflammatory symptoms, complications or a loss of disease control even though they were taking their treatment. The team sequenced 45 genes linked to blood cancers and looked for mutations acquired during life. They counted a person as having clonal hematopoiesis if a mutation appeared in at least 1% of the DNA copies read. They then compared the clinical and biological features of people with and without these clones.",
+      "found": "Clones were found in 23 of the 51 patients, or 45%. The mutations were mainly in DNMT3A and TET2, two genes that help control methylation tags on DNA. Unusual disease features were much more common in people with clones: 52.2%, against 10.7% in those without, an odds ratio of 9.09. The heart finding stood out. Pericarditis, an inflammation of the sac around the heart, occurred in six of the 23 people with clones and in none of the others. Three of those cases involved tamponade, a dangerous build-up of fluid that presses on the heart. The links remained significant when the researchers used stricter, conventional definitions of clonal hematopoiesis. They suggest that the clones act as a second hit that modifies the inherited disease.",
+      "limits": "Only the abstract was available, because the paper is paywalled. The study is small, and the range of uncertainty around the odds ratio is wide, from 2.13 to 38.77. Every participant already had unstable or unusual disease, so the 45% figure should not be applied to all people with this condition or to the general public. The study shows an association and does not prove that the clones caused the heart problems. The abstract does not say how age, which raises the odds of having clones, was handled. The authors say that using clone testing to guide stronger treatment still has to be studied.",
+      "terms": [
+        {
+          "term": "Clonal hematopoiesis",
+          "definition": "A state in which a sizeable share of blood cells descends from one mutated stem cell."
+        },
+        {
+          "term": "Somatic mutation",
+          "definition": "A DNA change acquired during life, as opposed to one inherited from a parent."
+        },
+        {
+          "term": "DNMT3A and TET2",
+          "definition": "Genes that help add and remove methylation tags on DNA; both are often mutated in aging blood."
+        },
+        {
+          "term": "Variant allele fraction",
+          "definition": "The share of DNA copies at one position that carry the mutation."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A comparison of the odds of an outcome in two groups; 1 means no difference."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "li-2026-left-behind-experience-telomere-shortening-youth",
+    "group": "latest",
+    "title": "Inflammation, telomere shortening, and striatal microstructure as bridges between left-behind experience and psychological distress in Chinese youth",
+    "authors": [
+      "Xiaojing Li",
+      "Wei Wei",
+      "Jia Cai",
+      "Peiyan Ni",
+      "Mingli Li",
+      "Qiang Wang",
+      "Wei Deng",
+      "Wanjun Guo",
+      "Tao Li"
+    ],
+    "authorsShort": "Xiaojing Li, Wei Wei, Jia Cai … Tao Li",
+    "firstAuthor": "Xiaojing Li",
+    "journal": "Psychological Medicine",
+    "pubDate": "2026-12-22",
+    "doi": "10.1017/s003329172610676x",
+    "url": "https://doi.org/10.1017/s003329172610676x",
+    "pmid": "43226036",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1017/s003329172610676x",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-24); CC BY 4.0; full text read on Cambridge Core."
+    },
+    "whyItMatters": "Links long parental absence in childhood to inflammation, shorter telomeres and more distress, with telomeres accounting for part of the statistical link.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": 0,
+        "source": "OpenAlex cited_by_count=0 and Semantic Scholar citationCount=0 queried 2026-12-24 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Many children in China grow up apart from parents who have moved away for work. This left-behind experience is a known risk factor for later mental health problems, but how it might get under the skin is unclear. One candidate is the telomere, the protective cap at the end of each chromosome. Telomeres shorten as cells divide, and inflammation can speed that up. If early hardship wears telomeres down, it would tie childhood experience to a basic DNA mechanism of aging.",
+      "did": "The researchers studied 687 students in southwest China: 240 in primary school, 373 in middle school and 74 in college. They recorded how long each had been left behind, took blood, and measured two inflammatory proteins, IL-6 and TNF-alpha. Telomere length was measured in blood DNA with terminal restriction fragment analysis, a method the authors describe as the gold standard. Distress was scored with questionnaires suited to each age. Sixty college students also had brain scans to estimate free water, a possible sign of inflammation in the tissue. The team then used mediation analysis, which asks how much of a link between two things runs through a third, and adjusted for age, sex, family income, body mass index and being an only child.",
+      "found": "Students with left-behind experience had more distress and higher TNF-alpha in all three age groups. In middle school, their telomeres were slightly shorter, at 6.80 versus 6.91 thousand DNA letters. Longer separation went with more inflammation, shorter telomeres and more distress. In the statistical models, indirect paths through TNF-alpha and telomere length made up about 29% of the total link in primary school, 51% in middle school and 60% in college. The route differed by age: in college students, telomeres mattered as a step after inflammation and not on their own. College students left behind for more than three years also had shorter telomeres than those never left behind, and longer separation was tied to more free water in the striatum, a brain region involved in emotion and reward.",
+      "limits": "Everything was measured at one point in time, so the study cannot show that separation caused telomeres to shorten, or that shorter telomeres cause distress. Mediation percentages describe a statistical model and are not proof of a biological chain. The rising percentages compare different students and do not follow the same people as they grew up. The college group was small. The authors did not measure the quality of substitute care or other social support, and they left out some age groups. All participants were in school, so the results may not apply to every left-behind child. The telomere difference in middle school was small.",
+      "terms": [
+        {
+          "term": "Telomere",
+          "definition": "A repeated DNA sequence that caps and protects the end of a chromosome."
+        },
+        {
+          "term": "Left-behind experience",
+          "definition": "Growing up apart from one or both parents who have moved away for work."
+        },
+        {
+          "term": "TNF-alpha and IL-6",
+          "definition": "Signalling proteins that rise in the blood during inflammation."
+        },
+        {
+          "term": "Mediation analysis",
+          "definition": "A statistical method that estimates how much of a link between two things passes through a third."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people once instead of following them over time."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mekonnen-2026-epigenetic-clocks-telomere-metabolic-syndrome-raine",
+    "group": "latest",
+    "title": "Perinatal exposures and biological ageing markers to predict metabolic syndrome in young adults at age 22; development, validation, and clinical utility of a prediction model",
+    "authors": [
+      "Eskedar Getie Mekonnen",
+      "Kai Liu",
+      "Phillip E. Melton",
+      "Sarah Cohen-Woods",
+      "Tina Bianco-Miotto",
+      "Jessica A. Grieger"
+    ],
+    "authorsShort": "Eskedar Getie Mekonnen, Kai Liu, Phillip E. Melton … Jessica A. Grieger",
+    "firstAuthor": "Eskedar Getie Mekonnen",
+    "journal": "Journal of Developmental Origins of Health and Disease",
+    "pubDate": "2026-12-23",
+    "doi": "10.1017/s2040174426101093",
+    "url": "https://doi.org/10.1017/s2040174426101093",
+    "pmid": "43230597",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1017/s2040174426101093",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-24); CC BY 4.0; full-text PDF read from Cambridge Core."
+    },
+    "whyItMatters": "A useful negative result: epigenetic clocks and telomere length in the teens did not improve prediction of metabolic syndrome at 22.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": 0,
+        "source": "OpenAlex cited_by_count=0 and Semantic Scholar citationCount=0 queried 2026-12-24 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Epigenetic clocks and telomere length are often promoted as early warning signs of poor health. Most of that work is in older adults. A practical test is whether they add anything to information doctors already have. This study asks that in young people, looking at metabolic syndrome, a cluster of problems including a large waist, high blood pressure and abnormal blood fats or sugar that raises the risk of heart disease and diabetes.",
+      "did": "The team used the Raine Study in Perth, Western Australia, which has followed children since their mothers were pregnant around 1990. First they built a model from pregnancy and birth information in 752 participants to predict who would have metabolic syndrome at 22. Then, in 664 participants who also had DNA methylation data from blood taken at the 17-year visit, they tested biological aging markers. These included eight measures worked out from DNA methylation, among them Horvath, Hannum, GrimAge, DunedinPACE and an estimate of telomere length. A selection method kept the three most useful, and each was added to the birth-factor model in turn. The researchers checked the model by repeatedly resampling their own data.",
+      "found": "About 9.4% of participants had metabolic syndrome at 22. The birth-factor model, which used items such as the mother's age and weight before pregnancy, smoking, gestational diabetes and preterm birth, separated higher-risk from lower-risk people fairly well, scoring 0.74 on a scale where 0.5 is chance and 1.0 is perfect. In the 664 people with aging markers, the birth factors alone scored 0.72. Adding DunedinPACE gave 0.72, the Hannum clock 0.73, and telomere length 0.73. None of these differences was statistically significant, and usefulness for decisions did not improve either. The authors conclude that routine birth information does the job and that the DNA-based markers added little.",
+      "limits": "Only 64 people in the marker analysis had metabolic syndrome, so small gains could have been missed. The markers were measured once, in the late teens. Most of these clocks were trained on adults or older people and may be less sensitive in adolescents, and none was designed to detect metabolic syndrome. The telomere measure was estimated from methylation and was not a direct measurement of telomeres. The model has not been tested in a separate population, and people with missing data may have differed from those included. A lack of added prediction here does not mean the clocks are uninformative at older ages or for other outcomes.",
+      "terms": [
+        {
+          "term": "Metabolic syndrome",
+          "definition": "A cluster of risk factors, such as a large waist, high blood pressure and high blood sugar, that raises the risk of heart disease and diabetes."
+        },
+        {
+          "term": "Age acceleration",
+          "definition": "How much older or younger a clock reads than a person's calendar age would predict."
+        },
+        {
+          "term": "AUC",
+          "definition": "A score for how well a model tells apart people with and without an outcome; 0.5 is chance and 1.0 is perfect."
+        },
+        {
+          "term": "DunedinPACE",
+          "definition": "A methylation measure designed to estimate the current pace of aging."
+        },
+        {
+          "term": "Internal validation",
+          "definition": "Testing a model by resampling the same data it was built on, a weaker check than testing it in new people."
+        }
+      ]
+    }
   }
 ]
