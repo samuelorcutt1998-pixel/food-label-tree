@@ -19990,5 +19990,452 @@
         }
       ]
     }
+  },
+  {
+    "slug": "shan-2026-smoking-dna-methylation-clocks-meta-analysis",
+    "group": "latest",
+    "title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
+    "authors": [
+      "Jiatong Shan",
+      "Shiwei Guan",
+      "Jian Hua Tay",
+      "Weilan Wang",
+      "Kaisy Xinhong Ye",
+      "Yanwei You",
+      "Jiajun Dong",
+      "Yu Luo",
+      "Jiaxin Zhao",
+      "Na Li",
+      "Chen Chen",
+      "Tih-Shih W. Lee",
+      "Andrea Britta Maier",
+      "Lei Feng"
+    ],
+    "authorsShort": "Jiatong Shan, Shiwei Guan, Jian Hua Tay … Lei Feng",
+    "firstAuthor": "Jiatong Shan",
+    "journal": "Research Square (preprint)",
+    "pubDate": "2026-12-24",
+    "doi": "10.21203/rs.3.rs-12219675/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
+      "source": "Research Square preprint (CC BY 4.0); checked 2026-12-25. Only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "A meta-analysis of 55 studies (from 151 reviewed) finds current smoking is linked to ~4.8 extra GrimAge years and ~8.0 extra PCGrimAge years, though it is still a preprint and cannot yet prove quitting reverses the clocks.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly posted preprint)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Tobacco smoking is one of the strongest modifiable drivers of chronic disease and early death, and many individual studies have reported that smokers look older on DNA methylation clocks. Those clocks estimate biological age from patterns of chemical tags on DNA, but different clocks capture different biology and individual studies vary widely in size and design. Pulling the literature together into one meta-analysis helps clarify how large the smoking signal actually is across major clocks, whether newer pace-of-aging measures agree, and how much evidence exists that quitting smoking slows or reverses epigenetic aging. Note that this paper is a preprint on Research Square and has not yet undergone peer review, and this synopsis is based solely on the published abstract.",
+      "did": "The authors searched six major databases—Embase, Cochrane Central Register of Controlled Trials, PubMed, Ovid, Scopus, and Web of Science—from January 1, 2011 through April 15, 2026. They included peer-reviewed, English-language human studies of adults (mean or median age over 18) that measured DNA methylation in blood, saliva, buccal cells, skin, sperm, or other clearly reported human tissues and reported an association between tobacco smoking and DNA methylation age, epigenetic age acceleration, or age deviation. Cross-sectional studies, longitudinal cohorts, randomized controlled trials, and Mendelian randomization studies with at least ten participants per comparison group were eligible. When multiple papers used the same cohort, the authors kept the largest sample for meta-analysis, assessed risk of bias with adapted Newcastle-Ottawa or STROBE-MR scales, and combined standardized effect sizes using random-effects models.",
+      "found": "Out of 151 included articles, 55 contributed to meta-analyses across nine DNA methylation aging measures. Compared with never smokers, current smokers showed higher epigenetic age acceleration across multiple second- and third-generation clocks. GrimAge acceleration was 0.667 standard deviations higher—roughly 4.75 extra GrimAge years when rescaled to chronological age—and PCGrimAge was 1.275 standard deviations higher, or about 7.97 extra years. Smaller but statistically significant increases appeared for PhenoAge (0.090 standard deviations, or about 0.86 years) and PCPhenoAge (0.237 standard deviations, or about 2.05 years). Current smokers also showed a faster pace of aging on DunedinPACE (β = 0.654) and DunedinPoAm (β = 1.025). Twelve studies reported longitudinal data, and five used Mendelian randomization; four of those five linked genetically predicted smoking behavior to higher GrimAge acceleration and the fifth linked genetic liability for smoking initiation to higher PhenoAge acceleration. Across several measures, former smokers showed smaller elevations than current smokers relative to never smokers.",
+      "limits": "This is an unreviewed preprint, and only the abstract was read for this summary, so full subgroup details, tissue-specific breakdowns, and individual study weights could not be checked. Between-study heterogeneity was very high (I² from 87% to 99%) for GrimAge, PCGrimAge, and the pace-of-aging measures, meaning study populations and methods differed substantially. Crucially, no randomized controlled trials tested whether smoking cessation lowers DNA methylation age, so the authors emphasize that it remains uncertain whether quitting reverses smoking-related epigenetic changes or whether clock changes translate into better clinical outcomes.",
+      "terms": [
+        {
+          "term": "DNA methylation clock",
+          "definition": "An algorithm that estimates biological age from patterns of methyl chemical tags attached to DNA."
+        },
+        {
+          "term": "Epigenetic age acceleration",
+          "definition": "How much older a person's DNA methylation age reads compared with their calendar age."
+        },
+        {
+          "term": "GrimAge / PCGrimAge",
+          "definition": "Second-generation epigenetic clocks trained to predict mortality risk; PCGrimAge uses principal components to reduce technical noise."
+        },
+        {
+          "term": "DunedinPACE",
+          "definition": "A DNA methylation measure designed to estimate how fast a person is aging right now, rather than total accumulated age."
+        },
+        {
+          "term": "Mendelian randomization",
+          "definition": "A genetic analysis method that uses inherited DNA variants linked to a behavior or exposure to test whether it likely causes an outcome."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "martin-2026-residential-segregation-epigenetic-aging-add-health",
+    "group": "latest",
+    "title": "Residential Segregation during Adolescence and Adulthood and Epigenetic Aging Among Black and White Midlife Adults",
+    "authors": [
+      "Chantel L. Martin",
+      "Sylvie Tuder",
+      "Alena Sorensen",
+      "Brandt E. Levitt",
+      "Audrey L. Kelly",
+      "Kathleen Mullan Harris",
+      "Allison E. Aiello",
+      "Lauren M. Gaydosh",
+      "Taylor W. Hargrove"
+    ],
+    "authorsShort": "Chantel L. Martin, Sylvie Tuder, Alena Sorensen … Taylor W. Hargrove",
+    "firstAuthor": "Chantel L. Martin",
+    "journal": "Social Science & Medicine",
+    "pubDate": "2026-12-22",
+    "doi": "10.1016/j.socscimed.2026.120167",
+    "url": "https://doi.org/10.1016/j.socscimed.2026.120167",
+    "pmid": "43240298",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1016/j.socscimed.2026.120167",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-25). Only the abstract was available for this synopsis."
+    },
+    "whyItMatters": "In 3,581 Add Health adults, living in racially and economically segregated neighborhoods across adolescence and early midlife was linked to faster epigenetic aging on PhenoAge, GrimAge2, and DunedinPACE.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Health and life expectancy vary sharply across neighborhoods in the United States, and researchers have long asked how social and economic environments get 'under the skin' to shape aging. Epigenetic clocks—which read patterns of DNA methylation linked to mortality risk and physiological decline—offer a way to test whether living in racially and economically segregated areas leaves measurable biological traces by early midlife. Studying exposure across both adolescence and adulthood helps clarify whether early-life neighborhood conditions, adult conditions, or cumulative exposure matter most. Only the abstract was available for this synopsis.",
+      "did": "The researchers analyzed data from the National Longitudinal Study of Adolescent to Adult Health (Add Health), focusing on 822 Black and 2,759 White participants followed from adolescence into early midlife. To quantify neighborhood racialized economic segregation at the census-tract level, they used the Index of Concentration at the Extremes (ICE) at both life stages. In early midlife, biological aging was assessed using three widely used DNA methylation clocks—PhenoAge, GrimAge2, and DunedinPACE—along with a DNA methylation surrogate for C-reactive protein (CRP), a marker of systemic inflammation. The team fit pooled and race-stratified linear regression models comparing different life-course segregation patterns against having no exposure to high segregation.",
+      "found": "Black participants experienced higher exposure to racialized economic segregation across both adolescence and early midlife than White participants. Relative to no exposure to high segregation, living in highly segregated neighborhoods during both adolescence and early midlife was associated with accelerated epigenetic aging and a faster pace of aging in both Black and White respondents. Living in a highly segregated neighborhood in early midlife, but not in adolescence, was likewise associated with accelerated epigenetic aging, a faster pace of aging, and higher CRP-related DNA methylation in both groups. By contrast, experiencing high segregation during adolescence alone—without high segregation in early midlife—was associated with accelerated epigenetic aging among White respondents. Together, the results indicate that racially and economically segregated neighborhood environments track with faster biological aging trajectories by midlife.",
+      "limits": "Because only the abstract was available, exact effect sizes, confidence intervals, covariate adjustments (such as smoking, body mass index, or individual income), and which individual clocks reached statistical significance in each subgroup could not be verified here. As an observational cohort study, it cannot establish direct causality or separate which specific neighborhood exposures—such as pollution, chronic stress, or healthcare access—drive the DNA methylation differences. Epigenetic aging was measured at a single time point in early midlife, and the analysis was limited to Black and White respondents in Add Health.",
+      "terms": [
+        {
+          "term": "DNA methylation",
+          "definition": "Chemical tags added to DNA that help regulate gene activity and shift predictably with age and environmental stress."
+        },
+        {
+          "term": "PhenoAge / GrimAge2",
+          "definition": "Second-generation epigenetic clocks built to predict healthspan and mortality risk from DNA methylation patterns."
+        },
+        {
+          "term": "DunedinPACE",
+          "definition": "A DNA methylation metric that estimates a person's current rate of biological aging."
+        },
+        {
+          "term": "Index of Concentration at the Extremes (ICE)",
+          "definition": "A census-tract measure that captures the simultaneous concentration of racial and economic privilege versus disadvantage."
+        },
+        {
+          "term": "DNAm CRP",
+          "definition": "A DNA methylation-based proxy for blood C-reactive protein, a standard marker of chronic inflammation."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "lourenco-2026-brca1-brca2-dna-repair-ovarian-aging",
+    "group": "latest",
+    "title": "BRCA1/2 pathogenic variants and ovarian reserve: from DNA repair deficiency to fertility counseling",
+    "authors": [
+      "Cláudia Macário Lourenço",
+      "Mafalda Canudas Costa",
+      "Emídio Vale-Fernandes"
+    ],
+    "authorsShort": "Cláudia Macário Lourenço, Mafalda Canudas Costa, Emídio Vale-Fernandes",
+    "firstAuthor": "Cláudia Macário Lourenço",
+    "journal": "Frontiers in Cell and Developmental Biology",
+    "pubDate": "2026-12-23",
+    "doi": "10.3389/fcell.2026.2042831",
+    "url": "https://doi.org/10.3389/fcell.2026.2042831",
+    "pmid": null,
+    "pmcid": null,
+    "type": "review",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://doi.org/10.3389/fcell.2026.2042831",
+      "source": "Frontiers gold open access (checked 2026-12-25); full text read from frontiersin.org."
+    },
+    "whyItMatters": "A review of BRCA1/2 DNA double-strand break repair deficiency and ovarian aging finds modest, BRCA1-leaning drops in ovarian reserve markers, while the largest carrier cohort saw no earlier menopause once preventive surgery was accounted for.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Human oocytes sit in the ovary for decades and must keep their DNA intact to survive. BRCA1 and BRCA2—best known for hereditary breast and ovarian cancer—are core proteins in homologous recombination repair of DNA double-strand breaks. Because unrepaired breaks accumulate with age and can trigger oocyte death, researchers have proposed that carrying a faulty BRCA1 or BRCA2 gene accelerates ovarian aging. Yet clinical studies have often disagreed, leaving patients and clinicians unsure whether carrier status meaningfully shortens reproductive lifespan. This open-access review brings together the DNA-repair biology and clinical evidence through 2026.",
+      "did": "The authors reviewed mechanistic studies in oocytes and mice alongside clinical cohorts, meta-analyses, and population-sequencing studies published up to 2026. They examined pregnancy and parity, ovarian reserve biomarkers such as anti-Müllerian hormone (AMH), primordial follicle density in ovarian tissue, egg yield during assisted reproduction, vulnerability to chemotherapy, and age at natural menopause. They also compared BRCA1 against BRCA2 and summarized emerging population-genetics data on related homologous recombination and DNA-damage-response genes such as PALB2 and CHEK2.",
+      "found": "Mechanistically, the authors highlight two reasons BRCA1 appears to matter more than BRCA2 for ovarian aging: BRCA1 acts upstream across damage signaling and checkpoint control as well as repair, and in both mouse and human oocytes its expression declines with age whereas BRCA2 expression does not. Losing one working BRCA1 copy may therefore push DNA repair below a safe threshold earlier in life. Clinically, evidence for lower ovarian reserve is modest and more consistent for BRCA1 than BRCA2. An individual patient-level meta-analysis found serum AMH about one-third lower in BRCA1 carriers, and a recent meta-analysis reported fewer mature oocytes after ovarian stimulation, although several aggregate meta-analyses and cohorts found no overall difference. For age at natural menopause, the largest carrier cohort (EMBRACE) found no significant difference once censoring by risk-reducing ovary removal was properly modeled, whereas UK Biobank population exome sequencing pointed to menopause occurring 1 to 2 years earlier. Biallelic BRCA2 mutations, by contrast, clearly cause severe oocyte depletion and premature ovarian insufficiency.",
+      "limits": "The authors note that most clinical studies are small, retrospective, and clinic-based, which may have exaggerated earlier estimates of shortened reproductive lifespan. Serum AMH is an imperfect proxy for true primordial follicle count and does not reliably predict natural conception. Variant-specific data are scarce, and for other homologous recombination genes like PALB2 and CHEK2 the evidence still comes largely from population genetics rather than prospective clinical cohorts. Because this is a narrative review rather than a new meta-analysis, its conclusions depend on the heterogeneity of the underlying literature.",
+      "terms": [
+        {
+          "term": "Homologous recombination",
+          "definition": "A high-accuracy DNA repair pathway that fixes double-strand breaks using an undamaged DNA copy as a template."
+        },
+        {
+          "term": "Double-strand break (DSB)",
+          "definition": "A severe form of DNA damage in which both strands of the DNA helix snap; unrepaired breaks can trigger cell death."
+        },
+        {
+          "term": "Ovarian reserve",
+          "definition": "The size and quality of a woman's remaining pool of dormant egg cells (primordial follicles)."
+        },
+        {
+          "term": "Anti-Müllerian hormone (AMH)",
+          "definition": "A blood hormone produced by small ovarian follicles, widely used as an indirect marker of ovarian reserve."
+        },
+        {
+          "term": "Risk-reducing salpingo-oophorectomy",
+          "definition": "Preventive surgical removal of the ovaries and fallopian tubes recommended to BRCA1/2 carriers to lower ovarian cancer risk."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mi-2026-micronutrients-leukocyte-telomere-length-mr",
+    "group": "latest",
+    "title": "Circulating Micronutrients and Leukocyte Telomere Length: A Two-Sample Mendelian Randomization Study",
+    "authors": [
+      "Yuan Mi",
+      "Long Changhai",
+      "Wu Hegang"
+    ],
+    "authorsShort": "Yuan Mi, Long Changhai, Wu Hegang",
+    "firstAuthor": "Yuan Mi",
+    "journal": "Research Square (preprint)",
+    "pubDate": "2026-12-24",
+    "doi": "10.21203/rs.3.rs-12159626/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-12159626/v1",
+    "pmid": null,
+    "pmcid": null,
+    "type": "preprint",
+    "preprint": true,
+    "openAccess": {
+      "status": "open access (preprint)",
+      "isOpen": true,
+      "url": "https://doi.org/10.21203/rs.3.rs-12159626/v1",
+      "source": "Research Square preprint (CC BY 4.0); full text read from researchsquare.com on 2026-12-25."
+    },
+    "whyItMatters": "In a Mendelian randomization screen of 16 circulating micronutrients in 472,174 UK Biobank adults, only genetically predicted copper and vitamin E linked to longer telomeres—both resting on just one or two genetic variants.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly posted preprint)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Telomeres are protective DNA-protein caps at the ends of chromosomes that shorten as cells divide and under oxidative stress. Observational nutrition studies frequently link blood levels of vitamins and minerals to leukocyte telomere length (LTL), fueling interest in supplements for healthy aging. However, observational links are easily tangled up by diet, lifestyle, and underlying illness. Using inherited genetic variants that nudge circulating nutrient levels up or down—a method called Mendelian randomization—helps test whether lifelong differences in micronutrient levels actually track with telomere length. Note that this paper is a preprint on Research Square and has not yet been peer reviewed.",
+      "did": "The authors ran a two-sample Mendelian randomization screen across 16 circulating micronutrients: β-carotene, calcium, copper, folate, iron, lycopene, magnesium, phosphorus, selenium, retinol (vitamin A), vitamin B6, vitamin B12, vitamin C, 25-hydroxyvitamin D, α-tocopherol (vitamin E), and zinc. They pulled 70 genome-wide significant genetic variants from published genome-wide association studies (ranging from 1 to 12 variants per nutrient, all with F-statistics above 10) and tested them against leukocyte telomere length data from 472,174 European-ancestry UK Biobank participants. Primary estimates used inverse-variance weighting for multi-variant nutrients and the Wald ratio for single-variant nutrients, with a Bonferroni-corrected significance threshold of P < 0.003125.",
+      "found": "Only two of the 16 micronutrients cleared the multiple-testing threshold. Genetically predicted higher circulating copper was associated with longer leukocyte telomere length (IVW β = 0.030, 95% CI 0.016 to 0.044; P < 0.001), and genetically predicted higher vitamin E (α-tocopherol) was also associated with longer telomeres (Wald ratio β = 0.324, 95% CI 0.182 to 0.466; P < 0.001). None of the other 14 micronutrients—including vitamin D, vitamin C, vitamin B12, folate, iron, zinc, magnesium, or selenium—met the corrected significance threshold. Crucially, the copper result relied on just two genetic variants and the vitamin E result relied on a single variant (rs964184).",
+      "limits": "This is an unreviewed preprint, and the authors flag major caveats. Because copper had only two genetic instruments and vitamin E had only one, standard pleiotropy-robust sensitivity checks (like MR-Egger or weighted median) could not be run on either positive hit. In particular, the vitamin E variant rs964184 is strongly linked to blood lipids, so lipid-related pleiotropy is a serious alternative explanation. Exposure studies varied in assays and sample sizes, possible sample overlap with UK Biobank could not be quantified, and the data are predominantly European-ancestry. Finally, genetic differences over a lifetime do not tell us what supplements do, and longer genetically predicted telomeres are linked to higher risk of some cancers as well as lower risk of certain non-cancer diseases.",
+      "terms": [
+        {
+          "term": "Leukocyte telomere length (LTL)",
+          "definition": "The average length of chromosome end-caps measured in white blood cells, commonly used as a marker of cellular aging."
+        },
+        {
+          "term": "Mendelian randomization (MR)",
+          "definition": "A method that uses inherited genetic variants as natural proxies for an exposure to reduce confounding and reverse causation."
+        },
+        {
+          "term": "Horizontal pleiotropy",
+          "definition": "When a genetic variant affects the outcome through a separate biological pathway—such as blood lipids—rather than through the nutrient being studied."
+        },
+        {
+          "term": "Inverse-variance weighting (IVW)",
+          "definition": "A standard statistical method that combines estimates from multiple genetic variants, giving more weight to more precise ones."
+        },
+        {
+          "term": "Wald ratio",
+          "definition": "A Mendelian randomization estimate calculated from a single genetic variant, which cannot by itself test for pleiotropy."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "carducci-2026-tert-telomere-ild-swiss-family-review",
+    "group": "latest",
+    "title": "Telomere-Related ILD in a Swiss Family: A Case Series and Systematic Literature Review",
+    "authors": [
+      "Claudia Carducci",
+      "Nazanin Nazemi",
+      "Francesca Lodi",
+      "Matthew J. Randall",
+      "Jolanda Elmers",
+      "Jacques Fellay",
+      "Joanne J. van der Vis",
+      "Coline H.M. van Moorsel",
+      "Jean‐Marc Fellrath",
+      "Manuela Funke-Chambour"
+    ],
+    "authorsShort": "Claudia Carducci, Nazanin Nazemi, Francesca Lodi … Manuela Funke-Chambour",
+    "firstAuthor": "Claudia Carducci",
+    "journal": "Seminars in Respiratory and Critical Care Medicine",
+    "pubDate": "2026-12-24",
+    "doi": "10.1055/a-3039-1277",
+    "url": "https://doi.org/10.1055/a-3039-1277",
+    "pmid": "43240591",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.1055/a-3039-1277",
+      "source": "OpenAlex oa_status=hybrid (checked 2026-12-25). Only the abstract was available for this synopsis."
+    },
+    "whyItMatters": "In a 96-person Swiss pedigree carrying a TERT telomerase variant plus a review of 64 studies, only 42.9% of carriers developed pulmonary fibrosis, pointing to genetic, environmental, and autoimmune cofactors.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Telomeres protect chromosome ends and gradually shorten with each cell division, eventually triggering cellular senescence. People who inherit a faulty copy of TERT—the catalytic core of telomerase, the enzyme that rebuilds telomeres—experience accelerated telomere attrition and can develop severe age-related organ scarring, especially familial pulmonary fibrosis. Yet even within the same family carrying the exact same mutation, some relatives develop fatal lung fibrosis while others stay healthy. Understanding what modifies that risk sheds light on how genetic telomere defects interact with aging and outside stressors. Only the abstract was available for this synopsis.",
+      "did": "The authors conducted a retrospective case series of a multigenerational Swiss family carrying the TERT c.2011C>T (p.Arg671Trp) variant, spanning a pedigree of 96 individuals including unrelated spouses. They systematically collected clinical, radiological, pulmonary function, and genetic data across the family. To place their family's experience in broader context, they also ran a systematic literature review of studies examining factors that influence disease expression in people with TERT variants, telomere biology disorders, or short telomeres.",
+      "found": "Within the Swiss pedigree, 14 individuals carried the TERT c.2011C>T variant. Six of the 14 developed pulmonary fibrosis, an observed penetrance of 42.9%, and one family member developed acute diffuse alveolar damage. Overall lung phenotypes varied widely across carriers. Within the family, gastroesophageal reflux and rheumatoid arthritis emerged as potential cofactors associated with disease development. The systematic literature review identified 64 studies examining disease modifiers in telomere-related interstitial lung disease, including 17 focused specifically on TERT variant carriers. Across those studies, four broad categories of modifiers were implicated in whether carriers developed lung disease: additional genetic modifiers, environmental and occupational exposures, inflammatory or autoimmune conditions, and demographic factors.",
+      "limits": "Only the abstract was available for this summary, so exact ages at diagnosis, telomere length measurements in the Swiss carriers, and quantitative effect sizes from the 64 reviewed studies could not be inspected. The family analysis is a single-pedigree retrospective case series with 14 confirmed carriers, meaning younger asymptomatic carriers could still develop disease later in life. The authors themselves note that published evidence on specific modifiers remains limited and heterogeneous, making individualized risk prediction and surveillance strategies an ongoing challenge.",
+      "terms": [
+        {
+          "term": "TERT",
+          "definition": "The gene encoding telomerase reverse transcriptase, the core enzyme subunit that adds DNA repeats to maintain telomere length."
+        },
+        {
+          "term": "Telomere biology disorder",
+          "definition": "An inherited condition caused by defective telomere maintenance, leading to premature cellular senescence and organ disease."
+        },
+        {
+          "term": "Penetrance",
+          "definition": "The proportion of people carrying a particular genetic variant who actually develop the associated disease."
+        },
+        {
+          "term": "Cellular senescence",
+          "definition": "A permanent state of cell-cycle arrest triggered by critically short telomeres or DNA damage, contributing to tissue aging and fibrosis."
+        },
+        {
+          "term": "Interstitial lung disease (ILD)",
+          "definition": "A group of disorders causing progressive scarring (fibrosis) and inflammation of the lung tissue."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "liu-2026-catalpol-mtdna-4834-deletion-sirt1-ogg1-rats",
+    "group": "latest",
+    "title": "Catalpol Alleviates mtDNA 4834-bp Deletion and Presbycusis via SIRT1/OGG1 Axis in D-gal Mimetic Aging Rats",
+    "authors": [
+      "Jun Liu",
+      "Bin Li",
+      "Tianye Yang",
+      "Jinying Yang",
+      "Huifang Xu",
+      "Caidi Chen"
+    ],
+    "authorsShort": "Jun Liu, Bin Li, Tianye Yang … Caidi Chen",
+    "firstAuthor": "Jun Liu",
+    "journal": "Discovery Medicine",
+    "pubDate": "2026-12-24",
+    "doi": "10.24976/discov.med.202638215.301",
+    "url": "https://doi.org/10.24976/discov.med.202638215.301",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid)",
+      "isOpen": true,
+      "url": "https://doi.org/10.24976/discov.med.202638215.301",
+      "source": "Discovery Medicine (CC BY 4.0) / OpenAlex oa_status=hybrid (checked 2026-12-25). Only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "In D-galactose accelerated-aging rats, catalpol lowered oxidative DNA damage (8-OHdG) and the 4,834-bp mitochondrial DNA deletion in auditory cortex through a SIRT1/OGG1 repair pathway, though hearing measurements mainly reflect peripheral/brainstem pathways.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-25 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Age-related hearing loss (presbycusis) is one of the most common sensory declines of aging, and mitochondrial DNA damage is a recurring hallmark in aging auditory tissue. In rodents, a specific 4,834-base-pair mitochondrial DNA deletion accumulates with age and oxidative stress, much like the classic 'common deletion' seen in aging human tissues. Cells rely on base-excision repair enzymes such as OGG1 to remove oxidized DNA bases like 8-oxoguanine before they cause mutations or deletions. This study tested whether catalpol, a plant-derived iridoid glycoside, can protect against hearing loss and mitochondrial DNA deletions in an accelerated-aging rat model by boosting SIRT1 and OGG1. Only the abstract was read for this synopsis.",
+      "did": "The researchers induced a mimetic aging state in rats using D-galactose (D-gal) and then treated the animals with catalpol. To test whether the sirtuin protein SIRT1 and the DNA repair enzyme OGG1 were required for catalpol's effects, they performed rescue-blocking experiments using either stereotactic viral knockdown of OGG1 (rAAV9-shOGG1 versus a scrambled control) or intraperitoneal injection of the SIRT1 inhibitor EX-527. After confirming OGG1 knockdown at the mRNA and protein levels, they evaluated hearing with auditory brainstem response (ABR) thresholds across 4, 8, 16, and 32 kHz alongside auditory cortex cell apoptosis, superoxide dismutase activity, reactive oxygen and nitrogen species, 8-OHdG / 8-oxoguanine oxidative DNA damage, SIRT1–OGG1 protein interaction, and abundance of the mtDNA 4834-bp deletion.",
+      "found": "Catalpol lowered the elevated ABR hearing thresholds at 4, 8, 16, and 32 kHz in D-gal-treated rats (p < 0.01), indicating better auditory sensitivity. In the auditory cortex, catalpol reduced cell apoptosis, restored total superoxide dismutase activity, and lowered reactive oxygen/nitrogen species, 8-OHdG, and 8-oxoguanine-positive cells (p < 0.001). Mechanistically, catalpol upregulated both SIRT1 and OGG1 (p < 0.001), reduced the relative abundance of the mtDNA 4834-bp deletion (p < 0.001), and the team validated a physical interaction between SIRT1 and OGG1. Crucially, knocking down OGG1 or blocking SIRT1 with EX-527 blunted catalpol's hearing protection at 4, 8, and 32 kHz (p < 0.05), worsened oxidative DNA damage (p < 0.001), lowered OGG1 expression (p < 0.001), and increased the mtDNA 4834-bp deletion (p < 0.01).",
+      "limits": "Only the abstract was read, so animal group sizes, catalpol dosing, treatment duration, and raw quantitative magnitudes could not be checked. D-galactose injection is a chemical model of accelerated oxidative aging rather than natural rat aging, and animal results do not directly translate to human presbycusis. Notably, the authors themselves caution that ABR thresholds primarily measure peripheral and brainstem auditory function, so linking auditory cortex SIRT1/OGG1 changes directly to ABR hearing improvements should be interpreted carefully.",
+      "terms": [
+        {
+          "term": "mtDNA 4834-bp deletion",
+          "definition": "A large recurring deletion in rat mitochondrial DNA widely used as a marker of age-related mitochondrial genome damage."
+        },
+        {
+          "term": "OGG1",
+          "definition": "8-Oxoguanine DNA glycosylase, a base-excision repair enzyme that removes oxidized guanine lesions from nuclear and mitochondrial DNA."
+        },
+        {
+          "term": "8-OHdG / 8-oxoguanine",
+          "definition": "A common oxidized form of the DNA base guanine used as a biomarker of oxidative DNA damage."
+        },
+        {
+          "term": "SIRT1",
+          "definition": "An NAD+-dependent deacetylase protein involved in cellular stress resistance, metabolism, and DNA repair regulation."
+        },
+        {
+          "term": "Auditory brainstem response (ABR)",
+          "definition": "An electrical test of sound-evoked nerve activity along the inner ear and brainstem auditory pathway."
+        }
+      ]
+    }
   }
 ]
