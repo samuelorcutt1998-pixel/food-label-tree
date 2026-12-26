@@ -20437,5 +20437,302 @@
         }
       ]
     }
+  },
+  {
+    "slug": "rai-2026-trf2-rap1-atrx-daxx-telomere-heterochromatin",
+    "title": "TRF2-RAP1 promotes ATRX/DAXX-mediated telomeric heterochromatin formation to prevent telomere HDR and activation of the ALT pathway",
+    "authors": [
+      "Rekha Rai",
+      "Victoria Sodeinde",
+      "Bomiao Hu",
+      "Taylor Takasugi",
+      "Qingji Xu",
+      "Qin Yan",
+      "Arnaud Augert",
+      "Sandy S. Chang"
+    ],
+    "authorsShort": "Rekha Rai, Victoria Sodeinde, Bomiao Hu … Sandy S. Chang",
+    "firstAuthor": "Rekha Rai",
+    "journal": "iScience",
+    "pubDate": "2026-12-25",
+    "doi": "10.1016/j.isci.2026.118565",
+    "url": "https://doi.org/10.1016/j.isci.2026.118565",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://www.cell.com/iscience/pdf/S2589-0042(26)03948-9.pdf",
+      "source": "iScience (gold OA; OpenAlex checked 2026-12-26). Publisher site blocked automated full-text fetch (HTTP 403), so only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "Reveals that the telomere-cap proteins TRF2 and RAP1 recruit ATRX and DAXX to compact telomeric chromatin, blocking TERRA-R-loop-driven homology-directed repair and preventing abnormal alternative lengthening of telomeres (ALT).",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-26 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Telomeres are the protective caps at the ends of linear chromosomes. When telomeres lose their protective structure, the cell can mistake natural chromosome ends for broken DNA double-strand breaks. That triggers inappropriate DNA repair—specifically homology-directed repair (HDR)—which destabilizes the genome and can switch on an abnormal telomere-maintenance route called alternative lengthening of telomeres (ALT). Understanding how telomere-binding proteins keep telomeres compacted and quiet is central to understanding both chromosome stability in aging cells and how certain tumors bypass normal telomere shortening.",
+      "did": "Building on prior work showing that the shelterin complex proteins TRF2 and RAP1 stop telomeres from entering homology-directed repair, the authors investigated the chromatin mechanism behind this protection. They studied cells engineered to lack the basic domain of TRF2 (TRF2 B) with or without intact RAP1, examining how RAP1 affects the recruitment of the chromatin-remodeling complex ATRX/DAXX to telomeres, telomere compaction, TERRA-associated R-loops, telomere HDR, ALT activation, and telomerase localization. Note: although the article is gold open access in iScience, the publisher blocked automated full-text retrieval, so this synopsis is based strictly on the published abstract.",
+      "found": "The researchers identified a previously unrecognized role for RAP1 in preserving telomeric chromatin structure. In cells lacking the TRF2 basic domain, keeping RAP1 intact led to stronger recruitment of ATRX and DAXX to telomeres and promoted telomere compaction. Together, ATRX and DAXX established a repressive heterochromatic environment at telomeres that limited TERRA-R-loop-mediated homology-directed repair and suppressed activation of the ALT pathway. Conversely, disrupting this repressive chromatin state increased HDR-mediated telomere repair and drove ALT activity. The team also observed that in cells lacking both the TRF2 basic domain and RAP1, ATRX expression correlated inversely with the localization of telomerase to telomeres. Overall, TRF2, RAP1, and ATRX/DAXX cooperate to maintain compacted telomeric heterochromatin that keeps inappropriate telomere recombination in check.",
+      "limits": "Because only the abstract was accessible during this sweep, specific experimental cell types, assay readouts, sample sizes, and quantitative effect sizes from the full paper are not reported here. In addition, the findings come from engineered cellular perturbation models (such as TRF2 basic-domain deletion and RAP1 loss), so how this TRF2–RAP1–ATRX/DAXX axis behaves during natural physiological aging in primary human tissues or in vivo remains to be seen.",
+      "terms": [
+        {
+          "term": "TRF2 and RAP1",
+          "definition": "Components of the shelterin protein complex that cap chromosome ends and prevent them from being misrecognized as broken DNA."
+        },
+        {
+          "term": "ATRX/DAXX",
+          "definition": "A chromatin-remodeling protein complex that deposits histone H3.3 and helps maintain tightly packed, repressive heterochromatin at repetitive DNA regions such as telomeres."
+        },
+        {
+          "term": "Homology-directed repair (HDR)",
+          "definition": "A DNA repair pathway that copies sequence from a matching template; at uncapped telomeres, uncontrolled HDR can drive abnormal telomere recombination."
+        },
+        {
+          "term": "Alternative lengthening of telomeres (ALT)",
+          "definition": "A telomerase-independent, recombination-based mechanism that some cells—particularly certain cancers—use to extend telomeres."
+        },
+        {
+          "term": "TERRA R-loops",
+          "definition": "Three-stranded nucleic acid structures formed when telomeric repeat-containing RNA (TERRA) hybridizes back onto telomeric DNA, which can promote recombination if left unchecked."
+        }
+      ]
+    },
+    "group": "latest"
+  },
+  {
+    "slug": "yilmaz-2026-6-thio-dg-telomere-dysfunction-aged-mice",
+    "title": "6-thio-dG Extends Survival and Engages Telomere Dysfunction in Young and Aged Mice with Glioblastoma",
+    "authors": [
+      "Merve Yilmaz",
+      "Anthony Grichuk",
+      "Jerry W. Shay"
+    ],
+    "authorsShort": "Merve Yilmaz, Anthony Grichuk, Jerry W. Shay",
+    "firstAuthor": "Merve Yilmaz",
+    "journal": "Cells",
+    "pubDate": "2026-12-24",
+    "doi": "10.3390/cells0004748673",
+    "url": "https://doi.org/10.3390/cells0004748673",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://www.mdpi.com/2073-4409/16/1/30",
+      "source": "MDPI Cells (gold OA; full text read 2026-12-26)."
+    },
+    "whyItMatters": "The telomere-targeting nucleoside analog 6-thio-dG induced telomere dysfunction in intracranial tumors while sparing normal brain tissue and extended survival in both young and aged (~24-month-old) mice, despite sharp age-related differences in tumor immune markers.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-26 (newly published)"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract+fulltext",
+    "synopsis": {
+      "why": "Aging strongly worsens outcomes in glioblastoma, yet most preclinical cancer and telomere-drug experiments use young mice whose brains and immune systems differ sharply from older hosts. The nucleoside analog 6-thio-2'-deoxyguanosine (6-thio-dG) is incorporated into telomeres by telomerase-positive cells, causing rapid telomere uncapping and DNA damage while largely sparing telomerase-silent normal cells. Testing whether a telomere-targeting strategy still works in aged hosts—and how host aging reshapes the resulting DNA-damage and immune response—addresses a major gap between laboratory telomere biology and real-world aging.",
+      "did": "The authors tested 6-thio-dG alone or combined with radiation in immunocompetent young (6–8 weeks) and aged (~24 months) female C57BL/6 mice carrying orthotopic intracranial SB28 gliomas, as well as in an immunocompromised NSG xenograft model (GBM9) and a small descriptive humanized-mouse GBM9 pilot. To confirm on-target telomere engagement, they measured telomere dysfunction-induced foci (TIF)—colocalization of the DNA-damage marker γH2AX with telomeric FISH signal—in both tumors and surrounding normal brain tissue. They also profiled the tumor immune microenvironment by multiplex immunohistochemistry across 4–5 animals per group.",
+      "found": "Systemic 6-thio-dG significantly extended survival in both young and aged immunocompetent mice, both alone and with radiation, whereas radiation alone did not significantly improve survival. In young mice, median survival rose from 17 days in controls to 34.5 days with 6-thio-dG alone and 42.5 days with 6-thio-dG plus radiation; in aged mice, median survival rose from 14 days to 19 days and 30 days, respectively. Age-stratified Cox modeling showed significant hazard reductions in both ages with no statistically significant age-by-treatment interaction (p = 0.35). Inside tumors, 6-thio-dG increased TIF significantly in young mice (13.0% to 29.7%, adjusted p < 0.0001) and showed a parallel upward trend in aged mice (18.5% to 24.6%, adjusted p = 0.056), while normal brain tissue at both ages showed little γH2AX–telomere colocalization. Aged tumors displayed a distinct immune state, with far fewer PD-L1-high cells (5.6% and 9.8% vs. 47.3% and 43.4% in young tumors, p < 0.0001) and fewer p-STING-medium cells, while Granzyme B-high cells rose after treatment in aged but not young tumors (interaction p = 0.0025).",
+      "limits": "The study was not powered to rule out modest differences in survival benefit between young and aged hosts, and the multiplex immune analyses used small groups (4–5 animals per group). Only female mice were tested in the SB28 aging comparison, toxicity was not a primary endpoint, and the humanized-mouse GBM9 pilot included only two animals per arm and was purely descriptive without statistical testing.",
+      "terms": [
+        {
+          "term": "6-thio-dG",
+          "definition": "A synthetic nucleoside analog (6-thio-2'-deoxyguanosine) incorporated into telomeres by telomerase, triggering rapid telomere uncapping and DNA damage."
+        },
+        {
+          "term": "Telomere dysfunction-induced foci (TIF)",
+          "definition": "Sites where DNA-damage markers such as γH2AX directly overlap with telomeric DNA, indicating uncapped or damaged telomeres."
+        },
+        {
+          "term": "γH2AX",
+          "definition": "A phosphorylated form of histone H2AX that accumulates rapidly at DNA double-strand breaks and serves as a standard cellular marker of DNA damage."
+        },
+        {
+          "term": "cGAS–STING pathway",
+          "definition": "An innate immune signaling pathway that detects cytosolic DNA fragments—including those released from damaged chromosomes or telomeres—and triggers inflammatory and antitumor responses."
+        }
+      ]
+    },
+    "group": "latest"
+  },
+  {
+    "slug": "he-2026-carm1-h3r17me2a-chd7-dna-repair",
+    "title": "CARM1-catalyzed H3R17me2a orchestrates DNA repair with CHD7",
+    "authors": [
+      "Xingkai He",
+      "Qingren Meng",
+      "Longjiang Di",
+      "Xiaopeng Lu",
+      "Qian Zhu",
+      "Zhichao Liu",
+      "Yuan Tian",
+      "Bin Peng",
+      "Jingchao Wang",
+      "Monika Gullerova",
+      "Jun Zhang",
+      "Wei-Guo Zhu"
+    ],
+    "authorsShort": "Xingkai He, Qingren Meng, Longjiang Di … Wei-Guo Zhu",
+    "firstAuthor": "Xingkai He",
+    "journal": "Nucleic Acids Research",
+    "pubDate": "2026-11-23",
+    "doi": "10.1093/nar/gkag1376",
+    "url": "https://doi.org/10.1093/nar/gkag1376",
+    "pmid": "43237080",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://academic.oup.com/nar/article-pdf/54/22/gkag1376/75442135/gkag1376.pdf",
+      "source": "Nucleic Acids Research (gold OA; newly indexed in PubMed 2026-12-24..26). Publisher site blocked automated full-text fetch (HTTP 403), so only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "Identifies a CARM1–H3R17me2a–CHD7 chromatin-remodeling axis that relaxes DNA around double-strand breaks to recruit BRCA1 and RAD51 for faithful homologous recombination repair.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-26"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "DNA double-strand breaks are among the most dangerous lesions a cell can face; if left unrepaired or stitched back together carelessly, they drive mutations, chromosomal rearrangements, cellular senescence, and genome instability—a core hallmark of aging. Because nuclear DNA is tightly wound around histone proteins, repair enzymes cannot simply walk up to a break; chromatin has to be locally loosened first. Mapping which histone marks and chromatin remodelers coordinate that opening step clarifies how cells maintain genome integrity over time and where repair can be therapeutically modulated.",
+      "did": "The authors investigated how histone arginine methylation directs chromatin remodeling at DNA double-strand breaks. Using irradiation to induce DNA damage, they tracked the localization of the arginine methyltransferase CARM1 and its catalytic mark—asymmetric dimethylation of histone H3 at arginine 17 (H3R17me2a)—at break sites. They combined ChIP-qPCR, peptide pull-down assays, and protein domain-mapping to test how the chromatin remodeler CHD7 recognizes H3R17me2a, and then disrupted CARM1 activity, H3R17 methylation, or CHD7 function to measure effects on homologous recombination, genome stability, radiosensitivity, and sensitivity to PARP inhibitors across cancer cell lines. Note: although Nucleic Acids Research is gold open access, the publisher blocked automated full-text fetch, so this synopsis is based strictly on the abstract.",
+      "found": "After irradiation, CARM1 accumulated on damaged chromatin and locally enriched the H3R17me2a mark at double-strand break sites. Mechanistically, CHD7 preferentially bound H3R17me2a via its CHRO1 and HELICc domains. Once recruited, CHD7 promoted local chromatin relaxation and facilitated recruitment of the core homologous recombination proteins BRCA1 and RAD51. Blocking CARM1's catalytic activity, preventing H3R17 methylation, or disrupting CHD7 impaired homologous recombination, reduced genome stability, and increased sensitivity to radiation. Furthermore, pharmacological inhibition of CARM1 sensitized multiple DNA-repair-proficient cancer cell lines to PARP inhibition.",
+      "limits": "Only the abstract was available for this synopsis, so specific quantitative repair-efficiency measurements, cell-line details, and any in vivo validation data are not reported here. In addition, the experiments focus on radiation-induced breaks and cancer cell lines rather than aged primary tissues, so whether declining CARM1 or CHD7 signaling contributes to age-related drops in homologous recombination efficiency remains an open question.",
+      "terms": [
+        {
+          "term": "DNA double-strand break (DSB)",
+          "definition": "A severe form of DNA damage in which both strands of the double helix are severed at the same location."
+        },
+        {
+          "term": "Homologous recombination (HR)",
+          "definition": "A high-fidelity DNA double-strand break repair pathway that uses an undamaged sister chromatid as a template, relying on proteins such as BRCA1 and RAD51."
+        },
+        {
+          "term": "CARM1",
+          "definition": "Coactivator-associated arginine methyltransferase 1, an enzyme that adds asymmetric dimethyl groups to specific arginine residues on histone proteins, including histone H3 arginine 17 (H3R17me2a)."
+        },
+        {
+          "term": "CHD7",
+          "definition": "Chromodomain helicase DNA-binding protein 7, an ATP-dependent chromatin remodeler that loosens nucleosome packing so DNA-processing machinery can access DNA."
+        },
+        {
+          "term": "PARP inhibition",
+          "definition": "A targeted strategy that blocks single-strand DNA break repair and selectively kills cells whose homologous recombination repair pathway is impaired."
+        }
+      ]
+    },
+    "group": "latest"
+  },
+  {
+    "slug": "ding-2026-replication-environments-dna-breakage",
+    "title": "An integrated genome-wide resource reveals distinct replication environments of DNA breakage in human cancer cell lines",
+    "authors": [
+      "Boyu Ding",
+      "Alex Ing",
+      "Li-Chin Wang",
+      "Lorenzo Corazzi",
+      "Marco Giaisi",
+      "Victoria Marini",
+      "Lumír Krejčí",
+      "Diala Shatleh",
+      "Rami Aqeilan",
+      "Pei-Chi Wei"
+    ],
+    "authorsShort": "Boyu Ding, Alex Ing, Li-Chin Wang … Pei-Chi Wei",
+    "firstAuthor": "Boyu Ding",
+    "journal": "Nucleic Acids Research",
+    "pubDate": "2026-11-23",
+    "doi": "10.1093/nar/gkag1379",
+    "url": "https://doi.org/10.1093/nar/gkag1379",
+    "pmid": "43237081",
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (gold)",
+      "isOpen": true,
+      "url": "https://academic.oup.com/nar/article-pdf/54/22/gkag1379/75442147/gkag1379.pdf",
+      "source": "Nucleic Acids Research (gold OA; newly indexed in PubMed 2026-12-24..26). Publisher site blocked automated full-text fetch (HTTP 403), so only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "Maps where endogenous and replication-stress DNA breaks actually occur across the genome in matched cell lines, showing that mild replication stress shifts breakage from R-loop-rich initiation zones into late-replicating long genes governed by the MUS81 endonuclease.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-26"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Every time a cell copies its genome, DNA replication forks can stall and break—a process called replication stress that fuels somatic structural mutations and genomic instability in both aging tissues and cancer. Prior attempts to map why certain genomic neighborhoods break more often have frequently mixed replication data from one cell type with DNA-break maps from another, obscuring how cellular context determines genome fragility. A lineage-controlled genome-wide map helps distinguish universal break hotspots from cell-type-specific vulnerabilities.",
+      "did": "The authors built an integrated, lineage-controlled genome-wide resource of DNA breaks and DNA replication features in two widely studied human cell lines, U2-OS and HeLa, both under baseline steady-state conditions and under prolonged low-dose inhibition of DNA polymerase to induce mild replication stress. They also measured nascent transcription in untreated cells of both lines, mapped R-loops in U2-OS cells, and profiled DNA breakage in cells knocked out for the structure-specific endonucleases MUS81 or GEN1. Note: although Nucleic Acids Research is gold open access, the publisher blocked automated full-text retrieval, so this synopsis is based strictly on the published abstract.",
+      "found": "Under normal steady-state conditions, endogenous DNA breaks clustered at origin-rich, R-loop-enriched replication initiation zones. When cells experienced prolonged mild DNA polymerase inhibition, however, breakage shifted away from those zones into origin-poor, late-replicating genomic domains, generating recurrent DNA break clusters (RDCs)—some of which differed between U2-OS and HeLa cells. These RDCs sat inside long, weakly transcribed gene bodies, partially overlapped classic common fragile sites, and were depleted of R-loops. Knocking out MUS81 or GEN1 altered breakage at RDCs, and losing MUS81 markedly changed replication dynamics in U2-OS cells. Re-expressing MUS81 revealed two separable roles: it triggered S-phase arrest independently of its DNA-cutting activity, whereas its catalytic endonuclease activity specifically suppressed DNA breakage at RDCs.",
+      "limits": "Because only the abstract was accessible during this sweep, exact break counts, statistical thresholds, and detailed gene-level loci are not reported here. In addition, the resource is built from two immortalized human cancer cell lines (U2-OS and HeLa) rather than normal primary or aged somatic cells, and R-loops were mapped only in U2-OS cells, so how these breakage patterns generalize to non-malignant aging human tissues requires further testing.",
+      "terms": [
+        {
+          "term": "Replication stress",
+          "definition": "Slowing or stalling of DNA replication forks during genome copying, which increases the risk of DNA strand breaks and structural mutations."
+        },
+        {
+          "term": "Recurrent DNA break clusters (RDCs)",
+          "definition": "Specific genomic regions—often long, late-replicating genes—that repeatedly accumulate DNA double-strand breaks under replication stress."
+        },
+        {
+          "term": "Common fragile sites",
+          "definition": "Chromosomal regions that are naturally prone to gaps and breaks when DNA replication is partially inhibited."
+        },
+        {
+          "term": "R-loops",
+          "definition": "Three-stranded DNA–RNA hybrid structures that form during transcription and can collide with replication machinery or predispose DNA to breakage."
+        },
+        {
+          "term": "MUS81",
+          "definition": "A structure-specific DNA endonuclease that helps process stalled replication forks and branched DNA intermediates during cell division."
+        }
+      ]
+    },
+    "group": "latest"
   }
 ]
