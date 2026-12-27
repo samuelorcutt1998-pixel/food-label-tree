@@ -20734,5 +20734,80 @@
       ]
     },
     "group": "latest"
+  },
+  {
+    "slug": "messaouli-2026-omega3-leukocyte-telomere-length-premenopausal-women",
+    "group": "latest",
+    "title": "Dietary omega-3 fatty acid intake and leukocyte telomere length among premenopausal women",
+    "authors": [
+      "Rania Messaouli",
+      "Sue-Ling Chang",
+      "Francine Durocher",
+      "Caroline Diorio"
+    ],
+    "authorsShort": "Rania Messaouli, Sue-Ling Chang, Francine Durocher, Caroline Diorio",
+    "firstAuthor": "Rania Messaouli",
+    "journal": "Nutrition",
+    "pubDate": "2026-12-26",
+    "doi": "10.1016/j.nut.2026.113502",
+    "url": "https://doi.org/10.1016/j.nut.2026.113502",
+    "pmid": null,
+    "pmcid": null,
+    "type": "research",
+    "preprint": false,
+    "openAccess": {
+      "status": "open access (hybrid, CC BY)",
+      "isOpen": true,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0899900726004089",
+      "source": "Nutrition (Elsevier; OpenAlex oa_status=hybrid, license CC BY; checked 2026-12-27). Publisher site returned HTTP 403 to automated full-text fetch, so only the abstract was read for this synopsis."
+    },
+    "whyItMatters": "In 691 premenopausal women, moderate (not the highest) intakes of total omega-3 and ALA were linked to longer leukocyte telomeres, a nonlinear pattern in a marker of cellular aging.",
+    "signals": {
+      "citations": {
+        "openalex": 0,
+        "semanticScholar": null,
+        "source": "OpenAlex cited_by_count=0 queried 2026-12-27 (newly published); Semantic Scholar: DOI not found"
+      },
+      "altmetric": {
+        "score": null,
+        "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+      },
+      "newsMentions": null,
+      "newsSource": "not searched (daily sweep)",
+      "journalTier": 1
+    },
+    "synopsisBasis": "abstract",
+    "synopsis": {
+      "why": "Telomeres are the protective caps of repeated DNA at the ends of chromosomes. They shorten as cells divide and under oxidative and inflammatory stress, and leukocyte telomere length is widely used as a marker of cellular aging. Omega-3 polyunsaturated fatty acids have drawn attention because of their anti-inflammatory and antioxidant properties, which could in principle slow telomere attrition. Yet, as the authors note, epidemiological findings have been inconsistent, so it remains unclear whether people who eat more omega-3s have longer telomeres, and whether the omega-3 subtypes behave the same way. This study examines that question in premenopausal women.",
+      "did": "The work is a secondary analysis of a cross-sectional study that included 691 premenopausal women recruited in Quebec City, Canada. Dietary intake was assessed with a validated food frequency questionnaire. The researchers considered total omega-3 intake and four subtypes: alpha-linolenic acid (ALA), eicosapentaenoic acid (EPA), docosapentaenoic acid (DPA) and docosahexaenoic acid (DHA). Each intake measure was divided into quartiles, that is, four groups ranging from the lowest to the highest intake. Leukocyte telomere length was measured by quantitative PCR. Associations between intake quartiles and telomere length were evaluated with multivariate generalized linear models. Note: although the article is open access under a Creative Commons license, the publisher's full text could not be retrieved during this sweep, so this synopsis is based strictly on the published abstract.",
+      "found": "Total omega-3 intake and ALA intake were significantly associated with leukocyte telomere length in the multivariable-adjusted models (p<0.05), but there was no evidence of a linear trend. Instead, telomere length was highest in the second and third quartiles of intake, suggesting a nonlinear relationship: women with moderate intakes had the longest telomeres, while those with the highest intakes did not. No significant associations were observed for EPA, DPA or DHA. The authors note that ALA accounted for about 83% of total omega-3 intake, and that EPA, DPA and DHA intakes were low with limited variability, so these null findings may reflect the composition of omega-3 intake in this group, and limited statistical power, rather than a true absence of association. They conclude that moderate intakes of total omega-3 fatty acids, particularly ALA, were associated with longer leukocyte telomere length in premenopausal women, whereas the highest intake was not, and that this supports a possible role of omega-3 intake in cellular aging. They call for further experimental studies in humans to test cause and effect before any dietary recommendations are made for this purpose.",
+      "limits": "Because only the abstract was available, the size of the differences in telomere length, confidence intervals, the covariates adjusted for, and the quartile cut-points are not reported here. The design is cross-sectional, so it cannot show that omega-3 intake causes telomeres to be longer or shorter; the authors themselves say experimental studies are needed. Dietary intake came from a food frequency questionnaire, which relies on recall. The sample was limited to premenopausal women from one Canadian city, so the pattern may not hold for men, postmenopausal women or populations whose omega-3 intake comes mainly from fish. Because the association was nonlinear, the results should not be read as meaning that more omega-3 is always better.",
+      "terms": [
+        {
+          "term": "Telomere",
+          "definition": "A protective cap of repeated DNA at the end of a chromosome that shortens with cell division and stress."
+        },
+        {
+          "term": "Leukocyte telomere length",
+          "definition": "The average telomere length measured in white blood cells, commonly used as a marker of cellular aging."
+        },
+        {
+          "term": "Omega-3 fatty acids",
+          "definition": "A family of polyunsaturated fats that includes ALA (mostly from plants) and EPA, DPA and DHA (mostly from fish and seafood)."
+        },
+        {
+          "term": "Alpha-linolenic acid (ALA)",
+          "definition": "A plant-derived omega-3 fatty acid; in this study it made up about 83% of participants' total omega-3 intake."
+        },
+        {
+          "term": "Quartile",
+          "definition": "One of four equal-sized groups formed by ranking participants from lowest to highest on a measure such as intake."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposure and outcome at the same time, so it can show associations but not cause and effect."
+        }
+      ]
+    }
   }
 ]
