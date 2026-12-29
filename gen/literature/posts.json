@@ -20984,5 +20984,82 @@
   ],
   "firstAuthor": "M. Andolfato",
   "authorsShort": "M. Andolfato, M. Ferreira, C. M. Azzalin"
+ },
+ {
+  "slug": "gurkan-2026-uhrf1-maintenance-dna-methylation-aging-regulatory-t-cells",
+  "group": "latest",
+  "title": "Maintenance DNA Methylation Is Necessary for Age-Related Alterations in Regulatory T Cell Transcriptional and DNA Methylation Signatures",
+  "authors": [
+   "Jonathan K Gurkan",
+   "Qianli Liu",
+   "Carla P Reyes Flores",
+   "Kathryn A Helmin",
+   "Daniel H Ryan",
+   "Anthony M Joudi",
+   "Benjamin J Ulrich",
+   "Hiam Abdala-Valencia",
+   "Elizabeth M Steinert",
+   "Benjamin D Singer"
+  ],
+  "authorsShort": "Jonathan K Gurkan, Qianli Liu, Carla P Reyes Flores … Benjamin D Singer",
+  "firstAuthor": "Jonathan K Gurkan",
+  "journal": "European Journal of Immunology",
+  "pubDate": "2026-12-28",
+  "doi": "10.1002/eji.70333",
+  "url": "https://doi.org/10.1002/eji.70333",
+  "pmid": "43244934",
+  "pmcid": "PMC13916397",
+  "type": "research",
+  "preprint": false,
+  "openAccess": {
+   "status": "open access (hybrid)",
+   "isOpen": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916397/",
+   "source": "PMC13916397, CC BY 4.0; OpenAlex oa_status=hybrid; full text read 2026-12-29"
+  },
+  "whyItMatters": "In mice, maintaining DNA methylation through UHRF1 was necessary for the age-related methylation and gene-activity patterns of regulatory T cells.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex and Semantic Scholar queried 2026-12-29; OpenAlex queried 2026-12-29"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "not fetched on 2026-12-29; api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403)"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Regulatory T cells are immune cells that keep the immune system from overreacting and help repair damaged tissues, including the lung. To do this, they rely on characteristic patterns of DNA methylation, small chemical tags that influence which genes are used. Aging disrupts those patterns. Earlier work showed that this change weakens the ability of regulatory T cells to repair tissue, but it was unclear whether the machinery that preserves methylation patterns also shapes the changes these cells undergo with age. This study tests that question directly.",
+   "did": "Gurkan and colleagues used female mice in which roughly half of the regulatory T cells lacked UHRF1, a protein involved in maintaining DNA methylation, while the other half retained it. The normal cells were enough to prevent widespread inflammation, so both types of cell could be compared within the same animal. The researchers isolated regulatory T cells from the spleens of young mice aged 3 months and old mice aged 20 to 24 months. They sequenced RNA to measure gene activity and used a targeted sequencing method to map methylation across each group.",
+   "found": "Cells lacking UHRF1 lost the typical regulatory T cell pattern of gene activity at both ages, becoming more like ordinary helper T cells. Old cells without UHRF1 were especially distinct: they had lower activity in core identity genes such as Foxp3 and reduced activity in several genes for immune signaling receptors, although activity of some other regulatory T cell genes increased. Across the groups, the team identified 3,412 genes with different activity. Losing UHRF1 also reduced methylation overall, while increasing it at control regions that are specific to regulatory T cells. Other methylation differences depended on age. For example, regions near inflammatory genes, including Tbx21, had less methylation in young UHRF1-deficient cells but more in old ones. Of 4,047 differently methylated regions, 555 mapped to genes whose activity also differed, covering 433 distinct genes. The authors conclude that maintaining DNA methylation is necessary for the age-related gene activity and methylation patterns of these cells.",
+   "limits": "The experiment used only female mice, because the mixed-cell design depends on having two X chromosomes, so it is unknown whether the same happens in males. No human samples were included. The researchers analyzed pooled cells from the spleen, which can hide differences between individual cells and may not reflect regulatory T cells in other tissues. They did not measure proteins, and they could not track cells that had already stopped expressing FOXP3. The reason that some specific regions gain methylation when UHRF1 is missing was not experimentally tested.",
+   "terms": [
+    {
+     "term": "Regulatory T cell",
+     "definition": "An immune cell that restrains immune responses and supports tissue repair."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "The attachment of a small chemical group, called a methyl group, to DNA, which can change how genes are used without changing the DNA sequence."
+    },
+    {
+     "term": "UHRF1",
+     "definition": "A protein that helps preserve existing DNA methylation patterns."
+    },
+    {
+     "term": "FOXP3",
+     "definition": "A protein that controls the identity and function of regulatory T cells."
+    },
+    {
+     "term": "Cell-autonomous",
+     "definition": "Arising from processes inside a cell itself rather than from changes in its surroundings."
+    }
+   ]
+  }
  }
 ]
