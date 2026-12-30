@@ -21061,5 +21061,149 @@
     }
    ]
   }
+ },
+ {
+  "slug": "chen-2026-negative-social-ties-dunedinpace-epigenetic-aging",
+  "group": "latest",
+  "title": "Cumulative exposure to negative social ties and accelerated biological aging",
+  "journal": "Social Science & Medicine",
+  "pubDate": "2026-12-26",
+  "doi": "10.1016/j.socscimed.2026.120184",
+  "pmid": "43253934",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Yuxi Chen",
+   "Bing Liu",
+   "Fei Li",
+   "Meiling Cao",
+   "Kang An",
+   "Yongchao Jin",
+   "Jingyu Wang",
+   "Youxin Wang"
+  ],
+  "openAccess": {
+   "status": "paywalled (closed)",
+   "isOpen": false,
+   "url": null,
+   "source": "OpenAlex oa_status=closed (checked 2026-12-30); not yet indexed in Europe PMC. Only the PubMed abstract was read for this synopsis."
+  },
+  "whyItMatters": "In 1,674 older Americans, years of strained relationships went with a faster DNA-methylation pace of aging (DunedinPACE), but not with older-generation clocks, showing how much the choice of epigenetic clock matters.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex cited_by_count=0 queried 2026-12-30 (newly published); Semantic Scholar not queried"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Epigenetic clocks read chemical tags on DNA, called methylation marks, to estimate how \"old\" a person's body seems biologically, as opposed to their age in years. These clocks have been used to ask whether stress, poverty, or loneliness leave a lasting mark on the genome. Bad relationships are a well-known source of chronic stress, yet, according to the authors, their long-term, accumulated effect on biological aging has not been well studied with repeated measurements over time and with several kinds of epigenetic clocks at once. This matters because different clock \"generations\" capture different things: first-generation clocks were trained to predict calendar age, second-generation clocks were trained on health and mortality, and third-generation clocks such as DunedinPACE estimate how fast someone is aging right now. A finding that holds for one clock but not another tells us something about what the clock measures. Note: only the abstract was available for this summary, so details of methods and many numbers are not covered here.",
+   "did": "The team used the Health and Retirement Study, a large long-running survey of Americans aged 50 and older. They took five survey waves collected every two years from 2006 to 2014 and measured how consistently each person reported negative social ties, meaning relationships marked by criticism, demands or conflict. They then linked this cumulative exposure to blood DNA methylation measured in 2016 in 1,674 adults. Instead of picking one clock, they ran six DNA methylation clocks from all three generations in parallel. They also compared cumulative exposure with a single-time-point measure, sorted relationships into four types (for example \"aversive\", meaning mostly negative, and \"ambivalent\", meaning a mix of support and negativity), and checked whether results differed by sex, education and race or ethnicity, along with sensitivity analyses.",
+   "found": "Long-term exposure to negative social ties was linked to a faster pace of aging on DunedinPACE, and this association remained after correction for testing several clocks. A single-time-point measure of negative ties showed a similar link. In contrast, there was no association with the second-generation clocks, and the first-generation clocks actually showed negative associations, which the authors interpret as clock-generation specificity rather than a contradiction. Among the relationship types, aversive relationships went with the fastest pace of aging and ambivalent relationships with an intermediate pace, suggesting that having some supportive relationships softens, but does not erase, the link with chronic negativity. The pattern was consistent across sex, education and race or ethnicity, and sensitivity analyses supported it. The authors conclude that it is the chronicity of negative relationships, not just their presence, that tracks with faster biological aging.",
+   "limits": "This is an observational study, so it shows an association, not proof that bad relationships cause faster aging; people with poorer health might also have more strained relationships. Social ties were self-reported in surveys. DNA methylation was measured once, in 2016, so the study cannot show change in the pace of aging over time within a person. The effect sizes on DunedinPACE are modest, and the mixed results across clocks mean the conclusion rests mainly on one third-generation clock. The sample was older U.S. adults, so it may not apply to younger people or other countries. Only the abstract was read here.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "Small chemical tags on DNA that help switch genes on or off; their pattern shifts with age."
+    },
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age or aging speed from DNA methylation at many sites."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A third-generation epigenetic clock that estimates how fast a person is aging at the time of the blood draw."
+    },
+    {
+     "term": "First- vs second-generation clocks",
+     "definition": "First-generation clocks were built to predict calendar age; second-generation clocks were built to predict health outcomes and death."
+    },
+    {
+     "term": "Health and Retirement Study",
+     "definition": "A long-running U.S. survey of adults over 50 that collects health, social and biological data."
+    }
+   ]
+  },
+  "firstAuthor": "Yuxi Chen",
+  "authorsShort": "Yuxi Chen, Bing Liu, Fei Li … Youxin Wang",
+  "url": "https://doi.org/10.1016/j.socscimed.2026.120184"
+ },
+ {
+  "slug": "jain-2026-intercepting-clonal-hematopoiesis-review",
+  "group": "latest",
+  "title": "Intercepting clonal hematopoiesis: who, what, and why",
+  "journal": "Current Opinion in Hematology",
+  "pubDate": "2026-12-30",
+  "doi": "10.1097/moh.0000000000000967",
+  "pmid": "43255078",
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Jayanshu Jain",
+   "Uma Borate"
+  ],
+  "openAccess": {
+   "status": "access not confirmed (likely subscription)",
+   "isOpen": null,
+   "url": null,
+   "source": "Not yet indexed by OpenAlex or Europe PMC (checked 2026-12-30); Current Opinion journals are usually subscription. Only the PubMed abstract was read for this synopsis."
+  },
+  "whyItMatters": "As we age, blood stem cells pick up DNA mutations and some mutant clones take over; this review lays out how future trials could try to stop those clones before they cause blood cancer or heart disease.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "OpenAlex: not yet indexed (HTTP 404) on 2026-12-30"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Every time a cell divides, and with everyday DNA damage, small errors creep into its genome. In the blood system, some of these somatic mutations (mutations acquired during life, not inherited) give a blood stem cell a growth advantage, so that over years a large share of a person's blood cells come from one mutant \"clone\". This is called clonal hematopoiesis, and it becomes much more common with age, which makes it one of the clearest real-world examples of DNA mutation shaping human aging. The review notes that clonal hematopoiesis is a premalignant state: it is linked to a higher risk of myeloid blood cancers, of cardiovascular disease, and of death from any cause. Because many people carry it without symptoms, a big question is whether doctors could step in early to prevent those outcomes. Note: only the abstract was available for this summary, so details of methods and many numbers are not covered here.",
+   "did": "This is a short expert review, not a new experiment. The authors look at what it would take to run clinical trials that try to \"intercept\" clonal hematopoiesis, and they organize the problem around three questions: who should be enrolled, what treatment should be tested, and why, meaning which outcomes would show a real benefit. They draw on recent work on risk scores, possible treatments and trial endpoints.",
+   "found": "According to the abstract, risk-stratification tools such as the Clonal Hematopoiesis Risk Score and the Clonal Cytopenia Risk Score are helping identify the people at highest risk of developing a myeloid cancer, who would be natural candidates for trials, while data on people at high cardiovascular risk are still emerging. Possible treatment avenues include targeted drugs, biologic therapies, and approaches aimed at metabolism or nutrition. Meaningful trial endpoints could include improvement in blood counts, survival free of myeloid cancer, and major adverse cardiovascular events such as heart attack and stroke. The authors conclude that changing the course of clonal hematopoiesis might help prevent both cancer and heart disease, but that trials must be designed carefully: participants are often otherwise healthy, so any treatment's side effects must be weighed against benefits, and endpoints must be able to detect a real benefit in the highest-risk people.",
+   "limits": "This is a narrative review and opinion piece, so it summarizes and interprets existing work rather than presenting new data, and it does not report trial results. The abstract does not say which specific drugs have been tested or how well they worked. Only the abstract was available, so the full discussion, the evidence behind each claim and the authors' detailed recommendations are not covered here. Readers should also note that clonal hematopoiesis is common in older people and most carriers never develop cancer.",
+   "terms": [
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "An age-related state in which a large share of blood cells come from one stem cell carrying a growth-boosting mutation."
+    },
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired during life in a body cell, not inherited from parents."
+    },
+    {
+     "term": "Myeloid neoplasm",
+     "definition": "A cancer or precancer of the bone-marrow cells that make most blood cells, such as AML or MDS."
+    },
+    {
+     "term": "Clonal Hematopoiesis Risk Score (CHRS)",
+     "definition": "A scoring tool that estimates a carrier's risk of progressing to a myeloid cancer."
+    },
+    {
+     "term": "Endpoint",
+     "definition": "The outcome a clinical trial measures to decide whether a treatment works."
+    }
+   ]
+  },
+  "firstAuthor": "Jayanshu Jain",
+  "authorsShort": "Jayanshu Jain, Uma Borate",
+  "url": "https://doi.org/10.1097/moh.0000000000000967"
  }
 ]
