@@ -21205,5 +21205,166 @@
   "firstAuthor": "Jayanshu Jain",
   "authorsShort": "Jayanshu Jain, Uma Borate",
   "url": "https://doi.org/10.1097/moh.0000000000000967"
+ },
+ {
+  "slug": "easwaran-2026-polycomb-promoter-methylation-aging-preprint",
+  "group": "latest",
+  "title": "Polycomb Marked Promoter Methylation Gains in Aging and Cancer are Independent of Replication",
+  "journal": "Research Square (preprint)",
+  "pubDate": "2026-12-14",
+  "doi": "10.21203/rs.3.rs-11569377/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11569377/v1",
+  "pmid": "43255355",
+  "pmcid": "PMC13916776",
+  "type": "preprint",
+  "preprint": true,
+  "authors": [
+   "Hariharan Easwaran",
+   "Sara-Jayne Thursby",
+   "Nibedita Patel",
+   "Zhicheng Jin",
+   "Jacob Blum",
+   "Shilpa Bisht",
+   "Yong Tao",
+   "Yuba Bhandari",
+   "Daniel Petkovich",
+   "Hisashi Ro",
+   "Lijing Yang",
+   "Tza-Huei Wang",
+   "Thomas Pisanic Ii",
+   "Stephen Baylin"
+  ],
+  "authorsShort": "Hariharan Easwaran, Sara-Jayne Thursby, et al.",
+  "firstAuthor": "Hariharan Easwaran",
+  "openAccess": {
+   "status": "open access (preprint)",
+   "isOpen": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11569377/v1",
+   "source": "Research Square preprint, free to read (checked 2026-12-30); NOT peer reviewed. Only the abstract was read for this synopsis."
+  },
+  "whyItMatters": "Suggests the DNA methylation changes seen in early colon tumors come mostly from ordinary aging-related epigenetic drift that cancer signaling selects for, rather than creates.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "OpenAlex: not checked for this preprint in the daily sweep (2026-12-30)"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "DNA methylation is a chemical tag on DNA that helps control which genes are switched on or off. Its pattern slowly shifts as we age, a process called epigenetic drift, and those shifts are the basis of the \"epigenetic clocks\" used to estimate biological age. Very similar methylation changes are also among the earliest features of many cancers. One well-known example is extra methylation on the promoters (on-switches) of genes normally controlled by Polycomb proteins, a family that keeps developmental genes silent. A long-standing question is whether cancer-causing signals actively write these new methylation marks, or whether the marks build up with age anyway and cancer simply grows out of cells that already carry them. The answer matters for how methylation is used as a cancer test and for whether slowing aging-related epigenetic change could help prevent cancer. Note: only the abstract was available for this summary, so detailed methods and numbers are not covered here.",
+   "did": "The team developed a way to profile DNA methylation across the whole genome from small amounts of DNA. They used it on mouse colon organoids (tiny lab-grown versions of colon tissue) in which the cancer-driving BRAF V600E mutation can be switched on. They grew clones, each started from a single stem cell, and followed methylation at single-letter resolution over time, comparing clones with the mutation switched on against untreated control clones. They then checked their conclusions against separate aging, cancer and cell-line datasets.",
+   "found": "According to the abstract, switching on BRAF V600E caused methylation to change in steps, consistent with particular cell clones progressively taking over, whereas control clones showed slow, gradual drift. The exact DNA positions that changed differed between the mutant and control lineages, but they landed in the same kinds of genomic regions. Importantly, methylation gains at Polycomb-marked promoter CpG islands were not caused or sped up by BRAF V600E. Instead, these gains tracked with biological aging and were independent of how many times cells had divided, a pattern the authors say held up in the outside datasets. The mutant clones also gradually lost the gene programs that define normal intestinal cell identity, consistent with selection for cells that cope with cancer-related stress. The authors conclude that oncogenic signaling mainly selects and expands clones that already carry age-associated drift rather than instructing new methylation.",
+   "limits": "This is a preprint and has not been peer reviewed, so the findings may change. The main experiments were done in mouse organoids with a single cancer mutation, which may not capture human colon tissue aging over decades or other cancer types. The abstract does not give effect sizes, numbers of clones or statistics. Only the abstract was read, so the methods and the strength of the validation in outside datasets could not be checked here.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "A chemical tag added to DNA, mostly at CpG sites, that helps switch genes on or off without changing the DNA sequence."
+    },
+    {
+     "term": "Epigenetic drift",
+     "definition": "The slow, partly random change in DNA methylation patterns that happens as cells and people age."
+    },
+    {
+     "term": "Polycomb",
+     "definition": "A group of proteins that keep certain genes, often developmental ones, turned off."
+    },
+    {
+     "term": "CpG island",
+     "definition": "A stretch of DNA rich in C-G pairs, often found at gene promoters."
+    },
+    {
+     "term": "Organoid",
+     "definition": "A small, lab-grown 3D cluster of cells that mimics the structure of an organ."
+    },
+    {
+     "term": "BRAF V600E",
+     "definition": "A common cancer-driving mutation in the BRAF gene, found in some colon cancers and melanomas."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "li-2026-coffee-tea-dunedinpace",
+  "group": "latest",
+  "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
+  "journal": "npj Science of Food",
+  "pubDate": "2026-12-16",
+  "doi": "10.1038/s41538-026-01289-2",
+  "url": "https://doi.org/10.1038/s41538-026-01289-2",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Xiangwei Li",
+   "Haoran Zhang",
+   "Yaqian Xu",
+   "Hui Zhang",
+   "Chongyu Ding",
+   "Qiming Yin",
+   "Zhaojun Wang",
+   "Ying Liu",
+   "Wei Lyu"
+  ],
+  "authorsShort": "Xiangwei Li, Haoran Zhang, et al.",
+  "firstAuthor": "Xiangwei Li",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41538-026-01289-2",
+   "source": "OpenAlex API, fetched 2026-12-30 (gold open access). Only the abstract was read for this synopsis."
+  },
+  "whyItMatters": "In 1,755 older Americans, people who drank more coffee or caffeinated tea had a slightly slower DNA-methylation pace of aging, but the link was modest and may reflect other lifestyle differences.",
+  "signals": {
+   "citations": {
+    "openalex": null,
+    "semanticScholar": null,
+    "source": "OpenAlex: newly indexed on 2026-12-30; no citation count yet"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Coffee drinking has been linked in many studies to better heart and metabolic health and to living longer, but it is unclear whether it is tied to how fast the body ages at the molecular level. One way to estimate that is with DNA methylation \"clocks\": blood tests that read chemical tags on DNA. DunedinPACE is one such measure; rather than giving a biological age, it estimates how fast someone is aging right now, like a speedometer. GrimAge2 is another clock built to predict risk of death. If everyday drinks such as coffee and tea were linked to a slower pace on these measures, that would be a useful clue, though not proof, about diet and aging. Note: only the abstract was read for this summary, so many details of the methods and results are not covered here.",
+   "did": "The researchers used data from 1,755 participants in the Health and Retirement Study, a large long-running survey of older adults in the United States. Background information was mostly collected in 2012, coffee, tea and diet were reported in 2013, and blood DNA methylation was measured in 2016. Using statistical models weighted to represent the survey population, they asked whether higher coffee and tea intake went along with a lower DunedinPACE and with lower GrimAge2 or GrimAge acceleration. They also ran several robustness checks, including removing people with major diseases and estimating how strong hidden confounding would need to be to explain the result.",
+   "found": "Each additional cup a day of total coffee was linked to a DunedinPACE about 0.059 standard deviations lower, a small difference that was statistically significant. Caffeinated tea was also linked to a slower pace, and when tea and coffee were analyzed together, tea showed the larger association (about 0.118 versus 0.062 standard deviations lower). However, the coffee link weakened and was no longer significant after people with major disease were excluded, and a comparison of any coffee versus none showed no clear difference. The robustness analysis suggested that an unmeasured factor about as strong as smoking could explain the result. Coffee intake as a continuous measure was not linked to GrimAge2 or GrimAge acceleration, though a few category comparisons were nominally significant. The authors conclude the data support modest associations between these drinks and DunedinPACE but do not show a coffee-specific or causal effect.",
+   "limits": "This is an observational study, so it shows associations, not cause and effect; coffee and tea drinkers may differ in health, income or habits in ways the models did not fully capture, as the authors' own sensitivity analysis warns. Intake was self-reported at one time point, and methylation was measured once, three years later, so changes in pace over time were not tracked. The participants were older US adults, so results may not apply to younger people or other populations. Only the abstract was read here.",
+   "terms": [
+    {
+     "term": "DunedinPACE",
+     "definition": "A DNA methylation blood test that estimates how fast a person is biologically aging, reported as a rate."
+    },
+    {
+     "term": "GrimAge2",
+     "definition": "A DNA methylation clock designed to predict lifespan and risk of death; \"acceleration\" means it reads older than actual age."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "Chemical tags on DNA that help control gene activity and change in predictable ways with age."
+    },
+    {
+     "term": "Residual confounding",
+     "definition": "Bias left over when an unmeasured factor affects both the exposure (like coffee) and the outcome."
+    },
+    {
+     "term": "Standard deviation",
+     "definition": "A measure of spread; a 0.06 SD difference is small relative to the natural variation between people."
+    }
+   ]
+  }
  }
 ]
