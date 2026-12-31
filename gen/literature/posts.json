@@ -21366,5 +21366,394 @@
     }
    ]
   }
+ },
+ {
+  "slug": "brown-2026-foxo3-chromatin-dna-damage-senescence",
+  "group": "latest",
+  "title": "FOXO3 induces chromatin changes in a model of DNA damage-induced senescence",
+  "journal": "Communications Biology",
+  "pubDate": "2026-10-17",
+  "doi": "10.1038/s42003-026-11174-z",
+  "url": "https://doi.org/10.1038/s42003-026-11174-z",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Abigail K. Brown",
+   "José A. Arevalo",
+   "Angelina Holcom",
+   "Adele E. Finch",
+   "Sun Y. Maybury-Lewis",
+   "Avery D. McNamara",
+   "Ashley E. Webb"
+  ],
+  "authorsShort": "Abigail K. Brown et al.",
+  "firstAuthor": "Abigail K. Brown",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s42003-026-11174-z",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Identifies how FOXO3, a gene linked to human longevity, reshapes genome regulation and helps limit DNA damage when cells become senescent.",
+  "signals": {
+   "citations": {
+    "openalex": 3,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 429 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "When cells sustain DNA damage, some stop dividing permanently and become senescent, a state closely tied to aging. FOXO3 is a protein that controls gene activity, and genetic differences near the FOXO3 gene have been associated with longer life in several human populations. How FOXO3 acts on the packaging of human DNA during the change into a senescent cell had remained unclear.",
+   "did": "The researchers mainly used U87MG human glioblastoma cells, which they treated with the drug etoposide for up to 14 days. Etoposide breaks DNA and pushed the cells into a senescent-like state. At several time points, the team measured which stretches of DNA were accessible and which genes were active. They also artificially raised FOXO3 levels or reduced them, mapped where FOXO3 binds to DNA, and tested whether it depends on SWI/SNF, a group of proteins that rearrange DNA packaging. Additional experiments used primary astrocytes, a type of brain support cell.",
+   "found": "FOXO3 levels rose early as cells entered senescence and stayed high. Across the genome, DNA accessibility changed, mostly at enhancer regions that help control genes. Raising FOXO3 rapidly shifted accessibility in both dividing and senescing cells and increased the activity of chromatin-remodeling genes, including members of the SWI/SNF complex. Blocking SWI/SNF prevented many of the FOXO3-induced changes in dividing cells. As cells became senescent, the sites FOXO3 uses under normal conditions became less accessible, while new FOXO3-dependent sites opened. Reducing FOXO3 disrupted these changes in networks related to cell division, metabolism, protein maintenance and specialized cell functions. FOXO3 also helped restrain DNA damage during senescence in the cancer cells and in primary astrocytes.",
+   "limits": "Most experiments used a single cancer cell line that carries mutations affecting FOXO signaling, and senescence was triggered suddenly by a chemotherapy drug rather than by natural aging. The drug used to block SWI/SNF affects several versions of the complex and may have off-target effects. The authors did not establish exactly how FOXO3's chromatin changes protect against DNA damage, and the study did not test effects on aging in whole organisms.",
+   "terms": [
+    {
+     "term": "Cellular senescence",
+     "definition": "A lasting state in which a cell has stopped dividing but remains alive, often after DNA damage or other stress."
+    },
+    {
+     "term": "Chromatin",
+     "definition": "DNA together with the proteins that package it; how open or closed a region is affects whether its genes can be used."
+    },
+    {
+     "term": "FOXO3",
+     "definition": "A transcription factor, meaning a protein that regulates gene activity, involved in stress responses and linked to longevity."
+    },
+    {
+     "term": "SWI/SNF",
+     "definition": "A family of protein complexes that move or rearrange DNA packaging, making genes more or less accessible."
+    },
+    {
+     "term": "Enhancer",
+     "definition": "A regulatory stretch of DNA that helps increase the activity of nearby or distant genes."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "parent-2026-preterm-allostatic-load-epigenetic-age",
+  "group": "latest",
+  "title": "Allostatic load and epigenetic age acceleration in adults born preterm from the RHODE Study",
+  "journal": "Communications Medicine",
+  "pubDate": "2026-09-26",
+  "doi": "10.1038/s43856-026-01900-3",
+  "url": "https://doi.org/10.1038/s43856-026-01900-3",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Justin Parent",
+   "Douglas A. Granger",
+   "Charles Eaton",
+   "Tara Smith",
+   "Mary C. Sullivan",
+   "Dorothy Vittner",
+   "Bing Lu",
+   "Amy L. D’Agata"
+  ],
+  "authorsShort": "Justin Parent et al.",
+  "firstAuthor": "Justin Parent",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s43856-026-01900-3",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Shows that medical difficulties in early childhood, studied largely in people born prematurely, are associated with epigenetic aging measures decades later.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API, fetched 2026-12-31"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Being born prematurely raises the risk of health problems later in life, but less is known about whether early medical difficulties leave a mark on biological aging. Epigenetic clocks estimate biological age from chemical marks on DNA. This study asked whether the severity of health problems during childhood predicts these marks and a separate measure of physical wear and tear, allostatic load, in adulthood.",
+   "did": "The researchers used the RHODE Study, which enrolled people born in New England between 1985 and 1989. At age 35, 124 participants provided data: 101 had been born prematurely, mostly with low birth weight, and 23 had been healthy full-term babies. The team combined medical and neurological assessments from birth through age 12 into one medical-risk score and measured childhood family socioeconomic status. At 35, they measured blood DNA methylation to calculate the Hannum clock, along with GrimAge2 and DunedinPACE, and collected blood tests and blood pressure readings to score allostatic load.",
+   "found": "Greater childhood medical risk was associated with higher allostatic load and with older readings on the Hannum-based clocks, after accounting for childhood socioeconomic status. This held both for the version that adjusts for blood cell composition and for the version that includes immune-cell changes. Medical risk was not significantly associated with GrimAge2 or DunedinPACE. Those two newer measures were instead associated with socioeconomic status: participants from less advantaged childhood families had higher GrimAge2 acceleration and a faster DunedinPACE. Lower socioeconomic status was also linked to higher allostatic load. The associations did not differ significantly between men and women.",
+   "limits": "The sample was small and mostly White, and fewer participants returned than in earlier follow-ups, partly because of the COVID-19 pandemic. The analyses were observational and were not adjusted for multiple comparisons, and several associations were only moderately strong statistically. The adult biomarkers were measured at a single visit. Lifestyle, environmental toxin exposure and several demographic factors were not examined, so unmeasured factors could explain some of the findings.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "A positive difference between the age estimated from DNA methylation and a person's actual age."
+    },
+    {
+     "term": "Allostatic load",
+     "definition": "A combined score reflecting accumulated strain across several body systems, such as blood pressure, inflammation and metabolism."
+    },
+    {
+     "term": "Hannum clock",
+     "definition": "An early DNA methylation clock developed mainly to estimate chronological age."
+    },
+    {
+     "term": "GrimAge2 and DunedinPACE",
+     "definition": "Later DNA methylation measures related to mortality risk and to the current rate of biological aging, respectively."
+    },
+    {
+     "term": "Preterm birth",
+     "definition": "Birth before 37 weeks of pregnancy."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "wang-2026-mosaic-loss-y-chip-sequencing",
+  "group": "latest",
+  "title": "An effective method based on targeted deep sequencing to simultaneously estimate mosaic loss of Y chromosome and CHIP-related mutations",
+  "journal": "European Journal of Medical Research",
+  "pubDate": "2026-12-30",
+  "doi": "10.1186/s40001-026-05355-z",
+  "url": "https://doi.org/10.1186/s40001-026-05355-z",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Ying Wang",
+   "Chun Yin",
+   "Xuan Zhang",
+   "Cheng Chen",
+   "Hao Yang",
+   "Gaoshan Li",
+   "Zhichun Gao",
+   "Kunyan Li",
+   "Changqing Ye",
+   "Guiquan Zhou",
+   "Xiangzheng Xu",
+   "Hu Tan",
+   "Soichi Sano",
+   "Jun Jin"
+  ],
+  "authorsShort": "Ying Wang et al.",
+  "firstAuthor": "Ying Wang",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://link.springer.com/article/10.1186/s40001-026-05355-z",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Provides a single blood-sequencing test for two common forms of age-related genomic change in men.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API, fetched 2026-12-31"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "As people age, some blood-forming cells acquire genetic changes and grow into large families of related cells, known as clonal hematopoiesis. In men, two major forms are mutations in genes that give cells a growth advantage and the loss of the Y chromosome from some cells. These changes usually require separate tests, which makes it harder to study how they interact during aging.",
+   "did": "The researchers designed a targeted deep-sequencing test for blood DNA. The same sequencing run searches for mutations associated with clonal hematopoiesis and estimates Y chromosome loss by measuring how much DNA is read from two Y chromosome genes, UTY and KDM5D. They first checked the approach with whole-genome sequencing data. They then compared it with droplet digital PCR, an established measurement method, in 188 male patients with acute aortic syndrome, and tested it again in an independent group of 240 male patients with acute coronary syndrome.",
+   "found": "Compared with droplet digital PCR, the sequencing method distinguished high levels of Y chromosome loss, defined as more than 20%, very well, with an area under the curve of 0.999 in the first group. At that threshold, it detected 87.5% of cases identified by the reference test and correctly classified 100% of those without high-level loss. In the independent group, detection sensitivity was 90% and specificity was again 100%. Agreement between the two methods was weaker when Y chromosome loss was 20% or lower. Men with higher levels of Y chromosome loss were more likely to carry clonal hematopoiesis mutations, and this overlap was more pronounced when measured with the new method.",
+   "limits": "Both patient groups consisted of men with acute cardiovascular disease, so performance in healthy people or the general population was not established. The confidence intervals for sensitivity were wide. Accuracy depends on sequencing depth and quality. The authors also note that the method relies on population-level reference estimates and thresholds, which limits its use for estimating Y chromosome loss in an individual sample. The study could not determine whether Y chromosome loss or the mutations occur first.",
+   "terms": [
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "Expansion of blood cells descended from a single blood-forming cell that acquired a genetic change, increasingly common with age."
+    },
+    {
+     "term": "CHIP",
+     "definition": "Clonal hematopoiesis of indeterminate potential: an expanded blood-cell clone carrying certain mutations, without a diagnosed blood cancer."
+    },
+    {
+     "term": "Mosaic loss of Y chromosome",
+     "definition": "Loss of the Y chromosome in some cells of a male individual while other cells retain it."
+    },
+    {
+     "term": "Targeted deep sequencing",
+     "definition": "Reading selected regions of the genome many times to detect relatively uncommon genetic changes."
+    },
+    {
+     "term": "Droplet digital PCR",
+     "definition": "A laboratory method that divides a sample into many droplets to count copies of specific DNA sequences."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dharan-2026-clonal-hematopoiesis-hiv",
+  "group": "latest",
+  "title": "Associations Between Clonal Hematopoiesis, Inflammatory Biomarkers, and Clinical Outcomes in People With HIV—A Nested Case–Control Analysis of Participants Enrolled into the INSIGHT ESPRIT, START, and SMART Trials",
+  "journal": "The Journal of Infectious Diseases",
+  "pubDate": "2026-12-30",
+  "doi": "10.1093/infdis/jiag621",
+  "url": "https://doi.org/10.1093/infdis/jiag621",
+  "pmid": "43257606",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Nila J Dharan",
+   "Joseph M Rocco",
+   "Cavan Reilly",
+   "Shweta Sharma",
+   "Yifan Zhou",
+   "Xing Fan",
+   "Jacqueline Nordwall",
+   "George S Vassiliou",
+   "Alejandro Arenas Pinto",
+   "Raquel Nahra",
+   "Marie Helleberg",
+   "Jason V Baker",
+   "Cynthia E Dunbar",
+   "Irini Sereti"
+  ],
+  "authorsShort": "Nila J Dharan et al.",
+  "firstAuthor": "Nila J Dharan",
+  "openAccess": {
+   "status": "closed",
+   "isOpen": false,
+   "url": null,
+   "source": "OpenAlex API, fetched 2026-12-31 (closed). Only the abstract was read for this synopsis."
+  },
+  "whyItMatters": "Examines whether age-related mutations in blood-forming cells predict inflammation or serious illness in people living with HIV.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 404 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "People living with HIV have an increased risk of clonal hematopoiesis, a condition in which blood-forming cells acquire mutations and expand into large clones. Clonal hematopoiesis becomes more common with age and has been studied for its possible links to inflammation and disease. It had been unclear whether having these mutations is associated with clinical outcomes in people with HIV.",
+   "did": "The researchers conducted a nested case-control study using participants from three randomized trials run by the INSIGHT Network: ESPRIT, SMART and START. Cases were participants who experienced any serious non-AIDS event. Each case was matched with up to three controls from the same study with similar age, sex and race. The team sequenced a targeted panel of 56 genes and counted a participant as having clonal hematopoiesis when a relevant mutation appeared in more than 1% of the DNA sequence reads. They tested associations with participants' baseline characteristics and with case or control status. Only the abstract was available for this summary.",
+   "found": "The analysis included 689 participants, 174 of them cases. Their median age was 45 years, and 89% were male. The researchers identified 176 mutations in 97 participants, or 14%. Clonal hematopoiesis was strongly patterned by age: it was present in 7% of participants aged 18 to 40 and in 36% of those older than 60. It was associated with higher interleukin-6, a signal of inflammation, and with D-dimer, a marker related to blood clotting. It was not associated with the lowest recorded CD4 immune-cell count, prior AIDS or high-sensitivity C-reactive protein. Clonal hematopoiesis was also not associated with serious non-AIDS events, either combined or considered individually.",
+   "limits": "This synopsis is based only on the abstract, which does not list the individual clinical events or describe every statistical adjustment. A case-control comparison can identify associations but cannot show that clonal hematopoiesis causes inflammation. The participants were relatively young, with a median age of 45, and were mostly male, so the results may differ in older people or in women. The mutations were detected with a targeted gene panel and a threshold above 1%, which would miss some smaller clones.",
+   "terms": [
+    {
+     "term": "Clonal hematopoiesis",
+     "definition": "The expansion of blood cells that descend from one blood-forming cell carrying an acquired mutation."
+    },
+    {
+     "term": "Variant allele fraction",
+     "definition": "The proportion of DNA sequencing reads at a given position that carry a particular variant."
+    },
+    {
+     "term": "Nested case-control study",
+     "definition": "A study that selects people with an outcome and comparable people without it from within an existing study population."
+    },
+    {
+     "term": "Interleukin-6",
+     "definition": "A signaling protein involved in inflammation."
+    },
+    {
+     "term": "D-dimer",
+     "definition": "A protein fragment released when blood clots break down, used as a marker of clotting activity."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "hong-2026-canine-epigenetic-clocks-review",
+  "group": "latest",
+  "title": "Epigenetic clocks and integrated epigenetic age assessment across the canine lifespan: molecular evidence and implications for companion dogs in South Korea",
+  "journal": "Journal of Animal Reproduction and Biotechnology",
+  "pubDate": "2026-12-30",
+  "doi": "10.12750/jarb.41.4.255",
+  "url": "https://doi.org/10.12750/jarb.41.4.255",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Chae-Yeon Hong",
+   "Subin Jang",
+   "Dayeon Kang",
+   "Seong Jun Kim",
+   "Seo-Yoon Kang",
+   "Hye-Min Hong",
+   "Yoon Jung Do",
+   "Seogjin Kang",
+   "Yong-Ho Choe",
+   "Jaemin Kim",
+   "Sung-Lim Lee"
+  ],
+  "authorsShort": "Chae-Yeon Hong et al.",
+  "firstAuthor": "Chae-Yeon Hong",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.e-jarb.org/journal/download_pdf.php?doi=10.12750/JARB.41.4.255",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Shows both the promise and the limits of epigenetic clocks in dogs, a species whose lifespan varies widely among breeds.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 404 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Dogs of the same chronological age can differ greatly in lifespan, disease and physical function. Breed and adult body size are consistently associated with how long dogs live. Epigenetic clocks, which estimate age from chemical marks on DNA, could help measure biological aging more precisely, but a clock that tells time since birth does not necessarily tell whether a dog is healthy.",
+   "did": "This is a review of previously published research rather than a new experiment. The authors drew together studies of canine DNA methylation, epigenetic drift, gene activity and clinical indicators of aging. They compared observational studies of lifespan with studies that built methylation-based age estimates, and they gave particular attention to research on dogs in South Korea. They also outlined how epigenetic measurements might eventually be used alongside routine veterinary assessments.",
+   "found": "The reviewed studies describe methylation changes in dogs that do not proceed at a constant rate across life, along with increasing variation in methylation as dogs age. Patterns differ by breed, body size, sex and population; some sex-associated methylation profiles persist independently of sex-hormone status. Several clocks can estimate a dog's chronological age well, including one developed using dogs from 93 breeds. However, an epigenetic age does not necessarily reflect overall physiological condition or predict age-related disease. Comparisons between Korean and U.S. samples suggest that clocks developed in one population may not transfer directly to another. The authors discuss combining clocks with blood tests and metabolic, musculoskeletal and functional assessments.",
+   "limits": "Many of the underlying studies were observational and differed in design, making their results hard to combine. Some used narrow groups, such as laboratory beagles, hospital patients or police dogs, that may not represent household pets. It remains unclear whether the methylation changes cause aging or merely accompany other processes. The authors conclude that current evidence does not support using these tests to diagnose an individual dog's biological age, and they call for repeated measurements of the same dogs over time and testing in independent populations.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A computational model that estimates age from DNA methylation at selected sites in the genome."
+    },
+    {
+     "term": "Epigenetic drift",
+     "definition": "Gradual age-related changes in DNA methylation that often make methylation patterns more variable."
+    },
+    {
+     "term": "Chronological age",
+     "definition": "The actual amount of time that has passed since birth."
+    },
+    {
+     "term": "Biological age",
+     "definition": "A broader measure of physiological aging and susceptibility to functional decline or disease."
+    },
+    {
+     "term": "Longitudinal validation",
+     "definition": "Checking a measurement by following the same individuals over time and seeing whether it predicts later outcomes."
+    }
+   ]
+  }
  }
 ]
