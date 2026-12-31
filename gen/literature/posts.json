@@ -21755,5 +21755,448 @@
     }
    ]
   }
+ },
+ {
+  "slug": "zhang-2026-ecdna-mmp2-uv-photoaging",
+  "group": "latest",
+  "title": "Extrachromosomal DNA (ecDNA)-mediated amplification of MMP2 is associated with UV-induced photoaging of human skin",
+  "journal": "Cell Death Discovery",
+  "pubDate": "2026-11-16",
+  "doi": "10.1038/s41420-026-03410-6",
+  "url": "https://doi.org/10.1038/s41420-026-03410-6",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Jin Zhang",
+   "Zeying Liu",
+   "Xun Liu",
+   "Yeqing Wang",
+   "Zhiying Liu",
+   "Limin Zhu",
+   "Tingting Lin"
+  ],
+  "authorsShort": "Jin Zhang et al.",
+  "firstAuthor": "Jin Zhang",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41420-026-03410-6_reference.pdf",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Shows that circular pieces of DNA outside chromosomes, previously studied mainly in cancer, also accumulate in sun-damaged, aging skin.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API, fetched 2026-12-31"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Most studies of aging and the genome focus on changes within chromosomes. This paper examines another form of genome change: extrachromosomal DNA (ecDNA), small circular DNA molecules separate from chromosomes. These circles are well known for amplifying cancer-promoting genes, but their role in normal, noncancerous aging had been unclear. Ultraviolet light is a major cause of skin aging and damages DNA, so the study asks whether it also produces these extra circles. UVB radiation also generates reactive oxygen species, which activate enzymes that degrade collagen. Understanding an additional route to enzyme production could therefore expand the picture of how sunlight changes skin.",
+   "did": "The researchers collected paired skin samples from three people, comparing sun-exposed eyelid skin with inner upper-arm skin, which receives less sun. They examined tissue structure and used Circle-seq to identify circular DNA, then confirmed the presence of specific circles with fluorescence imaging and sequencing. They also exposed a human skin-like cell line and normal human epidermal keratinocytes to ultraviolet B (UVB) light, and tested drugs that affect DNA repair and cell signaling. The researchers used Sanger sequencing to verify the junction points where the ends of the MMP2-containing DNA joined into a circle. In additional drug experiments, they tested whether olaparib's effect depended on the p38 and EGFR signaling pathways.",
+   "found": "Eyelid skin showed typical signs of sun-related aging and significantly more ecDNA than the corresponding arm skin. Among the enriched circles were ones carrying MMP2, an enzyme that helps break down the material supporting skin tissue. In cultured cells, longer UVB exposure produced more ecDNA and increased MMP2 expression. Normal keratinocytes responded similarly, indicating that the effect is not confined to abnormal or laboratory-immortalized cells. Olaparib, a drug that blocks PARP proteins involved in DNA repair, suppressed UVB-induced ecDNA amplification and reversed the increase in MMP2. Among 49 genes associated with the inflammatory secretions of senescent cells, MMP2 stood out as the only gene that combined a high baseline abundance on circular DNA with a further increase associated with ultraviolet exposure. The drug experiments indicated that olaparib suppressed MMP2 independently of p38 and EGFR signaling.",
+   "limits": "Human tissue came from only three donors, and eyelid and arm skin differ in ways unrelated to sun exposure. Bulk tissue analysis could not identify which cell types produced the circles, and no other sun-exposed body sites were profiled. The experiments did not directly link specific DNA lesions to circle formation or compare the activity of circular and chromosomal copies of MMP2. The authors caution that whole-body PARP inhibition would be unsuitable for slowing aging because PARP is essential for repairing genomic DNA.",
+   "terms": [
+    {
+     "term": "Extrachromosomal DNA (ecDNA)",
+     "definition": "DNA that exists separately from the main chromosomes, often as a circle."
+    },
+    {
+     "term": "Photoaging",
+     "definition": "Premature skin aging caused by repeated exposure to ultraviolet radiation."
+    },
+    {
+     "term": "MMP2",
+     "definition": "An enzyme that degrades components of the extracellular matrix, the structural support around cells."
+    },
+    {
+     "term": "Keratinocyte",
+     "definition": "The main type of cell forming the skin's outer layer."
+    },
+    {
+     "term": "PARP",
+     "definition": "A family of proteins that help cells detect and respond to DNA damage."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "yamada-2026-delta133p53-progeria-mice",
+  "group": "latest",
+  "title": "Δ133p53α, a senescence-inhibitory p53 isoform, attenuates accelerated aging in progeria mice",
+  "journal": "npj Aging",
+  "pubDate": "2026-10-07",
+  "doi": "10.1038/s41514-026-00534-y",
+  "url": "https://doi.org/10.1038/s41514-026-00534-y",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Leo Yamada",
+   "Huaitian Liu",
+   "Natalia von Muhlinen",
+   "Curtis C. Harris",
+   "Izumi Horikawa"
+  ],
+  "authorsShort": "Leo Yamada et al.",
+  "firstAuthor": "Leo Yamada",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41514-026-00534-y_reference.pdf",
+   "source": "OpenAlex API, fetched 2026-12-31 (hybrid). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "A naturally occurring shortened form of p53 reduced DNA-damage signals and tissue deterioration in mice with a premature-aging disease.",
+  "signals": {
+   "citations": {
+    "openalex": 3,
+    "semanticScholar": 1,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API, fetched 2026-12-31"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Hutchinson-Gilford progeria syndrome is a rare disease of accelerated aging caused by a mutation affecting the structure of the cell nucleus. Cells and tissues in this disease accumulate DNA damage and senescent cells, which stop dividing and often release inflammatory signals. The protein p53 controls how cells respond to DNA damage. This study tests whether one version of p53 can reduce those harmful responses in a living animal. Reducing senescence can be risky: removing p53 or several related proteins extends the ability of cells to divide, but can also promote tumors. That makes it important to see whether a specific p53 variant can ease aging-related changes in a whole organism.",
+   "did": "The researchers genetically engineered mice with progeria so that tamoxifen could switch on production of human Δ133p53α, a shorter form of p53 that suppresses cellular senescence. They activated it when the mice were 5 to 6 weeks old and compared treated mice with control progeria mice. They examined multiple tissues for damage, inflammation, and structural changes, and followed another group throughout life. Smaller preliminary analyses covered naturally old mice and public data on gene activity in human tissues. The mouse model carries a mutation corresponding to the human disease gene, which causes production of the defective nuclear protein progerin. The researchers examined the aorta and back skin of some mice at 9 to 10 months of age, alongside age-matched healthy mice.",
+   "found": "In the treated progeria mice, several tissues had lower levels of p21, a driver of senescence; interleukin-6, an inflammatory signal; and γ-H2AX, a marker associated with DNA double-strand breaks. The treatment helped preserve muscle cells in the aorta, the skin's deeper layers, and a marker of hair-follicle stem cells. Spinal curvature was less pronounced. Median lifespan was 387 days in treated mice and 349 days in controls, an increase of about 11 percent. In separate male and female comparisons, the lifespan differences were not statistically significant. Naturally old mice showed some similar improvements, and human skin samples showed lower Δ133p53α gene expression with increasing age. At that age, the numbers of cells positive for senescence and DNA-damage markers in the aorta and skin were lower than in control progeria mice and close to those in healthy mice.",
+   "limits": "The treatment began early in life; the authors say future tests should activate the protein after disease signs have already appeared. Activating it even earlier might also have changed the results. The evidence for normal aging and human relevance is preliminary, and the human data only show an association between age and gene expression. Because modifying p53 and senescence can affect cancer risk, and because this was mouse research, the findings do not establish a treatment for people. Future work must still determine whether increasing this protein in people is safe and beneficial; the authors describe their animal experiment as a proof of concept.",
+   "terms": [
+    {
+     "term": "p53",
+     "definition": "A protein that regulates cell responses to DNA damage, including stopping cell division and suppressing tumors."
+    },
+    {
+     "term": "Isoform",
+     "definition": "A different protein form produced from the same gene."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A lasting state in which a cell stops dividing, often in response to damage or stress."
+    },
+    {
+     "term": "γ-H2AX",
+     "definition": "A modified histone protein used as a marker of the cellular response to DNA breaks."
+    },
+    {
+     "term": "Progeria",
+     "definition": "A condition in which features of aging appear unusually early in life."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "yang-2026-humanin-analog-ovarian-aging",
+  "group": "latest",
+  "title": "A Humanin analog preserves ovarian integrity and fertility during reproductive aging",
+  "journal": "npj Aging",
+  "pubDate": "2026-12-02",
+  "doi": "10.1038/s41514-026-00578-0",
+  "url": "https://doi.org/10.1038/s41514-026-00578-0",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Heeseon Yang",
+   "Hyewon Min",
+   "Jungwoo Shin",
+   "Nanum Chung",
+   "Jung Ryeol Lee"
+  ],
+  "authorsShort": "Heeseon Yang et al.",
+  "firstAuthor": "Heeseon Yang",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41514-026-00578-0_reference.pdf",
+   "source": "OpenAlex API, fetched 2026-12-31 (hybrid). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Long-term treatment with a mitochondrial peptide analog reduced DNA damage in mouse eggs and partly preserved fertility during ovarian aging.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API, fetched 2026-12-31"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Ovaries age earlier and faster than most other organs. As they age, the supply and quality of eggs decline, reducing fertility. Oxidative stress can damage DNA in eggs, but the processes that protect eggs or fail with age are not fully understood. This study investigates Humanin, a small peptide encoded by mitochondrial DNA, and asks whether supplementing its activity can protect aging ovaries. The decline of Humanin with age raised the possibility that losing this protective peptide contributes to the deterioration of eggs and ovarian tissue.",
+   "did": "The team first measured Humanin in mouse ovaries at different ages. In laboratory experiments, they exposed mouse egg cells to hydrogen peroxide, which causes oxidative damage, with or without HNG, a Humanin analog. For the animal experiment, six-month-old female mice received HNG twice a week for six months, until they were twelve months old. The researchers measured hormones, counted ovarian follicles, tested egg maturation and embryo development, and assessed fertility. They also analyzed gene activity and DNA-damage markers in the eggs. Young two-month-old mice and untreated twelve-month-old mice served as comparison groups. The team also compared mitochondrial gene activity in their data with previously published single-egg datasets from mice and humans.",
+   "found": "Ovarian Humanin declined significantly with age. In the laboratory, HNG reversed oxidative stress, DNA damage, and cell-death signals triggered by hydrogen peroxide. Mice given long-term treatment retained more ovarian follicles, particularly the dormant follicles that make up the ovarian reserve, and their hormone measurements were more consistent with preserved ovarian function. Their eggs matured better, the resulting embryos developed better, and fertility improved. Treated eggs showed fewer DNA-damage and cell-death signals, and their gene activity indicated changes in pathways that respond to DNA damage. The researchers observed no overt abnormalities in the organs they examined. Preservation of fertility was partial rather than complete. The treated eggs also had altered levels of p-ATM and BRCA1, proteins involved in responding to DNA damage, alongside reduced γ-H2AX.",
+   "limits": "The intervention was tested in mice, not in people. Hormone blood samples were not consistently taken at the same stage of the reproductive cycle. The study did not directly show that HNG reached the ovaries or eggs, and safety testing was preliminary. Only newborn weight was assessed in offspring, leaving later growth, organ development, and reproductive health unexamined. Finally, changes in DNA-damage markers do not directly measure how efficiently damaged DNA was repaired. Humanin-related RNA measurements also differed between datasets, so the evidence that this peptide declines with age is not identical across every type of measurement.",
+   "terms": [
+    {
+     "term": "Humanin",
+     "definition": "A short peptide encoded by a gene in mitochondrial DNA that can help protect cells from stress."
+    },
+    {
+     "term": "Analog",
+     "definition": "A modified molecule related to a natural one, used here to reproduce or extend its activity."
+    },
+    {
+     "term": "Oocyte",
+     "definition": "An egg cell."
+    },
+    {
+     "term": "Ovarian reserve",
+     "definition": "The remaining supply of immature eggs, stored within follicles in the ovaries."
+    },
+    {
+     "term": "Reactive oxygen species",
+     "definition": "Chemically reactive oxygen-containing molecules that can damage DNA, proteins, and other cell components."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "parkar-2026-delta246p53-dna-damage-senescence",
+  "group": "latest",
+  "title": "New Δ246p53 isoform responds to DNA damage to enhance p53 family functions in cellular senescence",
+  "journal": "Cell Death Discovery",
+  "pubDate": "2026-10-07",
+  "doi": "10.1038/s41420-026-03374-7",
+  "url": "https://doi.org/10.1038/s41420-026-03374-7",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Shrutee N. Parkar",
+   "Ana Catarina Ramalho",
+   "Maria José López-Iniesta",
+   "Ricardo Silva",
+   "Jingyuan Zhao",
+   "Koto Kimura",
+   "Vanessa Dassi",
+   "Filipa da Silva Rita",
+   "Yari Ciribilli",
+   "Alessandra Bisio",
+   "Luísa Romão",
+   "Marco M. Candeias"
+  ],
+  "authorsShort": "Shrutee N. Parkar et al.",
+  "firstAuthor": "Shrutee N. Parkar",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.nature.com/articles/s41420-026-03374-7_reference.pdf",
+   "source": "OpenAlex API, fetched 2026-12-31 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Identifies a previously unknown form of p53 that appears after DNA damage and pushes cells into senescence.",
+  "signals": {
+   "citations": {
+    "openalex": 4,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 404 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "When DNA is damaged, cells must decide whether to pause, repair the damage, stop dividing permanently, or die. The p53 protein is central to these decisions. Its failure can contribute to cancer, while persistent p53-related responses are linked to tissue degeneration and premature aging. The same p53 gene produces many protein forms, and finding additional ones helps explain how these different outcomes are controlled. Because a single messenger RNA can sometimes start protein production at more than one position, one gene can generate proteins with different, even opposing, functions.",
+   "did": "The researchers investigated cultured human cell lines, including several cancer cell lines. They used genetic alterations, several different antibodies, and molecules that selectively reduced production of the suspected protein to confirm that it exists and to identify where its production starts. They then tested how DNA damage affected it and measured its effects on senescence and colony growth. Further experiments examined which proteins it interacts with and how those interactions change the activity of genes controlling cell division. One antibody recognized a region just before the proposed starting position and served as a negative control; it was not expected to recognize the shortened protein. The molecules used to reduce Δ246p53 production had little or no effect on full-length p53.",
+   "found": "They identified Δ246p53, a protein of about 18 kilodaltons made when the cell starts reading the p53 messenger RNA partway through, at codon 246. The starting sequence is conserved across vertebrates. DNA damage increased production of this protein, and the protein promoted cellular senescence and reduced the formation or growth of colonies. Δ246p53 bound full-length p53 and decreased its activation of the genes HDM2 and p21. At the same time, it bound ΔNp63, a form of the related protein p63. That interaction increased p21 activity independently of p53. Thus, the same small protein influences a key senescence regulator through two opposing routes. The shortened protein lacks the regions that p53 normally uses to activate genes and most of the region it uses to bind DNA, but retains a region that allows p53-family proteins to assemble together. When full-length p53 was absent or inactive, Δ246p53 could still activate p21. ΔNp63 normally suppresses p21, and binding by Δ246p53 appeared to interfere with that suppression.",
+   "limits": "The reported experiments were conducted mainly in cultured cell lines, many derived from cancers. The authors could not detect the protein by western blot in 14 breast biopsies from cancer patients, an unsuccessful measurement that they reported without showing the data. The study did not establish how Δ246p53 behaves during normal aging in animals or people. Its broader significance for aging therefore remains a question for future research.",
+   "terms": [
+    {
+     "term": "Isoform",
+     "definition": "One of several protein forms that can be produced from a single gene."
+    },
+    {
+     "term": "Translation initiation",
+     "definition": "The step at which a cell starts building a protein from a messenger RNA."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A persistent state in which cells stop dividing, commonly triggered by DNA damage or other stress."
+    },
+    {
+     "term": "p21",
+     "definition": "A protein that helps halt cell division and is an important driver of senescence."
+    },
+    {
+     "term": "p63",
+     "definition": "A protein related to p53 that also regulates genes involved in cell growth and senescence."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "genovesi-2026-x-chromosome-inactivation-brain-aging",
+  "group": "latest",
+  "title": "Escape from X‐Chromosome inactivation, skewing and parent of origin dynamics in brain aging: a hypothesis for female vulnerability to Alzheimer's disease",
+  "journal": "Alzheimer's & Dementia",
+  "pubDate": "2026-12-30",
+  "doi": "10.1002/alz.72011",
+  "url": "https://doi.org/10.1002/alz.72011",
+  "pmid": null,
+  "pmcid": "PMC13926569",
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Marco Genovesi",
+   "Mariapaola Barbato",
+   "Davide Cirillo",
+   "Antonella Santuccione Chadha",
+   "Andrea Cerase"
+  ],
+  "authorsShort": "Marco Genovesi et al.",
+  "firstAuthor": "Marco Genovesi",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://europepmc.org/articles/PMC13926569",
+   "source": "OpenAlex API, fetched 2026-12-31 (hybrid). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Proposes that weakening control over the silenced X chromosome with age could help explain why women differ in cognitive aging and Alzheimer's risk.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 404 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Epigenetic regulation can become less stable as organisms age. One of the largest examples of this regulation occurs in female mammals: most cells silence one of their two X chromosomes. Some genes escape this silencing and remain active on both copies. If the silencing weakens with age, the amount of activity from X-linked genes could change. This review asks whether such changes might affect brain aging. The process begins early in development, when an RNA called Xist or XIST coats one X chromosome and helps recruit the machinery that keeps its genes silent.",
+   "did": "The authors reviewed published research on how X-chromosome inactivation is established and maintained, how it changes with age, and how it relates to brain function. They separated three processes: genes escaping silencing, unequal silencing patterns across cells, and differences depending on which parent an X chromosome came from. They also listed existing human brain datasets that could be used to test their hypothesis. The paper does not report a new experiment.",
+   "found": "In mouse studies, more X-linked genes escaped silencing with age, mainly near the ends of the chromosome, and these changes occurred within individual cell types. In the aging female mouse hippocampus, a memory-related brain region, some previously silent genes became active. Reactivation was not uniformly harmful: increasing the activity of one such gene, Plp1, improved cognitive performance in aging mice. Other escaping genes may increase inflammation. Studies of older people have also found changes in DNA methylation on the inactive X. A literature finding about skewed inactivation was less consistent, with results differing among studies and tissues. The authors propose that these processes increase variability among aging cells and individuals, rather than increasing Alzheimer's risk in every case. Human studies have also documented broader remodeling of genome organization in the aging hippocampus, although those observations do not prove that the inactive X chromosome itself becomes less stable.",
+   "limits": "The link to Alzheimer's disease remains a hypothesis, and the authors state that a direct causal contribution has not been established. Most mechanistic evidence comes from mice, which differ substantially from humans in X-chromosome regulation: roughly 15 to 20 percent of human X-linked genes escape silencing, compared with about 3 percent in mice. Much of the human evidence on skewed inactivation comes from blood, which may not represent the brain. Both cognitive decline and skewed X-chromosome inactivation are associated with age, which makes it difficult to separate their contributions. The review also excludes menopause, even though the authors identify it as an important subject for future research.",
+   "terms": [
+    {
+     "term": "X-chromosome inactivation",
+     "definition": "The epigenetic silencing of most genes on one X chromosome in cells with two X chromosomes."
+    },
+    {
+     "term": "Escape gene",
+     "definition": "A gene that remains active, at least partly, on the otherwise silenced X chromosome."
+    },
+    {
+     "term": "Skewed inactivation",
+     "definition": "A situation in which most cells silence the X chromosome inherited from the same parent."
+    },
+    {
+     "term": "Parent-of-origin effect",
+     "definition": "A difference in gene behavior depending on whether the gene came from the mother or the father."
+    },
+    {
+     "term": "Hippocampus",
+     "definition": "A brain region important for memory that is affected early in Alzheimer's disease."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ribeiro-2026-tooth-loss-epigenetic-aging",
+  "group": "latest",
+  "title": "Edentulism and Epigenetic Aging: An Immunometabolic Perspective on Prosthodontic Geroscience",
+  "journal": "Journal of Dental Health and Oral Research",
+  "pubDate": "2026-12-31",
+  "doi": "10.46889/jdhor.2026.7325",
+  "url": "https://doi.org/10.46889/jdhor.2026.7325",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Adriana Barbosa Ribeiro",
+   "Cintia Caldeira de Souza Ribeiro",
+   "Maria Eduarda Cantini Ribeiro Chaves",
+   "Lorena Mosconi Clemente",
+   "Arthur Augusto Martins e Silva",
+   "Helio Cesar Salgado",
+   "Cláudia Helena Lovato da Silva"
+  ],
+  "authorsShort": "Adriana Barbosa Ribeiro et al.",
+  "firstAuthor": "Adriana Barbosa Ribeiro",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://athenaeumpub.com/wp-content/uploads/Edentulism-and-Epigenetic-Aging-An-Immunometabolic-Perspective-on-Prosthodontic-Geroscience.pdf",
+   "source": "OpenAlex API, fetched 2026-12-31 (hybrid). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Connects complete tooth loss with DNA methylation measures of aging and proposes mechanisms that future studies can test.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2026-12-31; Semantic Scholar API returned HTTP 404 on 2026-12-31; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Losing teeth is often treated simply as a consequence of getting older. Recent studies suggest that oral health may also be associated with biological aging, including measures based on DNA methylation. Understanding this relationship is especially difficult after all teeth are lost, because the original gum disease may be gone while other changes remain. If oral health contributes to biological aging, dental care could become a subject for longevity research rather than being considered separately from it.",
+   "did": "The authors wrote a short narrative review of existing observational, genetic, and experimental studies. They brought together findings on severe gum disease, complete tooth loss, denture wearing, immune responses, and nutrition. From these findings, they proposed a framework for how poor oral health could influence epigenetic aging throughout the body. They did not collect new patient data or conduct a systematic review.",
+   "found": "The review cites a cross-sectional study of 1,926 adults aged 50 or older in which both severe gum disease and complete tooth loss were associated with higher estimates from several epigenetic clocks. In another study, 1,764 adults were followed for a median of 17.4 years; one epigenetic clock statistically accounted for part of the association between tooth loss and mortality. The authors suggest two connected explanations. First, earlier inflammation or ongoing inflammation beneath dentures could leave immune cells with lasting epigenetic changes. Second, difficulty chewing could worsen nutrition and metabolic health. They note that dentures may improve chewing while also creating conditions in which inflammation of the mouth lining can occur. In the cited cross-sectional study, complete tooth loss was associated with HannumAge estimates 1.92 years higher and GrimAge2Mort estimates 1.77 years higher. These are differences in methylation-based estimates, not proof that tooth loss added those years to a person's aging. Experimental studies cited by the authors showed that gum disease can reprogram blood-forming stem cells in bone marrow, producing more inflammatory immune cells.",
+   "limits": "The associations do not prove that tooth loss causes faster epigenetic aging. Losing all teeth may also reflect a lifetime of other inflammatory, metabolic, behavioral, and socioeconomic exposures. The molecular changes involved in trained immunity differ from the DNA methylation patterns measured by epigenetic clocks, and how the two interact is unknown. No evidence presented shows that fitting dentures or improving denture hygiene slows epigenetic aging. The authors call for studies following people over time and for clinical trials that include methylation measures.",
+   "terms": [
+    {
+     "term": "Edentulism",
+     "definition": "Complete loss of natural teeth."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "A result in which an epigenetic test estimates a person's age to be higher than expected for their chronological age."
+    },
+    {
+     "term": "Periodontitis",
+     "definition": "Severe gum disease involving inflammation and damage to the tissues supporting teeth."
+    },
+    {
+     "term": "Trained immunity",
+     "definition": "Long-lasting reprogramming of innate immune cells, often involving epigenetic changes, that alters their response to later challenges."
+    },
+    {
+     "term": "Prosthodontics",
+     "definition": "The branch of dentistry concerned with replacing missing teeth and restoring oral function."
+    }
+   ]
+  }
  }
 ]
