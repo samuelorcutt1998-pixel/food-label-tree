@@ -22198,5 +22198,487 @@
     }
    ]
   }
+ },
+ {
+  "slug": "wu-2026-lin15b-mitochondrial-dna-longevity",
+  "group": "latest",
+  "title": "LIN-15B senses leaked mitochondrial DNA to activate protective mitochondria-to-nucleus signaling and support longevity",
+  "journal": "Current Biology",
+  "pubDate": "2026-12-31",
+  "doi": "10.1016/j.cub.2026.12.004",
+  "url": "https://doi.org/10.1016/j.cub.2026.12.004",
+  "pmid": "43263143",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Yung Wu",
+   "Hongyun Tang"
+  ],
+  "authorsShort": "Yung Wu et al.",
+  "firstAuthor": "Yung Wu",
+  "openAccess": {
+   "status": "closed",
+   "isOpen": false,
+   "url": null,
+   "source": "OpenAlex API, fetched 2027-01-01: published version is closed; an earlier submitted version is freely available at https://doi.org/10.65215/ltspreprints.2026.01.12.000086. Only the published abstract was read for this synopsis."
+  },
+  "whyItMatters": "Shows that mitochondrial DNA leaking out of mitochondria can trigger a protective response that supports normal lifespan.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Mitochondria, the structures that supply much of a cell's energy, carry their own small amount of DNA. Mitochondrial function declines during aging, but it has been unclear how cells detect this decline and respond in ways that support longevity. Leaked mitochondrial DNA is widely regarded as a signal that promotes inflammation and aging-related decline. This study asks whether the same signal can also start a protective response. Distinguishing between these possibilities matters because it changes how age-related mitochondrial changes might be interpreted: a signal usually associated with damage could also be part of the body's response to that damage.",
+   "did": "The researchers studied the roundworm Caenorhabditis elegans and focused on a protein called LIN-15B. They examined how this protein behaves when mitochondria are under stress and during normal aging. They also disrupted its ability to bind mitochondrial DNA and its ability to reach mitochondria, to see which properties were necessary for the response. They then assessed whether the pathway was needed to maintain the worms' normal lifespan.",
+   "found": "During mitochondrial stress or normal aging, LIN-15B binds leaked mitochondrial DNA at the surface of mitochondria. It then travels into the cell nucleus, where it activates protective gene programs. When the researchers prevented LIN-15B from binding mitochondrial DNA or from targeting mitochondria, it no longer moved into the nucleus and the protective pathway failed to switch on. The pathway became progressively more active during normal aging, and it was essential for maintaining a normal lifespan. The authors conclude that leaked mitochondrial DNA is not only a harmful signal. Cells can also use it to detect declining mitochondrial function and respond in a way that supports mitochondrial health and longevity.",
+   "limits": "Only the published abstract was available for this synopsis. The publisher's version is closed, although OpenAlex lists an earlier preprint from January 2026 as a free copy; this summary does not rely on that earlier version. The reported experiments were in roundworms, so the abstract does not establish that a similar pathway operates in humans. It also does not describe whether artificially increasing this pathway extends lifespan beyond the normal range. The abstract gives no numerical results for lifespan or gene activity.",
+   "terms": [
+    {
+     "term": "Mitochondrial DNA",
+     "definition": "A small set of DNA held inside mitochondria, separate from the DNA in the cell nucleus."
+    },
+    {
+     "term": "LIN-15B",
+     "definition": "The roundworm protein identified here as a detector of leaked mitochondrial DNA."
+    },
+    {
+     "term": "Mitochondria-to-nucleus signaling",
+     "definition": "Communication by which events in mitochondria change the activity of genes in the nucleus."
+    },
+    {
+     "term": "Caenorhabditis elegans",
+     "definition": "A small roundworm commonly used in laboratories to study aging and genetics."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "madrid-2026-madrid-clock-whole-genome-methylation",
+  "group": "latest",
+  "title": "MADRID-Clock: a Tool Analysing Blood Methylomes that Predicts Epigenetic Age and Remains Stable over five days of Critical Illness",
+  "journal": "Frontiers in Epigenetics and Epigenomics",
+  "pubDate": "2026-12-31",
+  "doi": "10.3389/freae.2026.2024019",
+  "url": "https://doi.org/10.3389/freae.2026.2024019",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Andy Madrid",
+   "Joseph Balnis",
+   "Reid S. Alisch",
+   "Ariel Jaitovich"
+  ],
+  "authorsShort": "Andy Madrid et al.",
+  "firstAuthor": "Andy Madrid",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.frontiersin.org/journals/epigenetics-and-epigenomics/articles/10.3389/freae.2026.2024019/pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Provides an epigenetic clock built for whole-genome methylation sequencing and tests whether short-term critical illness changes its readings.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Epigenetic clocks estimate age from DNA methylation, chemical tags attached to DNA. Most established clocks were designed for arrays, which measure a selected subset of possible sites. Sequencing across the whole genome measures far more sites and is becoming cheaper, so researchers need clocks that work directly with sequencing data. It is also useful to know whether sudden illness shifts these age estimates.",
+   "did": "The team combined four machine-learning models into one clock named MADRID and trained it on 254 whole-blood methylation sequencing samples. They tested it on 151 samples from 141 people who were not part of the training data. On the same samples, they compared it with existing clocks, including an array-based clock and a clock trained on bisulfite methylation sequencing. Five patients in intensive care with COVID-19 were sampled on days 1, 3, and 5. The researchers also checked whether removing the influence of blood cell proportions improved accuracy.",
+   "found": "In the independent samples, MADRID correlated with actual age at r = 0.86, with an average error of 5.97 years. The best array-based clock was similarly accurate, with r = 0.87 and an average error of 6.6 years. The earlier sequencing-based clock failed to track age in these data (r = −0.45; average error 13.8 years). The final MADRID model uses 5,157 methylation sites. Among the five intensive care patients, estimates changed little on average between day 1 and day 5, although individual patients varied in how stable they were. Adjusting for blood cell composition made predictions less accurate, suggesting that some age-related changes in immune cells are themselves part of the clock's signal.",
+   "limits": "The training set was relatively limited, and many samples came from people with particular illnesses, including long-term effects of COVID-19. Some groups had unbalanced numbers of men and women, and sequencing depth differed between groups without batch correction. The stability test included only five patients followed for five days. The clock was designed to predict chronological age; the study did not test whether its estimates predict mortality, frailty, or disease progression.",
+   "terms": [
+    {
+     "term": "DNA methylation",
+     "definition": "The attachment of small chemical groups, called methyl groups, to DNA, often affecting how genes are used without changing the DNA sequence."
+    },
+    {
+     "term": "CpG site",
+     "definition": "A position in DNA where the letter C is followed by G; these are the main sites where DNA methylation is measured."
+    },
+    {
+     "term": "Mean absolute error",
+     "definition": "The average size of the difference between a predicted value and the actual value."
+    },
+    {
+     "term": "Ensemble model",
+     "definition": "A prediction method that combines the outputs of several separate models."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "gegelia-2027-epigenetic-clocks-biomarkers-review",
+  "group": "latest",
+  "title": "Epigenetic Clocks: DNA-Methylation Biomarkers of Biological Age",
+  "journal": "Annals of Rejuvenation Science",
+  "pubDate": "2027-01-01",
+  "doi": "10.65649/8065k976",
+  "url": "https://doi.org/10.65649/8065k976",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Laura Gegelia"
+  ],
+  "authorsShort": "Laura Gegelia",
+  "firstAuthor": "Laura Gegelia",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://longevity.ge/rescience/article/download/237/pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (hybrid). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Explains how the main epigenetic clocks differ and argues that they need to be tied to specific biological causes of aging.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API, fetched 2027-01-01"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Epigenetic clocks are among the most widely used measurements of biological age. Different clocks can give substantially different results for the same person, and researchers still debate which one is best for testing treatments. A clear comparison helps readers understand what a reported epigenetic age actually means. The review also addresses why improving prediction alone may leave the biological meaning of the clocks unresolved.",
+   "did": "The author wrote a narrative review comparing how leading DNA methylation clocks are built, how well they perform, and how their results should be interpreted. It covers the Horvath, Hannum, PhenoAge, GrimAge, GrimAge2, and DunedinPACE measures and draws on previously published studies. No new data were generated or analyzed.",
+   "found": "First-generation clocks, Horvath and Hannum, were trained to predict chronological age. Horvath's clock works across many tissues and is related to frailty, whereas Hannum's blood clock gives more weight to immune-cell methylation. Later clocks focus on health: PhenoAge and GrimAge are more strongly associated with mortality, and one cited meta-analysis covered 13,089 people in thirteen cohorts. DunedinPACE instead estimates the pace of aging, expressed as years of biological aging per calendar year. The review emphasizes that clocks are built from correlations. A methylation site can help predict aging without causing it. Therefore, a treatment that lowers a clock reading may or may not slow aging itself. The author recommends reporting several clocks together and developing clocks around methylation sites that have been mechanistically connected to important genes and processes. For example, the author describes a site where methylation switches down a gene involved in cellular repair or inflammation.",
+   "limits": "This is a single-author narrative review, and it does not describe a systematic search or criteria for selecting studies. It presents no new experiments. Its preferred direction, building clocks around causally anchored sites, reflects the author's interpretation of the field. The review itself notes that no current clock provides such a causal anchor and that no protocol yet exists for determining whether changing a clock changes aging.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A statistical or machine-learning model that uses DNA methylation at multiple sites to estimate age or related measures of aging."
+    },
+    {
+     "term": "Biological age",
+     "definition": "An estimate of the condition of the body or tissues, which may differ from the number of years a person has lived."
+    },
+    {
+     "term": "DunedinPACE",
+     "definition": "A DNA methylation measure designed to estimate the pace at which a person is aging."
+    },
+    {
+     "term": "Causal anchor",
+     "definition": "The review's term for a methylation change shown to be mechanistically linked to a specific biological process."
+    },
+    {
+     "term": "Narrative review",
+     "definition": "A review in which the author summarizes and interprets existing literature without necessarily following a formal systematic search."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "karmakar-2026-information-theory-epigenetic-aging-preprint",
+  "group": "latest",
+  "title": "An information-theoretic framework for epigenetic aging",
+  "journal": "bioRxiv (preprint)",
+  "pubDate": "2026-12-31",
+  "doi": "10.64898/2026.12.30.777464",
+  "url": "https://doi.org/10.64898/2026.12.30.777464",
+  "pmid": null,
+  "pmcid": null,
+  "type": "preprint",
+  "preprint": true,
+  "authors": [
+   "Ranit Karmakar",
+   "Sun Maybury-Lewis",
+   "David A. Sinclair"
+  ],
+  "authorsShort": "Ranit Karmakar et al.",
+  "firstAuthor": "Ranit Karmakar",
+  "openAccess": {
+   "status": "green",
+   "isOpen": true,
+   "url": "https://doi.org/10.64898/2026.12.30.777464",
+   "source": "OpenAlex API, fetched 2027-01-01 (green). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Separates different kinds of age-related DNA methylation change to test what epigenetic information loss could mean.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "One theory of aging proposes that cells age partly because they lose epigenetic information. However, detecting a change in DNA methylation does not by itself show that information has been lost. Researchers therefore need ways to distinguish several types of change that ordinary measurements can lump together.",
+   "did": "The authors developed mathematical measures comparing DNA methylation with patterns in younger cells. The measures separate systematic changes shared across people from dispersion, meaning differences among individuals, and from uncertainty within an individual. They also use information theory to assess how much information about a younger methylation pattern remains. Their main analysis used 1,200 monocyte samples from the Multi-Ethnic Study of Atherosclerosis, followed by 26 additional human cell populations. They also examined preliminary data from aged mouse fibroblasts after partial reprogramming.",
+   "found": "In human monocytes, after adjustment for other factors, differences between donors accounted for 94% of the age-associated increase in departure from the younger reference. The balance differed by genomic region. Systematic changes dominated at sites used by the Hannum epigenetic clock, whereas dispersion dominated at sites repressed by Polycomb proteins. Across additional cell populations, the balance varied, but Hannum clock sites showed more systematic change than matched sites in 24 of 26 populations. In aged mouse fibroblasts, partial reprogramming was associated with a shift back toward the younger reference, mostly through systematic change. Information about the youthful methylation pattern decreased with age in these cells, with an estimated partial recovery after reprogramming.",
+   "limits": "This is a preprint and has not been peer reviewed. Most human analyses compared different people of different ages rather than following individuals over time. The large increase in differences between monocyte donors was not reproduced to the same extent in smaller monocyte cohorts. The mouse reprogramming analysis was small, included no separate control for the drug used to induce reprogramming, and its estimated information recovery had a confidence interval that included no difference. Restoring methylation patterns in cultured cells does not by itself demonstrate restored function. Differences between donors also do not directly measure random errors accumulating within individual cells.",
+   "terms": [
+    {
+     "term": "Methylome",
+     "definition": "The collection of DNA methylation marks across a genome."
+    },
+    {
+     "term": "Epigenetic drift",
+     "definition": "Gradual changes in epigenetic marks that accumulate over time and can differ among individuals or cells."
+    },
+    {
+     "term": "Mutual information",
+     "definition": "A mathematical measure of how much knowing one variable tells you about another."
+    },
+    {
+     "term": "Partial reprogramming",
+     "definition": "Temporarily activating factors that can move cells toward a younger state without fully turning them into stem cells."
+    },
+    {
+     "term": "Monocyte",
+     "definition": "A type of white blood cell involved in immune responses."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "li-2026-neighborhood-stress-epigenetic-aging",
+  "group": "latest",
+  "title": "The health implications of objective and subjective neighborhood measures: New insights from the REWARD study",
+  "journal": "Health & Place",
+  "pubDate": "2026-12-31",
+  "doi": "10.1016/j.healthplace.2026.103785",
+  "url": "https://doi.org/10.1016/j.healthplace.2026.103785",
+  "pmid": "43262869",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Meiyi Li",
+   "Wei Xu",
+   "Christina Kamis",
+   "Amy Schultz",
+   "Joseph Clark",
+   "Kristen Malecki",
+   "Michal Engelman"
+  ],
+  "authorsShort": "Meiyi Li et al.",
+  "firstAuthor": "Meiyi Li",
+  "openAccess": {
+   "status": "bronze",
+   "isOpen": true,
+   "url": "https://www.sciencedirect.com/science/article/pii/S1353829226001802/pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (bronze). Only the abstract was read for this synopsis."
+  },
+  "whyItMatters": "Links both measurable neighborhood disadvantage and people's own perception of neighborhood stress to epigenetic age acceleration.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "People's surroundings may affect their health and biological aging. Previous research has often measured neighborhoods using objective information, while paying less attention to how residents experience those neighborhoods. This study examines both perspectives and asks whether their relationships with epigenetic aging differ between Black and White adults. Comparing several clocks is useful because each was developed to measure somewhat different features of aging.",
+   "did": "The researchers analyzed the REWARD study, a subsample of the Survey of the Health of Wisconsin covering 2008 to 2019. They compared objective neighborhood disadvantage with participants' subjective perceptions of neighborhood stress. They related each measure, and the combination of the two, to accelerated epigenetic aging estimated by three DNA methylation clocks: GrimAge, DunedinPACE, and PhenoAge. They also examined Black and White adults separately.",
+   "found": "Both objective neighborhood disadvantage and perceived neighborhood stress were associated with accelerated aging. Objective disadvantage was associated with epigenetic age acceleration across all three clocks. Perceived stress was statistically significantly associated with faster aging on GrimAge. Its association with DunedinPACE was only marginal, and it showed no significant association with PhenoAge. The interaction between the two exposures differed between racial groups. Among White participants, objective disadvantage and perceived stress operated as independent contributors. Among Black participants, the two interacted for GrimAge and DunedinPACE: lower perceived stress was associated with slower biological aging in more advantaged neighborhoods, but this association largely disappeared in more disadvantaged neighborhoods. The authors suggest that personal stress management may help some people, while reducing hardship in disadvantaged neighborhoods may also require broader policy changes. These results suggest that measuring only the objective characteristics of a neighborhood may miss information captured by residents' own experiences.",
+   "limits": "Only the abstract was available for this synopsis; the full text could not be retrieved. The findings are associations and do not prove that neighborhood conditions or perceived stress caused faster epigenetic aging. The sample came from Wisconsin, so results may differ elsewhere. Perceived stress did not show the same relationship across all three clocks, which illustrates that different clocks can capture different aspects of aging. The abstract does not report sample sizes or the numerical size of the associations.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "An epigenetic clock estimate indicating faster or more advanced aging than expected from a person's chronological age."
+    },
+    {
+     "term": "Objective neighborhood disadvantage",
+     "definition": "Neighborhood hardship measured through external indicators rather than an individual resident's feelings."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "A DNA methylation clock developed to predict mortality risk and health-related outcomes."
+    },
+    {
+     "term": "Interaction",
+     "definition": "In statistics, a situation in which the association of one factor with an outcome depends on the level of another factor."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "pan-2026-vaetracer-somatic-mutation-lineages",
+  "group": "latest",
+  "title": "VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq",
+  "journal": "Nature Communications",
+  "pubDate": "2026-12-30",
+  "doi": "10.1038/s41467-026-78962-3",
+  "url": "https://doi.org/10.1038/s41467-026-78962-3",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Linnuo Pan",
+   "Kaiyu Wang",
+   "Luonan Chen"
+  ],
+  "authorsShort": "Linnuo Pan et al.",
+  "firstAuthor": "Linnuo Pan",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://link.springer.com/content/pdf/10.1038/s41467-026-78962-3.pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Uses somatic mutations recorded in single-cell RNA sequencing data to reconstruct how cells are related and how they changed over time.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1.5
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Cells accumulate somatic mutations as they divide, and they pass those mutations to their descendants. These mutations therefore form a record of cellular family trees. Reading that record can help explain how tumors develop. Single-cell RNA sequencing, which mainly measures gene activity, also captures some mutations, but that mutation information is noisy and incomplete.",
+   "did": "The researchers built a computational workflow called VAETracer for widely used single-cell RNA sequencing methods that read one end of RNA molecules. It first extracts candidate mutations while filtering out common inherited variants and technical errors, retaining more candidate mutations than stricter methods. A mathematical model describes mutations as accumulating over successive divisions, and a deep-learning model estimates a generation index for each cell. The method combines this index with gene activity to infer earlier and later states of cells. The team evaluated it using simulated data and real datasets, including several tumor datasets such as lung cancer samples.",
+   "found": "Allowing a broader set of mutations increased the amount of mutation information available per cell. In a lung cancer dataset, these broader profiles retained most of the high-confidence mutations found by a stricter tool, along with additional shared mutations. Across simulated and real tumor data, VAETracer accurately reconstructed clonal relationships and tumor progression. It also predicted cellular states that had not been measured, including ancestral and future states. Because inherited mutations accumulate in one direction, they gave the model a sense of time that does not depend only on whether cells have similar gene activity. The authors suggest that the same principle could potentially be applied using mitochondrial mutations or other inherited molecular changes.",
+   "limits": "The method depends on detecting mutations from RNA sequencing, which provides sparse and technically noisy coverage. The study focused on 10× 3′ sequencing, and applying it to other sequencing methods would require reassessing how mutations are detected. The current model works best when cells progress mainly along one dominant path; tumors with many branching clones may need to be divided into clones first. Normal cells may carry too few mutations for reliable reconstruction without additional filtering. Validation centered on tumors, and the authors describe applications beyond cancer as future possibilities.",
+   "terms": [
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired during life by a body cell, rather than inherited through an egg or sperm."
+    },
+    {
+     "term": "Lineage",
+     "definition": "The line of descent connecting a cell to its ancestors and descendants."
+    },
+    {
+     "term": "Clone",
+     "definition": "A group of cells descended from a common ancestor cell."
+    },
+    {
+     "term": "Single-cell RNA sequencing",
+     "definition": "A technique that measures RNA, and thereby gene activity, in individual cells."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "paul-2026-line1-rna-dna-hybrids-senescence",
+  "group": "latest",
+  "title": "LINE-1 activation links RNA:DNA hybrid accumulation to replication stress and senescence-like features",
+  "journal": "iScience",
+  "pubDate": "2026-12-30",
+  "doi": "10.1016/j.isci.2026.118612",
+  "url": "https://doi.org/10.1016/j.isci.2026.118612",
+  "pmid": null,
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Pratyashaa Paul",
+   "Tejeswini Kundla",
+   "Sugam Kumar Patel",
+   "Vishakha Thanwar",
+   "Astik Kumar De",
+   "Deepica Tirkey",
+   "Kavita N. Singh",
+   "Vijay Pratap Singh",
+   "Bhavana Tiwari"
+  ],
+  "authorsShort": "Pratyashaa Paul et al.",
+  "firstAuthor": "Pratyashaa Paul",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.cell.com/iscience/pdf/S2589-0042(26)03995-7.pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (gold). Only the abstract was read for this synopsis."
+  },
+  "whyItMatters": "Connects activation of mobile DNA elements with disrupted DNA copying and features of cellular senescence.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar API returned HTTP 404 on 2027-01-01; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Parts of the genome are mobile genetic elements that can make copies of themselves and insert those copies elsewhere. One such element, LINE-1, becomes less tightly controlled in cellular senescence and in placental problems. This study examines what happens to cells when LINE-1 is deliberately switched on, helping to clarify whether its activity contributes to these cellular states.",
+   "did": "The researchers used a CRISPR-based activation system to increase LINE-1 activity in fibroblasts and in trophoblasts, the cells that form much of the placenta. They measured markers of senescence, the buildup of structures in which RNA is paired with DNA, and the behavior of the DNA-copying machinery. To test the role of these hybrid structures, they reduced them either by expressing RNase H, an enzyme that breaks down RNA in RNA:DNA hybrids, or by inhibiting reverse transcriptase, the enzyme that copies RNA into DNA. They also examined placental tissue from pregnancies with pre-eclampsia.",
+   "found": "Activating LINE-1 was associated with increased senescence markers, accumulation of RNA:DNA hybrids, and slowed or obstructed DNA replication. The researchers observed several kinds of hybrid structures involving LINE-1. Reducing these structures with either RNase H or reverse transcriptase inhibition restored DNA replication dynamics, supporting a role for the hybrids and reverse transcription in disrupting DNA copying. In trophoblast stem cells, LINE-1 activation was associated with fewer projections from extravillous trophoblast cells. Placental samples from pre-eclampsia showed higher LINE-1 expression and stronger RNA:DNA hybrid signals. The authors propose that activating LINE-1 leads to hybrid accumulation and replication problems in both ordinary body cells and developing tissues, linking this process to cells acquiring senescence-like features.",
+   "limits": "Only the abstract was available for this synopsis; the open-access full text could not be retrieved. Most experiments used cultured cell systems in which LINE-1 was artificially activated, which may differ from the gradual changes that occur during natural aging. The placental tissue findings are associations and do not show that LINE-1 caused pre-eclampsia. The cells showed senescence-like features, and the abstract does not report experiments on aging animals or on lifespan. It also does not provide numerical effect sizes.",
+   "terms": [
+    {
+     "term": "LINE-1",
+     "definition": "A retrotransposon, a mobile DNA sequence that copies itself through an RNA intermediate."
+    },
+    {
+     "term": "RNA:DNA hybrid",
+     "definition": "A molecular structure in which a strand of RNA is bound to a complementary strand of DNA."
+    },
+    {
+     "term": "Replication stress",
+     "definition": "Difficulty or slowing of the process that copies DNA before cell division."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A lasting state in which a cell stops dividing and changes its behavior, often in response to damage or stress."
+    },
+    {
+     "term": "Trophoblast",
+     "definition": "A cell type that forms the outer layer of the early embryo and later much of the placenta."
+    }
+   ]
+  }
  }
 ]
