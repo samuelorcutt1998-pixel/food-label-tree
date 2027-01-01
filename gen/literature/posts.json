@@ -22680,5 +22680,233 @@
     }
    ]
   }
+ },
+ {
+  "slug": "zhang-2026-centenarian-xrcc1-variant-dna-repair",
+  "group": "latest",
+  "title": "USP7-mediated deubiquitination of a centenarian XRCC1 variant orchestrates DNA repair to mitigate aging",
+  "journal": "Nucleic Acids Research",
+  "pubDate": "2026-11-23",
+  "doi": "10.1093/nar/gkag1407",
+  "url": "https://doi.org/10.1093/nar/gkag1407",
+  "pmid": "43262063",
+  "pmcid": "PMC13931008",
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Haiping Zhang",
+   "Hui Ding",
+   "Zhen Yu Qian",
+   "Zike Chen",
+   "Xinyi Du",
+   "Ying Jiang",
+   "Yu Chen",
+   "Huanyin Tang",
+   "Wenge Dong",
+   "Zhiyong Mao"
+  ],
+  "authorsShort": "Haiping Zhang et al.",
+  "firstAuthor": "Haiping Zhang",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://doi.org/10.1093/nar/gkag1407",
+   "source": "OpenAlex API, fetched 2027-01-01 (gold). Full text was not yet available through Europe PMC, so only the PubMed abstract was read for this synopsis."
+  },
+  "whyItMatters": "Finds a DNA-repair gene variant enriched in centenarians that boosts base excision repair and improved healthspan in aged mice.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar not queried in this recheck; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Across species, longer-lived animals tend to repair their DNA more efficiently, but it has not been clear whether people who reach 100 use special mechanisms to repair DNA better. This study looks at one repair pathway, base excision repair, which fixes small chemical damage to individual DNA letters. A central scaffold protein in that pathway, XRCC1, helps gather the other repair proteins in the right place. If a version of XRCC1 found in centenarians repairs DNA better, it would give direct functional support to the idea that stronger DNA repair contributes to human longevity and would point to new targets for aging interventions.",
+   "did": "The researchers compared whole-exome sequences, the protein-coding portion of the genome, from 515 Ashkenazi Jewish centenarians and 496 Ashkenazi Jewish controls. They searched for gene variants more common in the centenarians and focused on a change in XRCC1 called P273L, which they named CentXRCC1. They then ran functional studies comparing this variant with the ordinary (wild-type) protein, measuring repair efficiency and genome stability. They examined how the enzyme USP7 removes small ubiquitin tags from XRCC1, which sites are involved, and what role phosphorylation by the kinase CHK2 plays. Finally, they tested the variant in aged mice, looking at cellular senescence and healthspan.",
+   "found": "Compared with wild-type XRCC1, the centenarian variant made base excision repair more efficient and improved genomic stability. Mechanistically, USP7 removes ubiquitin from XRCC1 at two positions, K123 and K298, and this promotes XRCC1's partnership with DNA polymerase beta (POLβ), the enzyme that fills in the repaired stretch of DNA. This step depended on phosphorylation by CHK2. The P273L change strengthened the contact between XRCC1 and USP7, which reduced the single ubiquitin tags at K123 and K298, increased the amount of XRCC1-POLβ complex, and sped up the arrival of POLβ at damaged DNA. In aged mice, the variant outperformed wild-type XRCC1 at suppressing cellular senescence and improving healthspan. The authors conclude that enhanced DNA repair contributes to human longevity and that this pathway offers possible targets for aging interventions.",
+   "limits": "Only the abstract was available for this synopsis; although the article is open access, its full text could not be retrieved, so methods and effect sizes could not be checked. The genetic discovery comes from one population, Ashkenazi Jewish centenarians and controls, and the abstract does not report how strongly the variant was enriched or whether the finding was replicated in other groups. The abstract does not describe how the variant was delivered or expressed in mice, how healthspan was measured, or whether lifespan was tested. Carrying one variant is unlikely to explain exceptional longevity on its own, and the study does not show that the variant causes long life in people.",
+   "terms": [
+    {
+     "term": "Base excision repair (BER)",
+     "definition": "A DNA repair pathway that removes and replaces a single damaged DNA base."
+    },
+    {
+     "term": "XRCC1",
+     "definition": "A scaffold protein that brings together the enzymes needed for base excision repair."
+    },
+    {
+     "term": "Deubiquitination",
+     "definition": "Removal of small ubiquitin protein tags that can change a protein's activity, partners or lifespan."
+    },
+    {
+     "term": "POLβ (DNA polymerase beta)",
+     "definition": "The enzyme that fills in the new DNA letter during base excision repair."
+    },
+    {
+     "term": "Whole-exome sequencing",
+     "definition": "Reading the DNA sequence of all protein-coding parts of the genome."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A lasting state in which a cell stops dividing and changes its behavior, often after damage."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "torres-rivera-2026-substance-use-epigenetic-aging",
+  "group": "latest",
+  "title": "Epigenetic Aging in Individuals With Substance Use Disorders: Sex, Ancestry, and Age Group Differences",
+  "journal": "Biological Psychiatry Global Open Science",
+  "pubDate": "2026-10-19",
+  "doi": "10.1016/j.bpsgos.2026.100849",
+  "url": "https://doi.org/10.1016/j.bpsgos.2026.100849",
+  "pmid": "43260978",
+  "pmcid": "PMC13925584",
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Patricia N. Torres-Rivera",
+   "Sheila T. Nagamatsu",
+   "José Jaime Martínez-Magaña",
+   "Lea Zillich",
+   "Diana L. Núñez-Ríos",
+   "Adnel Figueroa",
+   "Henry R. Kranzler",
+   "Renato Polimanti",
+   "Daniel F. Levey",
+   "Joel Gelernter",
+   "Janitza L. Montalvo-Ortiz"
+  ],
+  "authorsShort": "Patricia N. Torres-Rivera et al.",
+  "firstAuthor": "Patricia N. Torres-Rivera",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13925584/",
+   "source": "OpenAlex API, fetched 2027-01-01 (gold). The abstract and the open-access full text (Europe PMC) were read for this synopsis."
+  },
+  "whyItMatters": "Links tobacco, opioid, cocaine and alcohol use disorders to faster epigenetic aging, with no detectable GrimAge difference between former and never smokers.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar not queried in this recheck; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "People with substance use disorders die earlier and develop age-related diseases sooner, which suggests their bodies may be aging faster biologically. Epigenetic clocks, which estimate biological age from chemical marks on DNA called methylation, offer a way to test that idea. This study asks which substances are linked to faster epigenetic aging, whether the effects differ by sex, ancestry or age group, and whether having more than one disorder adds up.",
+   "did": "The researchers measured blood DNA methylation in 989 people and calculated three clocks: GrimAge, a clock built to predict mortality risk; SkinBloodClock; and DNAmTL, a methylation-based estimate of telomere length. They examined tobacco, alcohol, opioid, cocaine and cannabis use disorders in separate statistical models for each clock, adjusting for sex, chronological age, genetic ancestry and the mix of blood cell types, and corrected for testing many comparisons. They repeated the analyses within sex, ancestry and age groups, counted how many disorders each person had, and compared current, former and never smokers.",
+   "found": "Tobacco use disorder showed the strongest and most consistent links: about 3.8 years of extra GrimAge acceleration and shorter estimated telomere length by DNAmTL. Opioid, cocaine and alcohol use disorders were also associated with GrimAge acceleration. SkinBloodClock showed no significant association with any disorder. Women showed greater GrimAge acceleration than men for tobacco, opioid and cocaine use disorders. Tobacco effects were significant in both European and African American participants, opioid and cocaine effects only in European Americans, and no effects were seen in Latin American participants. Each additional disorder diagnosis was associated with about 1.48 more years of GrimAge acceleration. In the full text, current smokers had higher GrimAge acceleration and shorter DNAmTL than never and former smokers, while former smokers did not differ significantly from never smokers, which the authors interpret as smoking cessation weakening these effects. Heavier smoking was linked to greater GrimAge acceleration in a dose-dependent way.",
+   "limits": "This is a cross-sectional association study, so it cannot show that substance use causes faster aging; the authors call for Mendelian randomization or repeated measurements over time. Blood methylation may not reflect aging in the brain or other organs most affected by substance use, and it may partly reflect other lifestyle and environmental exposures. The authors note that some ancestry subgroups, especially Latin American participants, may have been too small to detect effects, that 60.8% of participants were female, and that ancestry groups can be entangled with socioeconomic status and cumulative adversity. Body mass index and other psychiatric conditions still need to be evaluated. GrimAge itself is partly built from smoking-related methylation signals, which helps explain why tobacco stands out.",
+   "terms": [
+    {
+     "term": "Epigenetic clock",
+     "definition": "A formula that estimates biological age from DNA methylation at many sites."
+    },
+    {
+     "term": "GrimAge",
+     "definition": "An epigenetic clock trained to predict mortality and lifespan, partly using smoking-related methylation."
+    },
+    {
+     "term": "DNAmTL",
+     "definition": "A methylation-based estimate of telomere length rather than a direct telomere measurement."
+    },
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "How much older or younger a person's epigenetic age is than expected for their chronological age."
+    },
+    {
+     "term": "Substance use disorder",
+     "definition": "A clinical diagnosis of problematic, harmful use of a substance such as tobacco, alcohol or opioids."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "wang-2026-caloric-restriction-genome-stability-commentary",
+  "group": "latest",
+  "title": "Caloric restriction safeguards genome stability in a tissue- and region-specific manner",
+  "journal": "The Innovation Nutrition",
+  "pubDate": "2026-11-02",
+  "doi": "10.59717/j.xinn-nutri.2026.100049",
+  "url": "https://doi.org/10.59717/j.xinn-nutri.2026.100049",
+  "pmid": null,
+  "pmcid": null,
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Siyao Wang",
+   "Jiongming Lu"
+  ],
+  "authorsShort": "Siyao Wang and Jiongming Lu",
+  "firstAuthor": "Siyao Wang",
+  "openAccess": {
+   "status": "hybrid",
+   "isOpen": true,
+   "url": "https://www.the-innovation.org/data/article/nutrition/preview/pdf/TIN-2026-0077.pdf",
+   "source": "OpenAlex API, fetched 2027-01-01 (hybrid; CC BY). This is a short commentary with no separate abstract; its full text was read for this synopsis."
+  },
+  "whyItMatters": "A commentary on the NanoSeq mouse study showing calorie restriction lowers somatic mutation burden, and on what that study can and cannot tell us.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": null,
+    "source": "OpenAlex API, fetched 2027-01-01; Semantic Scholar not queried in this recheck; not available"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Calorie restriction, eating less without malnutrition, is one of the most reliable ways to extend healthspan and lifespan in many species, and it improves many features of aging. Whether it also protects the genome itself, by slowing the build-up of somatic mutations, the DNA changes cells acquire over life, has been less clear. Older studies found fewer mutations under calorie restriction, but only at single reporter genes or in particular cell types. This commentary explains a recent mouse study by Grońska-Pęski and colleagues that looked across the whole genome, and weighs what it shows. That study is also summarized in this reading room.",
+   "did": "This is a short commentary, not new research. The authors review the study's method, NanoSeq, a very accurate duplex DNA sequencing approach that can detect rare mutations in bulk tissue and in non-dividing cells such as neurons without needing cells to expand into clones. They describe how the original study profiled mutations in liver, kidney, purified hepatocytes and cerebellar neurons from male mice fed freely or on two calorie-restriction regimens, and they discuss its strengths, limitations and future directions.",
+   "found": "As summarized by the commentators, calorie restriction lowered genome-wide burdens of both single-letter substitutions and small insertions and deletions. It reduced an aging-associated mutational pattern called SBS5, whose biological cause is unknown. The reduction was strongest in intergenic and low-transcription parts of the genome, which the authors suggest could reflect less DNA damage overall or better repair in those regions rather than improved transcription-coupled repair. Effects differed by tissue: larger in liver and hepatocytes, minor in cerebellar neurons. The two calorie-restriction regimens showed no clear difference in mutation reduction, even though calorie restriction with fasting had extended lifespan more in the earlier study the samples came from.",
+   "limits": "The commentators list several limits of the original study. NanoSeq detects small mutations but not structural variants or large chromosomal changes, which are also linked to aging. The mouse samples came from a lifespan study not designed for mutation analysis, so there was no direct baseline when the diet began, and mutations were measured at only one age, 19 months. Few tissues were examined, and no base excision repair signatures were detected. It remains open whether these mutations drive aging or are a downstream consequence. As a commentary, this article adds interpretation but no new data, and readers should consult the original study for its figures.",
+   "terms": [
+    {
+     "term": "Calorie restriction",
+     "definition": "Reducing food intake without causing malnutrition."
+    },
+    {
+     "term": "Somatic mutation",
+     "definition": "A DNA change acquired by a body cell during life, not inherited."
+    },
+    {
+     "term": "NanoSeq",
+     "definition": "A duplex sequencing method that reads both DNA strands to detect very rare mutations accurately."
+    },
+    {
+     "term": "Mutational signature (SBS5)",
+     "definition": "A characteristic pattern of single-base changes; SBS5 accumulates with age and has no known cause."
+    },
+    {
+     "term": "Intergenic region",
+     "definition": "A stretch of DNA between genes."
+    }
+   ]
+  }
  }
 ]
