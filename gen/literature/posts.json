@@ -22908,5 +22908,221 @@
     }
    ]
   }
+ },
+ {
+  "slug": "kuo-2027-stem-cell-exosomes-radiation-dna-damage-senescence",
+  "group": "latest",
+  "title": "Adipose-Derived Stem Cell-Derived Exosomes Attenuate Radiation-Induced Senescence and Mitochondrial Dysfunction in Mouse Skin Fibroblasts",
+  "journal": "International Journal of Medical Sciences",
+  "pubDate": "2027-01-01",
+  "doi": "10.7150/ijms.142279",
+  "url": "https://doi.org/10.7150/ijms.142279",
+  "pmid": "43266250",
+  "pmcid": "PMC13932911",
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Pao-Jen Kuo",
+   "Cheng-Shyuan Rau",
+   "Yi-Chan Wu",
+   "Chia-Wei Lin",
+   "Chia-Wen Tsai",
+   "Peng-Chen Chien",
+   "Ching-Hua Hsieh"
+  ],
+  "authorsShort": "Pao-Jen Kuo et al.",
+  "firstAuthor": "Pao-Jen Kuo",
+  "openAccess": {
+   "status": "gold",
+   "isOpen": true,
+   "url": "https://www.medsci.org/v24p0086.pdf",
+   "source": "OpenAlex API, fetched 2027-01-02 (gold). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "Tiny particles released by fat-derived stem cells reduced signs of DNA damage and premature cellular aging in irradiated mouse skin cells.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2027-01-02; Semantic Scholar API, fetched 2027-01-02"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Radiation can break DNA, and cells that survive this injury may enter senescence, a lasting state in which they stop dividing and can release inflammatory signals. In skin, this affects fibroblasts, the cells that maintain connective tissue and help wounds heal. This open-access study tested whether exosomes, small particles that carry signals between cells, could reduce that damage without transplanting the stem cells themselves. The authors collected these particles to explore a cell-free way of addressing radiation injury, which can otherwise lead to delayed healing, scarring, and persistent inflammation.",
+   "did": "Researchers exposed cultured mouse skin fibroblasts to a single dose of gamma radiation, either 2 or 6 Gy, and treated some of the irradiated cells afterward with exosomes collected from mouse stem cells derived from fat tissue. Unirradiated cells and irradiated cells that received no treatment served as comparisons. They measured a marker of DNA breaks, several signs of senescence, cell survival, mitochondrial energy production, and gene activity. Before using the particles, they confirmed their characteristic proteins and examined their size and shape with microscopy. They followed most outcomes for up to seven days.",
+   "found": "After 6 Gy of radiation, exosome-treated cells showed fewer signs of DNA damage between 16 and 48 hours later and fewer senescence markers after seven days. One senescence protein, p21, fell nearly to normal levels, while another, p16, remained partly elevated. Seven days after irradiation, cell viability was about 15% of the control level without treatment and about 55% with exosomes. Mitochondrial respiration declined by day seven and improved only mildly with treatment. Irradiation increased the activity of 87 genes; additional testing confirmed that exosomes partly corrected changes in six of eight examined genes related to mitochondria. The improvement in survival was evident at both three and seven days, but survival with treatment was still well below normal by the end of the week.",
+   "limits": "All experiments used cultured mouse cells and did not include other skin or immune cell types, so the results do not show whether exosomes heal radiated human skin. A single large radiation dose differs from the divided doses commonly used in cancer treatment. The authors did not identify which components of the exosomes caused the benefit, and their isolation method may have collected some non-exosome material. Late measurements may also reflect which cells survived.",
+   "terms": [
+    {
+     "term": "Exosome",
+     "definition": "A very small particle released by a cell that can carry proteins and genetic material to other cells."
+    },
+    {
+     "term": "γ-H2AX",
+     "definition": "A modified form of a DNA-packaging protein that appears where DNA double-strand breaks are detected."
+    },
+    {
+     "term": "Cellular senescence",
+     "definition": "A lasting halt in cell division that can follow DNA damage or other stress."
+    },
+    {
+     "term": "Fibroblast",
+     "definition": "A connective-tissue cell that builds and maintains the structural material surrounding cells in the skin."
+    },
+    {
+     "term": "Mitochondria",
+     "definition": "Structures inside cells that produce much of the energy the cells use."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "casas-recasens-2026-epigenetic-age-smoking-copd",
+  "group": "latest",
+  "title": "Epigenetic age acceleration as potential marker of smoking-related airflow limitation and COPD risk",
+  "journal": "American Journal of Respiratory and Critical Care Medicine",
+  "pubDate": "2026-09-23",
+  "doi": "10.1093/ajrccm/aamag505",
+  "url": "https://doi.org/10.1093/ajrccm/aamag505",
+  "pmid": "42776041",
+  "pmcid": null,
+  "type": "research",
+  "preprint": false,
+  "authors": [
+   "Sandra Casas-Recasens",
+   "Judith M Vonk",
+   "Tigist D Adane",
+   "Julieta Viglino",
+   "Alvar Agusti",
+   "Maarten van den Berge",
+   "Rosa Faner",
+   "Maaike de Vries"
+  ],
+  "authorsShort": "Sandra Casas-Recasens et al.",
+  "firstAuthor": "Sandra Casas-Recasens",
+  "openAccess": {
+   "status": "closed",
+   "isOpen": false,
+   "url": null,
+   "source": "OpenAlex API, fetched 2027-01-02: published version is closed; an earlier submitted version is freely available at https://doi.org/10.1101/2025.10.27.25338710. Only the published abstract was read for this synopsis."
+  },
+  "whyItMatters": "Newer epigenetic clocks linked faster biological aging to poorer lung function in smokers, including younger adults.",
+  "signals": {
+   "citations": {
+    "openalex": 1,
+    "semanticScholar": 1,
+    "source": "OpenAlex API, fetched 2027-01-02; Semantic Scholar API, fetched 2027-01-02"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract",
+  "synopsis": {
+   "why": "Chronic obstructive pulmonary disease, or COPD, is a long-term lung condition that is more common with age, although it can begin earlier in life. A person's years of age do not fully describe how much biological aging they have undergone. Epigenetic clocks estimate biological aging from chemical marks on DNA. This study asked whether these estimates could help identify people whose smoking is linked to lung damage, even at a relatively young age.",
+   "did": "The researchers studied people in two groups: the Lifelines COPD and control DNA cohort and a Spanish COPD cohort. They applied first-, second-, and third-generation epigenetic clocks to estimate biological aging, telomere length, and the pace of aging. They then compared accelerated aging with two measures of breathing ability and with the presence of COPD. For clocks that showed significant relationships, they examined disease severity, smoking status, and whether accelerated aging statistically accounted for part of the relationship between smoking and lung function. They also looked specifically at adults younger than 50.",
+   "found": "Accelerated aging measured by second- and third-generation clocks was associated with poorer results on both lung function measures and with COPD in both cohorts. First-generation clocks did not show these associations. The relationships were strongest among people with severe COPD and among current smokers. The authors reported that accelerated aging mediated the association between smoking and lung function. These patterns were already present in early adulthood. The authors suggest that epigenetic age acceleration could eventually help identify younger smokers who are susceptible to COPD, when prevention might still be possible.",
+   "limits": "Only the published abstract was available for this synopsis; the journal version is paywalled, although an earlier preprint is freely available on medRxiv. The abstract does not give sample sizes or effect sizes, and its findings are associations. Statistical mediation alone does not prove that accelerated aging causes lung damage. The proposed use of these clocks to screen smokers and guide prevention was not shown by the abstract to have been tested in a clinical trial. Results from these two cohorts may not apply to every population.",
+   "terms": [
+    {
+     "term": "Epigenetic age acceleration",
+     "definition": "A biological age estimate based on chemical marks on DNA that indicates faster aging than expected."
+    },
+    {
+     "term": "Lung function tests",
+     "definition": "Breathing tests measuring how much air a person can forcefully exhale in one second and how that compares with the total air exhaled."
+    },
+    {
+     "term": "Telomeres",
+     "definition": "Protective structures at the ends of chromosomes, which tend to shorten as cells divide."
+    },
+    {
+     "term": "Cohort",
+     "definition": "A group of people studied together to examine health patterns and their relationships to other factors."
+    }
+   ]
+  }
+ },
+ {
+  "slug": "momcheva-2026-epigenetic-drift-osteoarthritis-review",
+  "group": "latest",
+  "title": "Ageing, Epigenetic Drift and Inflammaging in Osteoarthritis: Mechanisms Linking Chondrocyte Senescence with Emerging Therapeutic Strategies",
+  "journal": "Mediterranean Journal of Rheumatology",
+  "pubDate": "2026-09-08",
+  "doi": "10.31138/mjr.150325.mlf",
+  "url": "https://doi.org/10.31138/mjr.150325.mlf",
+  "pmid": "43260679",
+  "pmcid": "PMC13921136",
+  "type": "review",
+  "preprint": false,
+  "authors": [
+   "Irina Momcheva",
+   "Vladimir Gonchev",
+   "Martin Valkov",
+   "Maria Nedkova"
+  ],
+  "authorsShort": "Irina Momcheva et al.",
+  "firstAuthor": "Irina Momcheva",
+  "openAccess": {
+   "status": "diamond",
+   "isOpen": true,
+   "url": "https://europepmc.org/articles/PMC13921136",
+   "source": "OpenAlex API, fetched 2027-01-02 (diamond). The abstract and open-access full text were read for this synopsis."
+  },
+  "whyItMatters": "This review describes how gradual, age-related changes in gene regulation can push cartilage cells toward inflammation and breakdown.",
+  "signals": {
+   "citations": {
+    "openalex": 0,
+    "semanticScholar": 0,
+    "source": "OpenAlex API, fetched 2027-01-02; Semantic Scholar API, fetched 2027-01-02"
+   },
+   "altmetric": {
+    "score": null,
+    "source": "api.altmetric.com/v1/doi requires an API key since 10 Nov 2025 (HTTP 403); not available"
+   },
+   "newsMentions": null,
+   "newsSource": "not searched (daily sweep)",
+   "journalTier": 1
+  },
+  "synopsisBasis": "abstract+fulltext",
+  "synopsis": {
+   "why": "Osteoarthritis is often viewed mainly as wear on joints, but not everyone develops it as they age. This open-access review examines how changes in the way cells control gene activity, known as epigenetic drift, may contribute to the disease alongside injury, mechanical stress, and metabolic problems such as obesity. Cartilage cells are long-lived and have a limited ability to replace themselves, so molecular changes that accumulate over time may have lasting effects on how well cartilage is maintained.",
+   "did": "The authors searched PubMed, Scopus, Web of Science, and the Directory of Open Access Journals for English-language experimental and clinical studies. They wrote a narrative synthesis connecting epigenetic changes, cellular senescence, chronic low-grade inflammation, and heat shock proteins, with heat shock proteins receiving particular attention as controllers of protein quality and stress responses. They also followed references from the articles they found and gave priority to recent and high-impact publications.",
+   "found": "According to the studies reviewed, cartilage cells accumulate epigenetic changes with age. Extra chemical tags on the control regions of genes involved in building cartilage accompany reduced tagging and increased activity of genes that break cartilage down. Changes in DNA packaging and in regulatory RNA molecules reinforce this shift. Aging cartilage cells also accumulate DNA damage and shorter chromosome ends, which can lead to senescence. Senescent cells release substances that promote inflammation and tissue breakdown, while the aging immune system removes these cells less effectively, creating a cycle that sustains itself. Inside cells, heat shock proteins can protect against stress, but when released from cells they can increase inflammation. Experimental treatments aimed at epigenetic enzymes or senescent cells have reduced harmful changes in laboratory and animal models. The review also notes that physical activity and changes in diet or metabolism can influence some of these epigenetic and stress-response processes.",
+   "limits": "This is a narrative review rather than a systematic review: the authors selected studies they considered relevant, included only English-language articles, and did not register a formal protocol. Aging alone does not explain why osteoarthritis varies among individuals. Most treatments discussed remain at an early stage, and clinical trials are needed to establish whether they are effective and safe for patients over time.",
+   "terms": [
+    {
+     "term": "Epigenetic drift",
+     "definition": "The gradual accumulation of changes in gene regulation, without changes to the underlying DNA sequence."
+    },
+    {
+     "term": "Chondrocyte",
+     "definition": "A cell that produces and maintains cartilage."
+    },
+    {
+     "term": "Inflammaging",
+     "definition": "Persistent, low-grade inflammation associated with aging."
+    },
+    {
+     "term": "Heat shock proteins",
+     "definition": "Proteins that help other proteins fold correctly and help cells respond to stress."
+    },
+    {
+     "term": "DNA methylation",
+     "definition": "The attachment of small chemical groups to DNA, which can help turn genes on or off."
+    }
+   ]
+  }
  }
 ]
