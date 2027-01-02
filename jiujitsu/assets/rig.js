@@ -9,6 +9,9 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneSkeleton } from 'three/addons/utils/SkeletonUtils.js';
+import { fitCollision, separatePair, measureOverlap, measureMeshPenetration, fittedVolumes } from './collide.js';
+
+export { separatePair, measureOverlap, measureMeshPenetration, fittedVolumes };
 
 const DEG = Math.PI / 180;
 
@@ -245,6 +248,17 @@ function teamMaterial(source, palette) {
   });
 }
 
+function dominantBoneName(mesh, i) {
+  const si = mesh.geometry.attributes.skinIndex;
+  const sw = mesh.geometry.attributes.skinWeight;
+  const ws = [sw.getX(i), sw.getY(i), sw.getZ(i), sw.getW(i)];
+  const is = [si.getX(i), si.getY(i), si.getZ(i), si.getW(i)];
+  let best = 0;
+  let bi = 0;
+  for (let k = 0; k < 4; k++) if (ws[k] > best) { best = ws[k]; bi = is[k] | 0; }
+  return mesh.skeleton.bones[bi]?.name || '';
+}
+
 function buildProbes(mesh) {
   const pos = mesh.geometry.attributes.position;
   const pick = (pred, cap) => {
@@ -256,11 +270,27 @@ function buildProbes(mesh) {
     }
     return out;
   };
+  // Knee contacts follow the shin bone, not a bind-pose box. A bent knee
+  // carries those vertices with it, so the plant stays on the knee.
+  const kneeBand = (boneName, kneeY) => {
+    const scored = [];
+    for (let i = 0; i < pos.count; i++) {
+      if (dominantBoneName(mesh, i) !== boneName) continue;
+      const dy = Math.abs(pos.getY(i) - kneeY);
+      if (dy < 0.09) scored.push({ i, dy });
+    }
+    scored.sort((a, b) => a.dy - b.dy);
+    return scored.slice(0, 80).map((s) => s.i);
+  };
+  const kneeY = {};
+  mesh.skeleton.bones.forEach((b) => {
+    if (b.name === 'LeftLeg' || b.name === 'RightLeg') kneeY[b.name] = b.getWorldPosition(new THREE.Vector3()).y;
+  });
   const probes = {
     soleL: pick((x, y) => x > 0.04 && y < 0.045, 80),
     soleR: pick((x, y) => x < -0.04 && y < 0.045, 80),
-    kneelL: pick((x, y, z) => x > 0.06 && y > 0.42 && y < 0.58 && z > 0.04, 60),
-    kneelR: pick((x, y, z) => x < -0.06 && y > 0.42 && y < 0.58 && z > 0.04, 60),
+    kneelL: kneeBand('LeftLeg', kneeY.LeftLeg ?? 0.51),
+    kneelR: kneeBand('RightLeg', kneeY.RightLeg ?? 0.51),
     palmL: pick((x, y, z) => x > 0.42 && y > 0.9 && y < 1.15 && z > -0.02 && z < 0.12, 50),
     palmR: pick((x, y, z) => x < -0.42 && y > 0.9 && y < 1.15 && z > -0.02 && z < 0.12, 50),
     seat: pick((x, y, z) => Math.abs(x) < 0.14 && y > 0.88 && y < 1.08 && z < -0.04, 60),
@@ -287,7 +317,12 @@ export async function preloadFigure() {
   mesh.receiveShadow = true;
   mesh.frustumCulled = false;
   const rests = {};
-  arm.traverse((o) => { if (o.isBone) rests[o.name] = o.quaternion.clone(); });
+  const restPos = {};
+  arm.traverse((o) => {
+    if (!o.isBone) return;
+    rests[o.name] = o.quaternion.clone();
+    restPos[o.name] = o.position.clone();
+  });
   const probes = buildProbes(mesh);
   const pos = mesh.geometry.attributes.position;
   const splitSole = (indices) => {
@@ -299,10 +334,11 @@ export async function preloadFigure() {
     };
   };
   TEMPLATE = {
-    arm, mesh, rests, probes, sourceMat: mesh.material,
+    arm, mesh, rests, restPos, probes, sourceMat: mesh.material,
     soleSplit: { soleL: splitSole(probes.soleL), soleR: splitSole(probes.soleR) },
     clothMask: buildClothMask(mesh),
   };
+  TEMPLATE.volumes = fitCollision(mesh);
   return TEMPLATE;
 }
 
@@ -522,7 +558,9 @@ export function createAvatar(opts) {
     root.rotation.set(0, (body.yaw || 0) * DEG, 0);
     for (const name of Object.keys(rests)) {
       const b = byName[name];
-      if (b) b.quaternion.copy(rests[name]);
+      if (!b) continue;
+      b.quaternion.copy(rests[name]);
+      if (TEMPLATE.restPos[name]) b.position.copy(TEMPLATE.restPos[name]);
     }
     root.updateMatrixWorld(true);
 
@@ -639,278 +677,6 @@ export function createAvatar(opts) {
   };
 }
 
-const CAPSULES = [
-  { name: 'head', a: 'Head', b: 'head_end', r: 0.09, core: true, inset: 0.08 },
-  { name: 'chest', a: 'Spine', b: 'neck', r: 0.11, core: true, inset: 0.08 },
-  { name: 'abdomen', a: 'Spine02', b: 'Spine', r: 0.1, core: true, inset: 0.06 },
-  { name: 'pelvis', a: 'Hips', b: 'Spine02', r: 0.09, core: true, inset: 0.1 },
-  { name: 'uarmL', a: 'LeftArm', b: 'LeftForeArm', r: 0.05, limb: 'LeftArm', inset: 0.12 },
-  { name: 'uarmR', a: 'RightArm', b: 'RightForeArm', r: 0.05, limb: 'RightArm', inset: 0.12 },
-  { name: 'farmL', a: 'LeftForeArm', b: 'LeftHand', r: 0.042, limb: 'LeftForeArm', inset: 0.1 },
-  { name: 'farmR', a: 'RightForeArm', b: 'RightHand', r: 0.042, limb: 'RightForeArm', inset: 0.1 },
-  { name: 'thighL', a: 'LeftUpLeg', b: 'LeftLeg', r: 0.055, limb: 'LeftUpLeg', inset: 0.2 },
-  { name: 'thighR', a: 'RightUpLeg', b: 'RightLeg', r: 0.055, limb: 'RightUpLeg', inset: 0.2 },
-  { name: 'calfL', a: 'LeftLeg', b: 'LeftFoot', r: 0.045, limb: 'LeftLeg', inset: 0.12 },
-  { name: 'calfR', a: 'RightLeg', b: 'RightFoot', r: 0.045, limb: 'RightLeg', inset: 0.12 },
-];
-
-const _sa = new THREE.Vector3();
-const _sb = new THREE.Vector3();
-const _u = new THREE.Vector3();
-const _wseg = new THREE.Vector3();
-const _ca = new THREE.Vector3();
-const _cb = new THREE.Vector3();
-const _dA = new THREE.Vector3();
-const _dB = new THREE.Vector3();
-const _axisW = new THREE.Vector3();
-const _localAxis = new THREE.Vector3();
-
-export function boneCapsules(skeleton) {
-  const out = [];
-  for (const def of CAPSULES) {
-    const ba = skeleton[def.a];
-    const bb = skeleton[def.b];
-    if (!ba || !bb) continue;
-    const a = ba.getWorldPosition(new THREE.Vector3());
-    const b = bb.getWorldPosition(new THREE.Vector3());
-    const inset = def.inset || 0;
-    if (inset) {
-      const mid = a.clone().lerp(b, 0.5);
-      a.lerp(mid, inset);
-      b.lerp(mid, inset);
-    }
-    out.push({
-      name: def.name,
-      a, b,
-      r: def.r,
-      core: !!def.core,
-      limb: def.limb || null,
-    });
-  }
-  return out;
-}
-
-/** Closest points on two segments. Normal points from A toward B. */
-function segmentHit(a0, a1, b0, b1) {
-  _u.subVectors(a1, a0);
-  const v = _sb.subVectors(b1, b0);
-  _wseg.subVectors(a0, b0);
-  const a = _u.dot(_u);
-  const b = _u.dot(v);
-  const c = v.dot(v);
-  const d = _u.dot(_wseg);
-  const e = v.dot(_wseg);
-  const D = a * c - b * b;
-  let sN;
-  let sD = D;
-  let tN;
-  let tD = D;
-  const EPS = 1e-8;
-  if (D < EPS) {
-    sN = 0;
-    sD = 1;
-    tN = e;
-    tD = c;
-  } else {
-    sN = b * e - c * d;
-    tN = a * e - b * d;
-    if (sN < 0) {
-      sN = 0;
-      tN = e;
-      tD = c;
-    } else if (sN > sD) {
-      sN = sD;
-      tN = e + b;
-      tD = c;
-    }
-  }
-  if (tN < 0) {
-    tN = 0;
-    if (-d < 0) sN = 0;
-    else if (-d > a) sN = sD;
-    else { sN = -d; sD = a; }
-  } else if (tN > tD) {
-    tN = tD;
-    if (-d + b < 0) sN = 0;
-    else if (-d + b > a) sN = sD;
-    else { sN = -d + b; sD = a; }
-  }
-  const sc = Math.abs(sN) < EPS ? 0 : sN / sD;
-  const tc = Math.abs(tN) < EPS ? 0 : tN / tD;
-  _ca.copy(a0).addScaledVector(_u, sc);
-  _cb.copy(b0).addScaledVector(v, tc);
-  _sa.subVectors(_cb, _ca);
-  const dist = _sa.length();
-  if (dist > 1e-6) _sa.multiplyScalar(1 / dist);
-  else _sa.set(1, 0, 0);
-  return { dist, n: _sa };
-}
-
-function slopFor(ca, cb) {
-  if (ca.core && cb.core) return 0.018;
-  if (ca.core || cb.core) return 0.028;
-  return 0.04;
-}
-
-function keepAboveMat(avatar) {
-  const low = avatar.lowest();
-  if (Number.isFinite(low) && low < 0.004) {
-    avatar.root.position.y += 0.004 - low;
-    avatar.root.updateMatrixWorld(true);
-  }
-}
-
-function limbClearance(self, other) {
-  const cores = boneCapsules(other.skeleton).filter((c) => c.core);
-  const p0 = new THREE.Vector3();
-  const p1 = new THREE.Vector3();
-  for (const def of CAPSULES) {
-    if (!def.limb) continue;
-    const bone = self.skeleton[def.limb];
-    const jointA = self.skeleton[def.a];
-    const jointB = self.skeleton[def.b];
-    if (!bone || !jointA || !jointB) continue;
-    let bestPen = -Infinity;
-    let bestCore = null;
-    for (const core of cores) {
-      jointA.getWorldPosition(p0);
-      jointB.getWorldPosition(p1);
-      const hit = segmentHit(p0, p1, core.a, core.b);
-      const pen = def.r + core.r - hit.dist;
-      if (pen > bestPen) {
-        bestPen = pen;
-        bestCore = core;
-      }
-    }
-    if (!bestCore || bestPen < 0.04) continue;
-    const gap = () => {
-      jointA.getWorldPosition(p0);
-      jointB.getWorldPosition(p1);
-      return segmentHit(p0, p1, bestCore.a, bestCore.b).dist;
-    };
-    const saved = bone.quaternion.clone();
-    const before = gap();
-    let pick = 0;
-    let best = before;
-    for (const delta of [0.16, -0.16]) {
-      bone.quaternion.copy(saved);
-      bone.quaternion.premultiply(_q.setFromAxisAngle(_axis.set(1, 0, 0), delta));
-      self.root.updateMatrixWorld(true);
-      const dist = gap();
-      if (dist > best + 0.008) {
-        best = dist;
-        pick = delta;
-      }
-    }
-    bone.quaternion.copy(saved);
-    if (pick) {
-      const ang = Math.sign(pick) * Math.min(0.14, Math.abs(pick));
-      bone.quaternion.premultiply(_q.setFromAxisAngle(_axis.set(1, 0, 0), ang));
-    }
-    self.root.updateMatrixWorld(true);
-  }
-}
-
-/**
- * Push Blue and Red apart where their body capsules overlap.
- * Roots separate and lift; a penetrating limb may flex along its hinge
- * so the elbow and knee never twist behind the joint.
- */
-function shiftPair(avatarA, avatarB, normal, distance) {
-  const pelvisA = avatarA.skeleton.Hips.getWorldPosition(_ca);
-  const pelvisB = avatarB.skeleton.Hips.getWorldPosition(_cb);
-  const aUp = pelvisA.y >= pelvisB.y;
-  let downA = -normal.y * distance * 0.5;
-  let downB = normal.y * distance * 0.5;
-  // The athlete already on the mat cannot sink, so the one on top takes the lift.
-  const roomA = Math.max(0, avatarA.lowest() - 0.004);
-  const roomB = Math.max(0, avatarB.lowest() - 0.004);
-  if (downA < -roomA) {
-    downB += -roomA - downA;
-    downA = -roomA;
-  }
-  if (downB < -roomB) {
-    downA += -roomB - downB;
-    downB = -roomB;
-  }
-  if (!aUp && downA < 0 && downB > 0) {
-    downB += -downA;
-    downA = 0;
-  }
-  const hx = normal.x * distance * 0.5;
-  const hz = normal.z * distance * 0.5;
-  avatarA.root.position.x -= hx;
-  avatarA.root.position.z -= hz;
-  avatarA.root.position.y += downA;
-  avatarB.root.position.x += hx;
-  avatarB.root.position.z += hz;
-  avatarB.root.position.y += downB;
-  avatarA.root.updateMatrixWorld(true);
-  avatarB.root.updateMatrixWorld(true);
-  keepAboveMat(avatarA);
-  keepAboveMat(avatarB);
-}
-
-export function separatePair(avatarA, avatarB) {
-  // Resolve the deepest overlap each pass so a limb through a torso
-  // cannot be cancelled by a pile of shallow contacts.
-  let bestPush = Infinity;
-  let stall = 0;
-  for (let iter = 0; iter < 12; iter++) {
-    const A = boneCapsules(avatarA.skeleton);
-    const B = boneCapsules(avatarB.skeleton);
-    let push = 0;
-    let nx = 0;
-    let ny = 0;
-    let nz = 0;
-    for (const ca of A) {
-      for (const cb of B) {
-        const hit = segmentHit(ca.a, ca.b, cb.a, cb.b);
-        const pen = ca.r + cb.r - hit.dist;
-        const allow = slopFor(ca, cb);
-        if (pen - allow > push) {
-          push = pen - allow;
-          nx = hit.n.x;
-          ny = hit.n.y;
-          nz = hit.n.z;
-        }
-      }
-    }
-    if (push < 0.004) break;
-    if (push < bestPush - 0.004) {
-      bestPush = push;
-      stall = 0;
-    } else if (++stall >= 3) break;
-    const step = Math.min(push * 0.72, 0.09);
-    shiftPair(avatarA, avatarB, { x: nx, y: ny, z: nz }, step);
-  }
-  for (let pass = 0; pass < 3; pass++) {
-    limbClearance(avatarA, avatarB);
-    limbClearance(avatarB, avatarA);
-  }
-  keepAboveMat(avatarA);
-  keepAboveMat(avatarB);
-}
-
-export function measureOverlap(avatarA, avatarB) {
-  const A = boneCapsules(avatarA.skeleton);
-  const B = boneCapsules(avatarB.skeleton);
-  let maxPen = 0;
-  let worst = '';
-  let severe = 0;
-  for (const ca of A) {
-    for (const cb of B) {
-      const hit = segmentHit(ca.a, ca.b, cb.a, cb.b);
-      const pen = ca.r + cb.r - hit.dist;
-      if (pen > maxPen) {
-        maxPen = pen;
-        worst = `${ca.name}/${cb.name}`;
-      }
-      if (pen > 0.045) severe++;
-    }
-  }
-  return { maxPen, worst, severe };
-}
 
 export function stanceReport(avatar) {
   const forward = new THREE.Vector3(0, 0, 1).applyQuaternion(avatar.root.getWorldQuaternion(new THREE.Quaternion()));
